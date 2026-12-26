@@ -193,6 +193,65 @@
       "lose": "Agnes: \"Gospodine, na kolodvoru svi pitaju za te gaće.\""
     }
   },
+  "gajde": {
+    "naziv": "Gajde u mraku",
+    "upute": "Strelicama traži tri dijela gajdi, pa izlaz. Note pokazuju kamo.\nE pali zidnu lampu. Svijeća dogorijeva, a propuh je priguši.",
+    "uputeDodir": "Gumbima ili prstom traži tri dijela gajdi, pa izlaz. Note pokazuju\nkamo. E pali zidnu lampu, a propuh prigušuje svijeću.",
+    "gumbi": [
+      "lijevo",
+      "desno",
+      "gore",
+      "dolje",
+      "radnja",
+      "koso"
+    ],
+    "stupaca": 11,
+    "redaka": 6,
+    "prolaza": 0.18,
+    "lampi": 7,
+    "trajanje": 60,
+    "sekundi": {
+      "odlicno": 40,
+      "prolaz": 60
+    },
+    "hod": 82,
+    "svijeca": {
+      "od": 66,
+      "do": 40
+    },
+    "lampa": 50,
+    "propuh": {
+      "svakih": 11,
+      "traje": 1.8,
+      "ostane": 0.6
+    },
+    "lakse": {
+      "trajanje": 80,
+      "svijeca": {
+        "od": 88,
+        "do": 60
+      },
+      "prolaza": 0.3
+    },
+    "natpisi": {
+      "dijelovi": "Gajde: {broj} / {ukupno}",
+      "dio": [
+        "Mijeh!",
+        "Svirala!",
+        "Bordun!"
+      ],
+      "svi": "Sad izlaz!",
+      "propuh": "Propuh!",
+      "zakljucano": "Nedostaje: {broj}",
+      "lampa": "E: upali",
+      "izlaz": "Danje svjetlo!"
+    },
+    "komentari": {
+      "odlicno": "Morag: \"Legenda kaže da nitko nije bio brži. Dosad je i bila istina.\"",
+      "prolaz": "Hector: \"Tri stoljeća tražim taj izlaz, a on ga nađe na prvi pokušaj.\"",
+      "lose": "Morag: \"Legenda kaže da ga je van izveo pijetao. Legenda je svježa.\""
+    }
+  },
   "penali": {
     "naziv": "Penali",
     "upute": "Prvi E bira smjer, drugi visinu. Vidi kamo se Doris nagne i pucaj\nna drugu stranu, ili visoko u kut. Udaraca je {udaraca}, a sudac žuri.",
@@ -242,6 +301,67 @@
       "odlicno": "Doris: \"Od 1987. čekam da mi netko zabije. Hvala ti, sinko.\"",
       "prolaz": "Trevor: \"Dosta za Wales. Njihov golman spava, a i napadač.\"",
       "lose": "Doris: \"Pokupila sam ih i poslije treninga. Ne plači.\""
+    }
+  },
+  "brod": {
+    "naziv": "Uski brod",
+    "upute": "Lijevo i desno okreću brod, gore je naprijed, dolje natrag. Klizi i kad\npustiš gas. Kad si uz ustavu, otvori je s E. Pazi na obale i patke.",
+    "uputeDodir": "Lijevo i desno okreću brod, gore je naprijed, dolje natrag. Klizi i kad\npustiš gas. Uz ustavu pritisni E. Pazi na obale i patke.",
+    "gumbi": [
+      "lijevo",
+      "desno",
+      "gore",
+      "dolje",
+      "radnja",
+      "koso"
+    ],
+    "put": 1750,
+    "sirina": 40,
+    "zavoj": 17,
+    "trajanje": 60,
+    "udaraca": {
+      "odlicno": 1,
+      "prolaz": 4
+    },
+    "gas": 34,
+    "natrag": 30,
+    "okret": 3.4,
+    "otpor": {
+      "naprijed": 0.65,
+      "ustranu": 1.9,
+      "okret": 2.9
+    },
+    "otvaranje": 1.3,
+    "zastita": 2,
+    "pataka": 5,
+    "brodova": 3,
+    "lakse": {
+      "sirina": 48,
+      "zavoj": 14,
+      "otpor": {
+        "naprijed": 0.8,
+        "ustranu": 3,
+        "okret": 3.4
+      },
+      "pataka": 3,
+      "brodova": 1,
+      "zastita": 3
+    },
+    "natpisi": {
+      "udarci": "Udarci: {broj}",
+      "rub": "Joj, obala!",
+      "patka": "Kva!",
+      "brod": "Pardon!",
+      "vrata": "Zatvoreno!",
+      "otvara": "Ustava... se... otvara...",
+      "otvorena": "...polako.",
+      "cilj": "Čokolada!",
+      "ustava": "E: ustava"
+    },
+    "komentari": {
+      "odlicno": "Barry: \"Lijepo.\" To je njegov najdulji govor od proljeća.",
+      "prolaz": "Priya: \"Stigli smo. Boja s broda ionako je bila višak.\"",
+      "lose": "Barry vas je dovukao užetom. \"Polako... se... i... stigne.\""
     }
   },
   "ploca": {

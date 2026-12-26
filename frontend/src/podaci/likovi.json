@@ -185,6 +185,30 @@
       "pozadina": "#c9b8e8"
     }
   },
+  "morag": {
+    "ime": "Vodičica Morag",
+    "izgled": {
+      "koza": "#f3c09a",
+      "kosa": "#c8502c",
+      "frizura": "duga",
+      "gore": "#3f5f56",
+      "dolje": "#4a2f55",
+      "suknja": true,
+      "pregaca": "#e0a83f",
+      "pozadina": "#8a6a86"
+    }
+  },
+  "hector": {
+    "ime": "Duh Hector",
+    "izgled": {
+      "koza": "#cfe6f2",
+      "kosa": "#f2f7ff",
+      "frizura": "duga",
+      "gore": "#8fb4d2",
+      "dolje": "#a9c8de",
+      "pozadina": "#4b4470"
+    }
+  },
   "agnes": {
     "ime": "Kondukterka Agnes",
     "izgled": {
@@ -277,6 +301,47 @@
       "gore": "#d8342f",
       "dolje": "#fffaf0",
       "pozadina": "#7fb48a"
+    }
+  },
+  "priya": {
+    "ime": "Kuharica Priya",
+    "izgled": {
+      "koza": "#b9764c",
+      "kosa": "#2f2230",
+      "frizura": "pundja",
+      "gore": "#e0672f",
+      "dolje": "#5a3a6a",
+      "pregaca": "#fff1d0",
+      "pozadina": "#f2b85a"
+    }
+  },
+  "barry": {
+    "ime": "Čuvar ustave Barry",
+    "izgled": {
+      "koza": "#e8b08a",
+      "kosa": "#b9b3c4",
+      "frizura": "kratka",
+      "brada": true,
+      "star": true,
+      "pokrivalo": "silterica",
+      "bojaPokrivala": "#3a5a4a",
+      "gore": "#4a5f7a",
+      "dolje": "#6b5a44",
+      "tregeri": "#c9a24a",
+      "pozadina": "#8fb0ae"
+    }
+  },
+  "cadwell": {
+    "ime": "Gospodin Cadwell",
+    "izgled": {
+      "koza": "#f0c4a0",
+      "kosa": "#5a3626",
+      "frizura": "celav",
+      "brkovi": true,
+      "gore": "#6a3a86",
+      "dolje": "#4a2f3a",
+      "pregaca": "#fffaf0",
+      "pozadina": "#d9b8e4"
     }
   },
   "gwen": {

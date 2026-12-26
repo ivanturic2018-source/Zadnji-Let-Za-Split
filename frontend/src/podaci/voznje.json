@@ -1,7 +1,7 @@
 {
   "dublin": {
     "do": "belfast",
-    "minute": 110,
+    "minute": 100,
     "vozilo": "posta",
     "brzina": 96,
     "krajolik": "irska",
@@ -129,7 +129,7 @@
   },
   "belfast": {
     "do": "loch-ness",
-    "minute": 90,
+    "minute": 80,
     "vozilo": "hidroavion",
     "brzina": 80,
     "krajolik": "let",
@@ -248,7 +248,7 @@
   },
   "loch-ness": {
     "do": "edinburgh",
-    "minute": 180,
+    "minute": 150,
     "vozilo": "razgled",
     "brzina": 88,
     "krajolik": "skotska",
@@ -367,8 +367,114 @@
     "dolazak": "Mate je zaspao pod snijegom kao pod dekom.\nHamish je i njega uvrstio u razgled."
   },
   "edinburgh": {
+    "do": "edinburgh-podzemlje",
+    "minute": 10,
+    "vozilo": "riksa",
+    "brzina": 170,
+    "krajolik": "stari-grad",
+    "snijeg": true,
+    "vozi": "Morag, rikša bez kočnice",
+    "dijelovi": [
+      {
+        "redci": [
+          {
+            "tko": "angus",
+            "tekst": "Stoj! Gdje su gajde?! Sve su ostale u prolazima ispod starog grada! Ondje smo jučer vježbali!"
+          },
+          {
+            "tko": "agnes",
+            "tekst": "Bez gajdi nema klana, a bez klana nema vagona. Red je red. Čekam vas, ali samo na drugom kolosijeku."
+          },
+          {
+            "tko": "mate",
+            "tekst": "Kako se silazi u podzemlje?"
+          },
+          {
+            "tko": "morag",
+            "tekst": "Legenda kaže: rikšom! Drži se! Legenda ne kaže za što!"
+          }
+        ]
+      },
+      {
+        "redci": [
+          {
+            "tko": "morag",
+            "tekst": "Legenda kaže da je lijevo stara tržnica! Bila je! Desno je katedrala! I ona je bila!"
+          },
+          {
+            "tko": "mate",
+            "tekst": "Vozite malo polakše!"
+          },
+          {
+            "tko": "morag",
+            "tekst": "Legenda kaže da rikša nema kočnice! A povijest nema kraj! Dakle, godine 1645..."
+          },
+          {
+            "tko": null,
+            "slika": "portret-jozo",
+            "naslov": "Jozo",
+            "tekst": "(Jozo je raširio krila. Tehnički gledano, ovo je let.)"
+          }
+        ]
+      }
+    ],
+    "pitanje": "Što ćeš učiniti na nizbrdici?",
+    "odgovori": [
+      {
+        "natpis": "Ima li ovo kočnicu?",
+        "ucinak": {
+          "energija": -5
+        },
+        "poslije": [
+          {
+            "tko": "morag",
+            "tekst": "Legenda kaže da jest! Ali je i ona ostala dolje, 2011.!"
+          },
+          {
+            "tko": "mate",
+            "tekst": "Nisam trebao pitati."
+          }
+        ]
+      },
+      {
+        "natpis": "Pričajte dalje.",
+        "ucinak": {
+          "energija": -5,
+          "novac": 5
+        },
+        "poslije": [
+          {
+            "tko": "morag",
+            "tekst": "Legenda kaže da me nitko nikad nije slušao do kraja! Evo ti pet funti natrag od karte!"
+          },
+          {
+            "tko": "mate",
+            "tekst": "Nisam ni platio kartu!"
+          },
+          {
+            "tko": "morag",
+            "tekst": "Legenda kaže: šuti i uzmi!"
+          }
+        ]
+      },
+      {
+        "natpis": "Zatvori oči.",
+        "ucinak": {
+          "energija": 5
+        },
+        "poslije": [
+          {
+            "tko": null,
+            "tekst": "(Mate je zatvorio oči. Morag također. Uvijek to radi u ovom zavoju.)"
+          }
+        ]
+      }
+    ],
+    "dolazak": "Posljednjih sto metara prošli su bez kotača.\nI, prema legendi, bez vriska."
+  },
+  "edinburgh-podzemlje": {
     "do": "manchester",
-    "minute": 215,
+    "minute": 180,
     "vozilo": "vlak",
     "brzina": 110,
     "krajolik": "pruga",
@@ -377,6 +483,10 @@
     "dijelovi": [
       {
         "redci": [
+          {
+            "tko": "angus",
+            "tekst": "Gajde su opet na okupu! Klan je opet klan! Drugi kolosijek, svi u vagon!"
+          },
           {
             "tko": "agnes",
             "tekst": "Dame i gospodo, ovo je tihi vagon. Molim vas za tišinu do Manchestera."
@@ -505,8 +615,8 @@
     "dolazak": "Mate je zaspao u taktu.\nKlan ga je tiho otpratio. Čulo se do Liverpoola."
   },
   "manchester": {
-    "do": "llanfair",
-    "minute": 120,
+    "do": "birmingham",
+    "minute": 60,
     "vozilo": "kosti",
     "brzina": 92,
     "krajolik": "engleska",
@@ -517,7 +627,7 @@
         "redci": [
           {
             "tko": "trevor",
-            "tekst": "Do Llanfaira ima dva sata. Bez stajanja je sat i pol."
+            "tekst": "Do Birminghama ima sat vremena. Bez stajanja je pola."
           },
           {
             "tko": "mate",
@@ -637,11 +747,132 @@
         ]
       }
     ],
-    "dolazak": "Mate je zaspao između dva zahoda.\nKombi je stao još šest puta. Možda sedam."
+    "dolazak": "Mate je zaspao između dva zahoda.\nTrevor je naglo skrenuo. Sjetio se nečega iz 1998."
+  },
+  "birmingham": {
+    "do": "llanfair",
+    "minute": 100,
+    "vozilo": "curry",
+    "brzina": 104,
+    "krajolik": "wales",
+    "vozi": "Priya, dostavni kombi",
+    "dijelovi": [
+      {
+        "redci": [
+          {
+            "tko": "priya",
+            "tekst": "Curry straga, čokolada u sredini, vi naprijed. Tako se slaže i torta."
+          },
+          {
+            "tko": "mate",
+            "tekst": "Zašto miješate mjenjačem?"
+          },
+          {
+            "tko": "priya",
+            "tekst": "Ne miješam. Četvrta brzina samo traži lagano kružno. I malo soli."
+          },
+          {
+            "tko": null,
+            "slika": "portret-jozo",
+            "naslov": "Jozo",
+            "tekst": "(Jozo je sjeo kraj posude s rižom. Obiteljski ručak se ne napušta.)"
+          }
+        ]
+      },
+      {
+        "redci": [
+          {
+            "tko": "mate",
+            "tekst": "Koliko još ima do Walesa?"
+          },
+          {
+            "tko": "priya",
+            "tekst": "Pola žlice."
+          },
+          {
+            "tko": "mate",
+            "tekst": "Velike ili male?"
+          },
+          {
+            "tko": "priya",
+            "tekst": "Napokon netko postavlja prava pitanja."
+          }
+        ]
+      },
+      {
+        "dogadaj": "bala-inje",
+        "redci": [
+          {
+            "tko": "priya",
+            "tekst": "Vidiš onu maglu? To je luk. Netko u dolini prži luk na prejakoj vatri. Osjetim odavde."
+          }
+        ]
+      }
+    ],
+    "pitanje": "Iza sjedala nešto divno miriši. Što ćeš?",
+    "odgovori": [
+      {
+        "natpis": "Smijem li probati?",
+        "ucinak": {
+          "energija": 5
+        },
+        "poslije": [
+          {
+            "tko": "priya",
+            "tekst": "Jednu žlicu. Mojom mjerom, ne tvojom."
+          },
+          {
+            "tko": null,
+            "tekst": "(Mjera je bila lopatica za snijeg.)"
+          }
+        ]
+      },
+      {
+        "natpis": "Koliko je ljuto?",
+        "ucinak": {
+          "energija": -5,
+          "novac": 5
+        },
+        "poslije": [
+          {
+            "tko": "priya",
+            "tekst": "Probaj onu crvenu. Ako progovoriš u roku od minute, dajem ti pet funti."
+          },
+          {
+            "tko": "mate",
+            "tekst": "Mmmh... dob... ro... je."
+          },
+          {
+            "tko": "priya",
+            "tekst": "Pedeset osam sekundi! Kapa dolje, evo ti pet funti i mlijeko."
+          }
+        ]
+      },
+      {
+        "natpis": "Jozo, ne.",
+        "ucinak": {
+          "kulen": -2,
+          "energija": 5
+        },
+        "poslije": [
+          {
+            "tko": null,
+            "slika": "portret-jozo",
+            "naslov": "Jozo",
+            "tekst": "(Jozo je pogledao Matu. Pa rižu. Pa opet Matu. Riža je manja za jednu porciju.)"
+          },
+          {
+            "tko": "priya",
+            "tekst": "Pustite ga, ima profinjen ukus. Uz rižu mi samo odrežite malo toga crvenoga. Za ravnotežu."
+          }
+        ]
+      }
+    ],
+    "dolazak": "Mate je zaspao između riže i pralinki.\nSanjao je menu od dvanaest slijedova."
   },
   "llanfair": {
     "do": "coopers-hill",
-    "minute": 210,
+    "minute": 180,
     "vozilo": "sirar",
     "brzina": 88,
     "krajolik": "wales",
@@ -758,7 +989,7 @@
   },
   "coopers-hill": {
     "do": "swindon",
-    "minute": 45,
+    "minute": 40,
     "vozilo": "zavoji",
     "brzina": 96,
     "krajolik": "sela",
@@ -881,7 +1112,7 @@
   },
   "swindon": {
     "do": "london",
-    "minute": 90,
+    "minute": 80,
     "vozilo": "moris",
     "brzina": 100,
     "krajolik": "sela",

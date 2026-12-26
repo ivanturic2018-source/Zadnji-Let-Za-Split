@@ -1,6 +1,6 @@
 # Bilješke: Zadnji let za Split
 
-Stanje na 26. 12. 2026.: **gotovo je svih 12 koraka.** Puni zahtjevi su u [PROMPT.md](PROMPT.md), a kako se igra pokreće u [README.md](../README.md).
+Stanje na 26. 12. 2026.: **gotovi su svih 12 koraka i dva dodatna levela (koraci 13 do 15).** Puni zahtjevi su u [PROMPT.md](PROMPT.md) i [Ostali_Leveli.md](Ostali_Leveli.md), a kako se igra pokreće u [README.md](../README.md).
 
 Igra se od uvodne priče do odjavne špice, sa svih šest završetaka. Tajni level, vitrina i odjeća su gotovi. Igra i ljestvica su na internetu.
 
@@ -9,13 +9,15 @@ Igra se od uvodne priče do odjavne špice, sa svih šest završetaka. Tajni lev
 | 1 | Dublin | Paketi | Žig | Siobhan, poštanski kombi | gotovo |
 | 2 | Belfast | Hidroavion | Konop | Maeve, hidroavion | gotovo |
 | 3 | Loch Ness | Nessie | Patke | Hamish, bus bez krova | gotovo |
-| 4 | Edinburgh | Kilt na vjetru | Krava | Angus i klan, noćni vlak | gotovo |
-| 5 | Manchester | Penali | Crta | Trevor i "Stare kosti", kombi | gotovo |
-| 6 | Llanfair | Ploča | Karte | Gareth, kombi s kolutom sira | gotovo |
-| 7 | Cooper's Hill | Kolut sira | Zavoji | Colin, kombi pun zavoja | gotovo |
-| 8 | Swindon | Mini Moris | Raskrižje | Mate vozi Morisa, gospodin Sorry je suvozač | gotovo |
-| 9 | London | Kolo na dvoru | Žličice | Kraljica, zlatna kočija | gotovo |
-| 10 | Aerodrom | Pokretne trake | Kolica | trk do izlaza 99, pa avion | gotovo |
+| 4 | Edinburgh | Kilt na vjetru | Krava | Morag, rikša bez kočnice | gotovo |
+| 5 | Edinburgh, podzemlje | Gajde u mraku | Svijeće | Angus i klan, noćni vlak | gotovo |
+| 6 | Manchester | Penali | Crta | Trevor i "Stare kosti", kombi | gotovo |
+| 7 | Birmingham | Uski brod | Pralinke | Priya, dostavni kombi | gotovo |
+| 8 | Llanfair | Ploča | Karte | Gareth, kombi s kolutom sira | gotovo |
+| 9 | Cooper's Hill | Kolut sira | Zavoji | Colin, kombi pun zavoja | gotovo |
+| 10 | Swindon | Mini Moris | Raskrižje | Mate vozi Morisa, gospodin Sorry je suvozač | gotovo |
+| 11 | London | Kolo na dvoru | Žličice | Kraljica, zlatna kočija | gotovo |
+| 12 | Aerodrom | Pokretne trake | Kolica | trk do izlaza 99, pa avion | gotovo |
 | tajno | Stonehenge, 2500. pr. Kr. | Blokovi | nema | Moris kroz maglu | gotovo |
 
 ---
@@ -127,23 +129,40 @@ Repozitorij: <https://github.com/ivanturic2018-source/Zadnji-Let-Za-Split>
 - [x] "Kolo na dvoru": 31 % manje promašaja (dulji prozor, manje brzih koraka i kruna, strelice putuju sporije)
 - [x] "Mini Moris": 35 do 39 % manje udaraca (šira cesta, rjeđe smetnje i promet, dulji predah nakon udarca, sporiji protivnik), a za "Odlično" se smiju tri udarca
 
+### Koraci 13 do 15: podzemlje i Birmingham
+- [x] Edinburško podzemlje: mrak s krugom svjetla oko Mate, lampe, voda sa svoda, Morag, duh Hector i Angus na vrhu stuba, posao sa svijećama
+- [x] Mini igra "Gajde u mraku": labirint je svaki put drugi i uvijek prohodan (za to postoji test)
+- [x] Birmingham: kanal, neon, Priya, Barry i gospodin Cadwell, mali avion, posao s pralinkama
+- [x] Mini igra "Uski brod": tri ustave, patke, tuđi brodovi i klizanje
+- [x] Vožnje rikšom i Priyinim kombijem, nova trajanja (zbroj 1030 minuta, najbrži put i dalje 1510)
+- [x] Novi mamini pozivi, karta, trk, špica, vitrina i ljestvica s dvanaest mjesta
+- [x] Bodovi do 3075, nove granice i mjesta u backendu; Legenda traži 12 suvenira i 11 poziva
+- [x] Stara spremljena igra se učita, a level koji je prošla preskoči; mama za njega ništa ne predbacuje
+- [x] Cijela igra s dvanaest mjesta prijeđena automatskim igračem četiri puta, i jednom iz stare spremljene igre
+
 ### Usput napravljeno prije reda
 - [x] Irska, škotska, engleska, velška i dvorska melodija te melodije svih deset mini igara (korak 10)
 - [x] Zvukovi: avion, brodska sirena, poštanska traka s razglasom, žig, fotoaparat, gajde, grgljanje, vjetar, zviždaljka, udarac lopte, dugačka najava, navijanje, vlak, truba Morisa, kotrljanje, svatovi (korak 10)
 - [x] Rok, bodovi, granice i popis mjesta u backendu, jer testovi traže da se slažu s igrom (korak 11)
 - [x] Stari razgovori, vožnje, mini igre, poslovi i Varaždin obrisani iz `zadnji-let/` (korak 10)
 
-Provjere: 264 testa za igru i 100 za backend prolaze, provjera tipova je bez grešaka.
+Provjere: 284 testa za igru i 100 za backend prolaze, provjera tipova je bez grešaka.
 
 ---
 
 ## Što treba provjeriti čovjek
-- [ ] Odigrati svih deset mjesta, tajni level i kraj i javiti je li težina dobra
+- [ ] Odigrati svih dvanaest mjesta, tajni level i kraj i javiti je li težina dobra
 - [ ] Poslušati melodije i zvukove; provjereno je samo da note popune taktove
 - [ ] Isprobati nove strelice na pravom mobitelu; dosad su provjerene samo u pregledniku na računalu
 - [ ] Upisati se na ljestvicu na internetu; pravi upis isproban je samo na računalu
 
 ## Odluke
+- Legenda je i dalje moguća, ali ne više s načinom B u svakom mjestu: tako se zakasni 45 minuta. Automatski igrač dobio ju je u 15:05, uz način C kad ima osam funti i odgovore u vožnji koji donose novac.
+- U Birmingham se najčešće stigne noću, pa nitko ne govori "dobro jutro". Tko stigne po danu, zatekne sivo nebo iz dokumenta.
+- Angusovo otkriće da nema gajdi odigra se na početku vožnje rikšom, jer se ondje i dogodi: na kolodvoru.
+- "Gajde u mraku": svakih nekoliko sekundi nota na rubu svjetla pokaže prema najbližem dijelu, a kad su svi tu, prema izlazu. Bez toga je traženje bilo samo sreća.
+- "Uski brod": svaka patka pliva uz svoju obalu, pa uvijek postoji slobodan prolaz. Peti udarac odmah završi igru.
+- Stari rezultati na ljestvici nemaju nova mjesta, pa im je taj redak prazan.
 - Svi likovi ostaju izmišljeni, pa i gospodin Sorry ostaje u igri kakav jest.
 - Na mobitelu smjer u križu određuje kut palca od sredine (`sustavi/kriz.ts`). Zadatak kojem trebaju i kosi smjerovi ima `"koso"` među svojim gumbima u JSON-u.
 - Siobhan, Maeve, Hamish, Angus, Trevor, Gareth, Colin, Penny, Percival i Beverly vode izbor A, B ili C; ostali likovi u tim mjestima su sporedni.
@@ -159,7 +178,7 @@ Provjere: 264 testa za igru i 100 za backend prolaze, provjera tipova je bez gre
 - Titula "Sir" ovisi o tome je li ples odigran, a ne o ocjeni.
 - Ime nove slike prvo provjeri u `registar.ts`: stara slika istog imena pregazi novu (tako je nova palača prvo bila splitska).
 - "Pokretne trake": labirint je svaki put drugi, a do kulena se uvijek može doći (za to postoji test). Svakih 9 sekundi zazvoni i sve trake okrenu smjer. U lakšoj igri se ne okreću.
-- Matin poziv mami na aerodromu ne košta vrijeme i ne broji se među devet maminih poziva.
+- Matin poziv mami na aerodromu ne košta vrijeme i ne broji se među jedanaest maminih poziva.
 - Trk vide i oni koji kasne, samo s drugim rečenicama.
 - Tko stigne na vrijeme: trk, avion, završetak, špica. Tko zakasni: trk, završetak, zora sa Stipom, špica.
 - U scenama nakon leta sat pokazuje kad se događaju (npr. 24.12. 23:40), a u špici i bodovima ostaje vrijeme dolaska.
@@ -179,7 +198,7 @@ Provjere: 264 testa za igru i 100 za backend prolaze, provjera tipova je bez gre
 - Komentari se preuzimaju iz nove baze svaki put kad se igra pokrene na računalu na kojem je prijava u Cloudflare.
 - Tko u svakom mjestu obavi baš sve, stigne nakon roka. Vremena ima dovoljno za glavni problem, suvenir i mamin poziv u svakom mjestu.
 - Rezultat je zbroj poslanih brojki i provjerava se samo je li moguć. Tko zna programirati, može poslati izmišljen, ali moguć rezultat; bez registracije se to ne može spriječiti.
-- Pravila mini igara odvojena su od crtanja (`sustavi/trakaPaketa.ts`, `letHidroaviona.ts`, `jezero.ts`, `uspon.ts`, `penali.ts`, `slovaNaVjetru.ts`, `nizbrdo.ts`, `utrka.ts`, `kolo.ts`, `pokretneTrake.ts`, `blokovi.ts`), da ih može odigrati automatski igrač.
+- Pravila mini igara odvojena su od crtanja (`sustavi/trakaPaketa.ts`, `letHidroaviona.ts`, `jezero.ts`, `uspon.ts`, `penali.ts`, `slovaNaVjetru.ts`, `nizbrdo.ts`, `utrka.ts`, `kolo.ts`, `pokretneTrake.ts`, `blokovi.ts`, `podzemlje.ts`, `kanal.ts`), da ih može odigrati automatski igrač.
 
 ## Izmjerena težina
 Udio ocjena Odlično / Prolaz / Loše. "Spretan" i "spor" su procjena ljudi, a ne mjerenje na ljudima.
@@ -190,7 +209,9 @@ Udio ocjena Odlično / Prolaz / Loše. "Spretan" i "spor" su procjena ljudi, a n
 | Hidroavion | 99 / 1 / 0 % | 89 / 11 / 0 % | 1 / 41 / 58 % | 19 / 68 / 14 % |
 | Nessie | 99 / 1 / 0 % | 88 / 12 / 0 % | 13 / 75 / 12 % | 98 / 2 / 0 % |
 | Kilt na vjetru | 99 / 1 / 0 % | 56 / 44 / 1 % | 1 / 45 / 54 % | 71 / 29 / 0 % |
+| Gajde u mraku | 98 / 2 / 0 % | 80 / 17 / 3 % | 22 / 26 / 53 % | 85 / 14 / 2 % |
 | Penali | 98 / 2 / 0 % | 55 / 43 / 2 % | 7 / 59 / 34 % | 46 / 47 / 7 % |
+| Uski brod | 86 / 14 / 0 % | 64 / 36 / 0 % | 1 / 44 / 56 % | 41 / 59 / 1 % |
 | Ploča | 96 / 4 / 0 % | 78 / 22 / 0 % | 9 / 90 / 2 % | 70 / 30 / 0 % |
 | Kolut sira | 99,7 / 0,3 / 0 % | 49 / 47 / 4 % | 0 / 21 / 79 % | 34 / 60 / 6 % |
 | Mini Moris | 100 / 0 / 0 % | 75 / 25 / 0 % | 2 / 98 / 0 % | 12 / 88 / 0 % |

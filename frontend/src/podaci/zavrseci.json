@@ -7,11 +7,15 @@
       "uvjet": {
         "naVrijeme": true,
         "kulen": 80,
-        "suvenira": 10,
-        "mamaPoziva": 9
+        "suvenira": 12,
+        "mamaPoziva": 11
       },
       "pozornica": {
-        "svjetlo": "svecano", "vrata": { "x": 152, "y": 164 },
+        "svjetlo": "svecano",
+        "vrata": {
+          "x": 152,
+          "y": 164
+        },
         "sat": "24.12. 23:50",
         "slojevi": [
           "nebo-noc",
@@ -116,7 +120,7 @@
             },
             {
               "tko": "mama",
-              "tekst": "I javio se svih devet puta. DEVET! Neka to netko zapiše!"
+              "tekst": "I javio se svih jedanaest puta. JEDANAEST! Neka to netko zapiše!"
             },
             {
               "tko": "percival",
@@ -848,7 +852,7 @@
     "propustenihOd": 3,
     "redak": {
       "tko": "mama",
-      "tekst": "I još nešto. Od devet poziva propustio si {broj}. Stajala sam iza ugla i gledala te kako gledaš u mobitel."
+      "tekst": "I još nešto. Zvala sam te {ukupno} puta, a {broj} puta se nisi javio. Stajala sam iza ugla i gledala te kako gledaš u mobitel."
     }
   },
   "kartica": {
@@ -1130,7 +1134,8 @@
       "mama": "Mama: {javio}",
       "javio": "javio se",
       "nijeJavio": "propušten poziv",
-      "uzivo": "prvi put zvao je on nju"
+      "uzivo": "prvi put zvao je on nju",
+      "preskoceno": "Kad je Mate ovuda prolazio,\nput još nije skretao ovamo."
     },
     "popis": [
       {
@@ -1156,8 +1161,10 @@
           "Siobhan, kojoj paketi govore",
           "Maeve, uz crveno svjetlo",
           "Hamish, kroz maglu",
+          "Morag, niz legendu",
           "Klan, na četrdeset gajdi",
           "Stare kosti, 611 godina",
+          "Priya, dvije žlice brže",
           "Gareth i vezani sir",
           "Colin, sa zavojima",
           "Mate, prvi put",
@@ -1183,6 +1190,24 @@
         ]
       },
       {
+        "naslov": "Još traži izlaz",
+        "redci": [
+          "Hector, od 1703."
+        ]
+      },
+      {
+        "naslov": "Rečenicu upravo završava",
+        "redci": [
+          "Barry..."
+        ]
+      },
+      {
+        "naslov": "Plakao od ljepote",
+        "redci": [
+          "Gospodin Cadwell, uz Margaretu"
+        ]
+      },
+      {
         "naslov": "Ispričao se",
         "redci": [
           "Gospodin Sorry, 4.112 puta"
@@ -1194,7 +1219,13 @@
           "14, 63, 27, 8, 99"
         ]
       },
-      { "ako": "tajna/gotovo", "naslov": "Na pauzi", "redci": ["Majstor Grom i ekipa, od 2500. prije Krista"] },
+      {
+        "ako": "tajna/gotovo",
+        "naslov": "Na pauzi",
+        "redci": [
+          "Majstor Grom i ekipa, od 2500. prije Krista"
+        ]
+      },
       {
         "naslov": "Čaj",
         "redci": [

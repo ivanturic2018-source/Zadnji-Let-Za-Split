@@ -3,9 +3,11 @@ import likoviJson from '../podaci/likovi.json';
 import opcenito from '../podaci/razgovori/opcenito.json';
 import aerodrom from '../podaci/razgovori/aerodrom.json';
 import belfast from '../podaci/razgovori/belfast.json';
+import birmingham from '../podaci/razgovori/birmingham.json';
 import coopersHill from '../podaci/razgovori/coopers-hill.json';
 import dublin from '../podaci/razgovori/dublin.json';
 import edinburgh from '../podaci/razgovori/edinburgh.json';
+import podzemlje from '../podaci/razgovori/edinburgh-podzemlje.json';
 import llanfair from '../podaci/razgovori/llanfair.json';
 import london from '../podaci/razgovori/london.json';
 import lochNess from '../podaci/razgovori/loch-ness.json';
@@ -102,7 +104,7 @@ export const opciTekstovi = opcenito as {
   polazak: { ostani: string };
 };
 
-const mjesta = { dublin, belfast, 'loch-ness': lochNess, edinburgh, manchester, llanfair, 'coopers-hill': coopersHill, swindon, london, aerodrom } as Partial<Record<ImeMjesta, TekstoviMjesta>>;
+const mjesta = { dublin, belfast, 'loch-ness': lochNess, edinburgh, 'edinburgh-podzemlje': podzemlje, manchester, birmingham, llanfair, 'coopers-hill': coopersHill, swindon, london, aerodrom } as Partial<Record<ImeMjesta, TekstoviMjesta>>;
 
 /** Glas prati izgled: brkovi su dublji, pundže i marame više, a svatko ima i svoju boju. */
 export function visinaGlasa(tko: ImeLika): number {

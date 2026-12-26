@@ -43,6 +43,8 @@ export const RASPOREDI = {
   },
   hidroavion: { slika: 'hidroavion', vozac: 'maeve', vozacX: 90, mateX: 67, putniciY: -18, jozo: { x: 48, y: -51 }, animacija: 'hidroavion-ide', leti: true },
   razgled: { slika: 'razgled', vozac: 'hamish', vozacX: 120, vozacY: -11, mateX: 58, putniciY: -42, jozo: { x: 88, y: -53 } },
+  // Otvorena je, pa se putnik vidi cijeli, a Morag sjedi na biciklu.
+  riksa: { slika: 'riksa', vozac: 'morag', vozacX: 73, vozacY: -13, mateX: 27, putniciY: -17, jozo: { x: 26, y: -58 } },
   vlak: {
     slika: 'vlak-klana',
     vozac: 'angus',
@@ -63,6 +65,15 @@ export const RASPOREDI = {
     uz: { lik: 'doris', x: 86 },
     jozo: { x: 72, y: -53 },
     unutra: { x: 52, y: -49, sirina: 58, visina: 24 },
+  },
+  curry: {
+    slika: 'kombi-curry-vozi',
+    vozac: 'priya',
+    vozacX: 76,
+    mateX: 25,
+    putniciY: -21,
+    jozo: { x: 66, y: -48 },
+    unutra: { x: 8, y: -44, sirina: 82, visina: 22 },
   },
   sirar: {
     slika: 'kombi-sir-vozi',

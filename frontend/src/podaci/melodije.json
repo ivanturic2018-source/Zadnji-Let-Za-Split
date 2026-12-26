@@ -35,6 +35,24 @@
     ],
     "note": "A4:2 D5:3 E5:1 F#5:2 E5:1 D5:1 E5:1 F#5:1 D5:2 A4:2 G4:2 C5:2 E5:2 D5:1 C5:1 D5:3 E5:1 F#5:4 G5:3 F#5:1 G5:2 B5:2 A5:2 F#5:1 D5:1 A4:4 C5:2 E5:2 G5:1 E5:1 C5:2 D5:6 -:2"
   },
+  "podzemlje": {
+    "tempo": 66,
+    "jacina": 0.8,
+    "njihaj": 0,
+    "glazbalo": "harfa",
+    "pratnja": "prebiranje",
+    "akordi": [
+      "D",
+      "D",
+      "C",
+      "D",
+      "G",
+      "D",
+      "C",
+      "D"
+    ],
+    "note": "A4:2 D5:3 E5:1 F#5:2 E5:1 D5:1 E5:1 F#5:1 D5:2 A4:2 G4:2 C5:2 E5:2 D5:1 C5:1 D5:3 E5:1 F#5:4 G5:3 F#5:1 G5:2 B5:2 A5:2 F#5:1 D5:1 A4:4 C5:2 E5:2 G5:1 E5:1 C5:2 D5:6 -:2"
+  },
   "engleska": {
     "tempo": 112,
     "jacina": 0.8,

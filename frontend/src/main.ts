@@ -1,5 +1,7 @@
 import Phaser from 'phaser';
 import { Blokovi } from './miniigre/Blokovi';
+import { Brod } from './miniigre/Brod';
+import { Gajde } from './miniigre/Gajde';
 import { Hidroavion } from './miniigre/Hidroavion';
 import { Kilt } from './miniigre/Kilt';
 import { KoloNaDvoru } from './miniigre/KoloNaDvoru';
@@ -77,7 +79,9 @@ const igra = new Phaser.Game({
     Hidroavion,
     Nessie,
     Kilt,
+    Gajde,
     Penali,
+    Brod,
     Ploca,
     Sir,
     Moris,

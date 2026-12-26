@@ -5,6 +5,7 @@ import krajevi from '../src/podaci/melodije.json';
 import zadaci from '../src/podaci/melodije-zadataka.json';
 import miniigre from '../src/podaci/miniigre.json';
 import mjesta from '../src/podaci/mjesta.json';
+import pravila from '../src/podaci/pravila.json';
 import voznje from '../src/podaci/voznje.json';
 import { boljaOcjena } from '../src/sustavi/pravila';
 import { duljinaZapisa, frekvencija, KRAJEVI, sloziMelodiju, ZADACI } from '../src/sustavi/melodija';
@@ -56,6 +57,13 @@ describe('mjesta', () => {
         naslov: expect.stringContaining('Suvenir'),
       });
     }
+  });
+
+  it('najbrži mogući put ostaje 1510 minuta, pa rok s dvanaest mjesta i dalje ostaje ostvariv', () => {
+    const vozi = Object.values(voznje).reduce((zbroj, { minute }) => zbroj + minute, 0);
+    const { osnovno, A } = pravila.radnje;
+    expect(vozi).toBe(1030);
+    expect(vozi + MJESTA.length * (osnovno.minute + A.minute)).toBe(1510);
   });
 
   it('svaka vožnja vodi u iduće mjesto na ruti', () => {

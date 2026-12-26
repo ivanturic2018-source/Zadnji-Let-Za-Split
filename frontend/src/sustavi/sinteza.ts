@@ -1,6 +1,6 @@
 import type { Glazbalo, Nota, Udaraljka } from './melodija';
 
-export type Zvuk = 'korak' | 'razgovor' | 'novac' | 'kulen' | 'mobitel' | 'uspjeh' | 'neuspjeh' | 'pijetao' | 'pogodak' | 'promasaj' | 'zig' | 'avion' | 'razglas' | 'sirena' | 'skljoc' | 'gajde' | 'grgljanje' | 'vjetar' | 'zvizdaljka' | 'udarac' | 'najava' | 'navijanje' | 'vlak' | 'truba' | 'kotrljanje' | 'svatovi' | 'zvono' | 'vatromet' | 'ispuh';
+export type Zvuk = 'korak' | 'razgovor' | 'novac' | 'kulen' | 'mobitel' | 'uspjeh' | 'neuspjeh' | 'pijetao' | 'pogodak' | 'promasaj' | 'zig' | 'avion' | 'razglas' | 'sirena' | 'skljoc' | 'gajde' | 'grgljanje' | 'vjetar' | 'zvizdaljka' | 'udarac' | 'najava' | 'navijanje' | 'vlak' | 'truba' | 'kotrljanje' | 'svatovi' | 'zvono' | 'vatromet' | 'ispuh' | 'kap' | 'brodsko-zvono';
 
 interface Ton {
   od: number;
@@ -185,6 +185,13 @@ export function odsvirajZvuk(zvuk: BaseAudioContext, cilj: AudioNode, ime: Zvuk,
     case 'zvono':
       // Aerodromski gong u tri tona, svaki malo viši od strpljenja
       for (const [i, od] of [659.3, 830.6, 987.8].entries()) t({ od, trajanje: 0.7, glasnoca: 0.13, val: 'sine', nakon: i * 0.2 });
+      break;
+    case 'kap':
+      // Tri kapi, a svaka s jekom
+      for (const [i, od] of [1320, 1180, 1480].entries()) for (const jeka of [0, 1, 2]) t({ od, do: od * 1.5, trajanje: 0.07, glasnoca: 0.15 / (1 + jeka * 1.6), val: 'sine', nakon: i * 0.42 + jeka * 0.13 });
+      break;
+    case 'brodsko-zvono':
+      for (const nakon of [0, 0.32, 1, 1.32]) for (const [od, glasnoca] of [[1046.5, 0.11], [2637, 0.05], [3951, 0.025]] as const) t({ od, trajanje: 0.9, glasnoca, val: 'sine', nakon });
       break;
     case 'vatromet':
       for (const i of [0, 1, 2]) {

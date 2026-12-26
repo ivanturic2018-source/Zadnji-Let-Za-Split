@@ -15,7 +15,7 @@ export interface Voznja {
   /** Koliko brzo prolazi krajolik, u pikselima u sekundi. */
   brzina: number;
   /** Što se vidi uz cestu. */
-  krajolik: 'irska' | 'let' | 'skotska' | 'pruga' | 'engleska' | 'wales' | 'sela' | 'autocesta';
+  krajolik: 'irska' | 'let' | 'skotska' | 'stari-grad' | 'pruga' | 'engleska' | 'wales' | 'sela' | 'autocesta';
   snijeg?: boolean;
   kisa?: boolean;
   /** Razgovor po dijelovima; svaki može početi nečim što se vidi na cesti. */

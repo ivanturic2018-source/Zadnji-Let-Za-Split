@@ -136,6 +136,7 @@ export class Spica extends Phaser.Scene {
     const odluka = odluke[mjesto];
     const ocjena = miniIgre[mjesto];
     const t = spica.karta;
+    if (!odluka && !ocjena) return t.preskoceno;
     const igraMjesta = miniigre[podaciMjesta(mjesto).miniigra as ImeMiniIgre].naziv;
     const poziv = !mama ? t.uzivo : mamaPozivi.includes(mjesto) ? t.javio : t.nijeJavio;
     return [

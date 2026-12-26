@@ -25,18 +25,18 @@
   "mama": {
     "citav": [
       { "tko": "mate", "tekst": "U Manchesteru, mama. Jesam. Čitav je, i suh. On jedini." },
-      { "tko": null, "zvuk": "gajde", "tekst": "(Iza mamina glasa zasviraju gajde. Puno njih. Skoro tiho.)" },
-      { "tko": "mate", "tekst": "Mama, jesu li to gajde?" },
-      { "tko": "mama", "tekst": "To je ekspres lonac." },
-      { "tko": "mate", "tekst": "Svira istu pjesmu kao klan u vlaku." },
-      { "tko": "mama", "tekst": "To je stari lonac, zna sve pjesme. Jesi mokar? Presvuci čarape!" }
+      { "tko": null, "zvuk": "kap", "tekst": "(Iza mamina glasa nešto kaplje, i to s jekom.)" },
+      { "tko": "mate", "tekst": "Mama, jesi li ti u nekom podrumu?" },
+      { "tko": "mama", "tekst": "To je slavina." },
+      { "tko": "mate", "tekst": "Ima li slavina duha? Netko se tamo žali na propuh." },
+      { "tko": "mama", "tekst": "To je vodoinstalater, star je. Jesi mokar? Presvuci čarape!" }
     ],
     "nacet": [
       { "tko": "mate", "tekst": "U Manchesteru, mama. Jesam. Kulen je u natjecateljskoj težini." },
       { "tko": "mama", "tekst": "On je tu težinu već pobijedio, Mate. Ne mora je braniti." },
-      { "tko": null, "zvuk": "gajde", "tekst": "(Iza mamina glasa zasviraju gajde. Puno njih. Skoro tiho.)" },
-      { "tko": "mate", "tekst": "Mama, jesu li to gajde?" },
-      { "tko": "mama", "tekst": "To je ekspres lonac. Kuham grah. Za četrdeset ljudi." }
+      { "tko": null, "zvuk": "kap", "tekst": "(Iza mamina glasa nešto kaplje, i to s jekom.)" },
+      { "tko": "mate", "tekst": "Mama, kaplje li to negdje?" },
+      { "tko": "mama", "tekst": "To je slavina. Kaplje od 1703. Hoću reći, od jučer." }
     ]
   },
   "tocke": {

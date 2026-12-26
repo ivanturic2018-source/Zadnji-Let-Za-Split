@@ -7,10 +7,9 @@ import { dobaDana, sat, type DobaDana } from './vrijeme';
 
 /** Sva mjesta na ruti, redom. */
 export const MJESTA = [
-  'dublin', 'belfast', 'loch-ness', 'edinburgh', 'manchester', 'llanfair', 'coopers-hill', 'swindon', 'london', 'aerodrom',
+  'dublin', 'belfast', 'loch-ness', 'edinburgh', 'edinburgh-podzemlje', 'manchester', 'birmingham', 'llanfair', 'coopers-hill', 'swindon', 'london', 'aerodrom',
 ] as const;
 export type ImeMjesta = (typeof MJESTA)[number];
-
 
 interface Polozaj {
   x: number;
@@ -59,6 +58,8 @@ export interface PodaciMjesta {
   snijeg?: boolean;
   /** Snijeg nosi jak vjetar, pa pada ukoso i brže. */
   vjetar?: boolean;
+  /** Pod zemljom: vidi se samo oko Mate i lampi, a sa svoda kaplje. */
+  mrak?: boolean;
   /** Lokve na cesti, [lijevi rub, širina]; Mate se u njima zrcali. */
   lokve?: number[][];
   /** Predmeti kojih više nema kad je glavni problem riješen. */
@@ -66,7 +67,7 @@ export interface PodaciMjesta {
   /** Colin ga je zamotao, pa se u uvodu vidi mumija. */
   dolaziUZavojima?: boolean;
   /** Vozilo kojim je Mate stigao i koje nakon uvoda odlazi. */
-  dolazak?: Polozaj & { vozilo: VrstaVozila; /** Odleti, umjesto da se odveze. */ uzlet?: boolean; /** Uleti bez kočnica i ostane gdje je stao. */ uleti?: boolean; /** Vrati se natraške, jer se ne zna okrenuti. */ natraske?: boolean };
+  dolazak?: Polozaj & { vozilo: VrstaVozila; /** Odleti, umjesto da se odveze. */ uzlet?: boolean; /** Uleti bez kočnica i ostane gdje je stao. */ uleti?: boolean; /** Boje onoga što pritom razleti; bez toga lišće živice. */ krhotine?: string[]; /** Vrati se natraške, jer se ne zna okrenuti. */ natraske?: boolean };
   /** Ispod upute ide tamna podloga, jer se na pijesku ne bi vidjela. */
   svijetloTlo?: boolean;
   /** Stoji dok igrač ne krene; na mobitelu, ako postoji, ona za gumbe na ekranu. */

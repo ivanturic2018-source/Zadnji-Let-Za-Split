@@ -2,7 +2,7 @@
 
 **Igraj odmah, i na mobitelu:** <https://ivanturic2018-source.github.io/Zadnji-Let-Za-Split/>
 
-2D pixel art igra na hrvatskom, nastavak igre [Zadnji bus za Split](https://ivanturic2018-source.github.io/Zadnji-Bus-Za-Split/). Drugi kulen tete Kate postao je prvak svijeta i ima kartu za zadnji let za Split prije Božića. Mate nema. Od Dublina do aerodroma u Londonu ima deset mjesta, jednog pijetla i premalo vremena.
+2D pixel art igra na hrvatskom, nastavak igre [Zadnji bus za Split](https://ivanturic2018-source.github.io/Zadnji-Bus-Za-Split/). Drugi kulen tete Kate postao je prvak svijeta i ima kartu za zadnji let za Split prije Božića. Mate nema. Od Dublina do aerodroma u Londonu ima dvanaest mjesta, jednog pijetla i premalo vremena.
 
 - `frontend/` je cijela igra (Phaser 3, TypeScript, Vite). Radi i sama.
 - `backend/` je ljestvica najboljih i primanje komentara (Express, TypeScript, SQLite).
@@ -66,7 +66,7 @@ Igra se sprema sama, a "Nastavi" vraća tamo gdje je Mate stao. Tko su mini igre
 
 Rade samo uz `npm.cmd run dev`, a uz njih se ništa trajno ne sprema:
 
-- <http://localhost:5174/?mjesto=dublin> kreće ravno u Dublinu; isto rade `belfast`, `loch-ness`, `edinburgh`, `manchester`, `llanfair`, `coopers-hill`, `swindon`, `london` i `aerodrom`. Može i `&kulen=30`, `&novac=5`, `&energija=20` ili `&minute=600`.
+- <http://localhost:5174/?mjesto=dublin> kreće ravno u Dublinu; isto rade `belfast`, `loch-ness`, `edinburgh`, `edinburgh-podzemlje`, `manchester`, `birmingham`, `llanfair`, `coopers-hill`, `swindon`, `london` i `aerodrom`. Može i `&kulen=30`, `&novac=5`, `&energija=20` ili `&minute=600`.
 - <http://localhost:5174/?mjesto=dublin&uvod> kreće od odlaska aviona.
 - <http://localhost:5174/?zavrsetak=legenda> kreće od završetka; isto rade `prvak`, `sin`, `medalja`, `badnjak` i `smjena`. Uz `&od=trk`, `&od=obrat` ili `&od=spica` kreće od te scene.
 - <http://localhost:5174/?tajna=putokaz> kreće od putokaza za tajni level; isto rade `gradiliste`, `cijel`, `palo` i `povratak`.
@@ -133,7 +133,7 @@ npm.cmd run provjera
 Težina mini igara, izmjerena automatskim igračima, iz mape `frontend`:
 
 ```powershell
-$env:VITE_TEZINA=1; npx.cmd vitest run testovi/paketi.test.ts testovi/hidroavion.test.ts testovi/nessie.test.ts testovi/kilt.test.ts testovi/penali.test.ts testovi/slova.test.ts testovi/sir.test.ts testovi/moris.test.ts testovi/kolo.test.ts testovi/trake.test.ts testovi/blokovi.test.ts --silent=false; Remove-Item Env:VITE_TEZINA
+$env:VITE_TEZINA=1; npx.cmd vitest run testovi/paketi.test.ts testovi/hidroavion.test.ts testovi/nessie.test.ts testovi/kilt.test.ts testovi/podzemlje.test.ts testovi/penali.test.ts testovi/kanal.test.ts testovi/slova.test.ts testovi/sir.test.ts testovi/moris.test.ts testovi/kolo.test.ts testovi/trake.test.ts testovi/blokovi.test.ts --silent=false; Remove-Item Env:VITE_TEZINA
 ```
 
 ## Ako nešto ne radi
@@ -142,4 +142,4 @@ $env:VITE_TEZINA=1; npx.cmd vitest run testovi/paketi.test.ts testovi/hidroavion
 - **Port 5174 ili 3002 je zauzet:** igra ili ljestvica već radi u drugom terminalu.
 - **"Ljestvica trenutno nije dostupna":** provjeri internetsku vezu i adresu u `frontend/.env`. Ako koristiš ljestvicu na računalu, na <http://localhost:3002/api/zdravlje> treba pisati `{"ok":true}`.
 
-Puni zahtjevi su u [PROMPT.md](spisi_o_igri/PROMPT.md), a odluke i ograničenja u [BILJESKE.md](spisi_o_igri/BILJESKE.md).
+Puni zahtjevi su u [PROMPT.md](spisi_o_igri/PROMPT.md) i [Ostali_Leveli.md](spisi_o_igri/Ostali_Leveli.md), a odluke i ograničenja u [BILJESKE.md](spisi_o_igri/BILJESKE.md).

@@ -11,7 +11,9 @@ import stonehenge from '../podaci/stonehenge.json';
 import type { Posao } from '../poslovi/Posao';
 import { napraviPosao } from '../poslovi/poslovi';
 import { DUBINA } from '../sucelje/dubine';
+import { Kaplje } from '../sucelje/Kaplje';
 import { Kisa } from '../sucelje/Kisa';
+import { Mrak } from '../sucelje/Mrak';
 import { OkvirRazgovora } from '../sucelje/OkvirRazgovora';
 import { opisUcinka, ponudi } from '../sucelje/ponudi';
 import { Snijeg } from '../sucelje/Snijeg';
@@ -49,6 +51,8 @@ const DOSEG = 22;
 const RAZMAK_U_RAZGOVORU = 14;
 /** Koliko snijeg ide ukoso ondje gdje puše, u pikselima u sekundi. */
 const VJETAR_U_MJESTU = 46;
+/** Pod zemljom: dokle svijetle Matina svijeća i zidne lampe, i koliko je tamno drugdje. */
+const SVJETLA = { mate: 78, lampa: 62, gustoca: 0.7 };
 /** Uputa pri dnu ekrana; na mobitelu je pomaknuta, da je ne prekriju gumbi za hodanje. */
 const UPUTA_X = { tipke: 10, dodir: 64 };
 
@@ -89,7 +93,10 @@ export class Mjesto extends Phaser.Scene {
   private mate!: Phaser.GameObjects.Sprite;
   private kulen!: Phaser.GameObjects.Image;
   private jozo!: Phaser.GameObjects.Sprite;
-  private oborine?: Kisa | Snijeg;
+  private oborine?: Kisa | Snijeg | Kaplje;
+  private mrak?: Mrak;
+  /** Lampe na mapi koje svijetle kroz mrak. */
+  private lampe: { x: number; y: number }[] = [];
   /** Matine noge naopako, vide se samo iznad lokve. */
   private odraz?: Phaser.GameObjects.Image;
   private sjaj?: Phaser.GameObjects.Sprite;
@@ -157,8 +164,13 @@ export class Mjesto extends Phaser.Scene {
     this.mate = this.prizor.dodaj(this.add.sprite(this.x, tlo, 'mate').setOrigin(0.5, 1).setDepth(tlo));
     dodajKorake(this.mate);
 
-    const { kisa, snijeg, vjetar, lokve } = this.mjesto;
-    this.oborine = kisa ? new Kisa(this, DUBINA.oznake - 10) : snijeg ? new Snijeg(this, DUBINA.oznake - 10, undefined, vjetar ? VJETAR_U_MJESTU : 0) : undefined;
+    const { kisa, snijeg, vjetar, lokve, mrak } = this.mjesto;
+    this.oborine = kisa ? new Kisa(this, DUBINA.oznake - 10) : snijeg ? new Snijeg(this, DUBINA.oznake - 10, undefined, vjetar ? VJETAR_U_MJESTU : 0) : mrak ? new Kaplje(this, tlo + 20, this.mjesto.sirina, 30, tlo + 3) : undefined;
+    this.mrak = mrak ? new Mrak(this, DUBINA.oznake - 20, SVJETLA.gustoca) : undefined;
+    this.lampe = this.mjesto.predmeti.filter(({ svjetla }) => svjetla).map(({ slika, x, y }) => {
+      const { width, height } = this.textures.get(slika).get();
+      return { x: x + width / 2, y: y - height * 0.45 };
+    });
     this.odraz = lokve
       ? this.add.image(0, tlo + 5, 'mate').setOrigin(0.5, 0).setFlipY(true).setAlpha(0.4).setTint(0x9fb6d0).setDepth(1)
       : undefined;
@@ -297,6 +309,7 @@ export class Mjesto extends Phaser.Scene {
     this.cameras.main.scrollX = Phaser.Math.Clamp(this.mate.x - SIRINA / 2, 0, this.mjesto.sirina - SIRINA);
     uskladiKulen(this.kulen, this.mate, igra.sada.kulen);
     if (!this.mate.visible || (this.mjesto.kulenOdeKadRijeseno && this.ime in igra.sada.odluke)) this.kulen.setVisible(false);
+    this.osvijetli();
     if (!this.odraz) return;
     const uLokvi = this.mjesto.lokve!.some(([x, sirina]) => this.x > x! + 6 && this.x < x! + sirina! - 6);
     this.odraz
@@ -306,6 +319,18 @@ export class Mjesto extends Phaser.Scene {
       .setFlipX(this.mate.flipX)
       // Lokva je plića od Mate, pa se vidi samo 14 redaka, od stopala naviše.
       .setCrop(0, 0, 16, 14);
+  }
+
+  /** Mrak se povuče od Mate i od svake lampe. */
+  private osvijetli(): void {
+    if (!this.mrak) return;
+    const { scrollX } = this.cameras.main;
+    // Dok se radi posao, slika je cijela osvijetljena svijećama.
+    const svjetla = this.posao ? [{ x: SIRINA / 2, y: VISINA / 2, polumjer: SIRINA * 1.7 }] : [
+      { x: this.mate.x - scrollX, y: this.mjesto.tlo - 16, polumjer: SVJETLA.mate },
+      ...this.lampe.map(({ x, y }) => ({ x: x - scrollX, y, polumjer: SVJETLA.lampa })),
+    ];
+    this.mrak.osvjezi(svjetla);
   }
 
   /* ---------- Što se može učiniti ---------- */
@@ -642,7 +667,7 @@ export class Mjesto extends Phaser.Scene {
     });
   }
 
-  /** Moris bez kočnica: kroz živicu, uz lišće, i stane tek kad mu se da. */
+  /** Vozilo bez kočnica: Moris kroz živicu, rikša kroz bačve. Stane tek kad mu se da. */
   private async uleti(vozilo: Vozilo, x: number): Promise<void> {
     // Tko je u vozilu, ne može u isto vrijeme stajati u vrtu.
     const putnici = this.osobe.filter(({ lik }) => vozilo.gdje(lik) !== undefined);
@@ -651,14 +676,15 @@ export class Mjesto extends Phaser.Scene {
     vozilo.x = x - 230;
     // Prvo se čuje da kočnica nema, a tek onda se to i vidi.
     await this.razgovor.prikazi(this.tekstovi.uvod.slice(0, 1));
-    sviraj('truba');
+    const { krhotine } = this.mjesto.dolazak!;
+    sviraj(krhotine ? 'kotrljanje' : 'truba');
     await new Promise<void>((stao) => {
       this.tweens.add({ targets: vozilo, x, duration: 900, ease: 'Quad.easeOut', onComplete: () => stao() });
       this.time.delayedCall(260, () => {
         sviraj('promasaj', 0.8);
         this.cameras.main.shake(320, 0.012);
         for (let i = 0; i < 18; i++) {
-          const list = this.add.rectangle(x + 30 + Math.random() * 60, 120, 3, 2, i % 3 ? 0x2f6a48 : 0x93cc7c).setDepth(160);
+          const list = this.add.rectangle(x + 30 + Math.random() * 60, 120, 3, 2, krhotine ? Phaser.Display.Color.HexStringToColor(krhotine[i % krhotine.length]!).color : i % 3 ? 0x2f6a48 : 0x93cc7c).setDepth(160);
           this.tweens.add({ targets: list, x: list.x + Phaser.Math.Between(-60, 90), y: { from: 118 - Math.random() * 30, to: 152 }, angle: 360, duration: 900 + Math.random() * 700, onComplete: () => list.destroy() });
         }
       });

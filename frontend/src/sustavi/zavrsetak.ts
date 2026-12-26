@@ -2,6 +2,7 @@ import podaci from '../podaci/zavrseci.json';
 import type { Stanje } from './pravila';
 import { MJESTA, podaciMjesta } from './mjesto';
 import type { Redak } from './razgovori';
+import { popuni } from './tekst';
 import { naVrijeme } from './vrijeme';
 
 interface Polozaj {
@@ -77,7 +78,7 @@ export const zavrseci = podaci.zavrseci as Zavrsetak[];
 /** Kako počnu oba završetka u kojima je let otišao: mama ga nađe na izlazu 99. */
 export const kasno = podaci.kasno.dijelovi as DioPrice[];
 /** Mama zove u svakom mjestu osim na aerodromu. */
-export const MAMINIH_POZIVA = 9;
+export const MAMINIH_POZIVA = MJESTA.filter((mjesto) => podaciMjesta(mjesto).mamaZoveX !== undefined).length;
 
 /** Koliko se prvaka vidi: 0 gotovo cijeli, 1 upola, 2 samo vrh, 3 samo špaga. */
 export const kulenKadar = (kulen: number): number => (kulen >= 60 ? 0 : kulen >= 20 ? 1 : kulen > 0 ? 2 : 3);
@@ -100,10 +101,17 @@ export function odaberiZavrsetak({ minute, kulen, suveniri, mamaPozivi }: Ishod)
   )!;
 }
 
+/**
+ * Spremljena igra od prije novih levela mogla je proći pokraj njih. Tko u mjestu nije ni bio,
+ * ondje ništa nije ni propustio. Pita se tek na kraju puta, kad je svako mjesto iza Mate.
+ */
+export const preskoceno = (mjesto: string, { miniIgre }: Pick<Stanje, 'miniIgre'>): boolean => !(mjesto in miniIgre);
+
 /** Mamina dodatna rečenica, ako je propušteno previše poziva. */
-export function mamaPamti({ mamaPozivi }: Pick<Stanje, 'mamaPozivi'>): Redak[] {
+export function mamaPamti({ mamaPozivi, miniIgre }: Pick<Stanje, 'mamaPozivi' | 'miniIgre'>): Redak[] {
   const { propustenihOd, redak } = podaci.mama;
-  const propusteno = MAMINIH_POZIVA - mamaPozivi.length;
+  const zvala = MJESTA.filter((mjesto) => podaciMjesta(mjesto).mamaZoveX !== undefined && !preskoceno(mjesto, { miniIgre }));
+  const propusteno = zvala.filter((mjesto) => !mamaPozivi.includes(mjesto)).length;
   if (propusteno < propustenihOd) return [];
-  return [{ ...(redak as Redak), tekst: redak.tekst.replace('{broj}', String(propusteno)) }];
+  return [{ ...(redak as Redak), tekst: popuni(redak.tekst, { broj: propusteno, ukupno: zvala.length }) }];
 }

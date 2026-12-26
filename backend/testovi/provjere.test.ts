@@ -21,9 +21,9 @@ describe('bodovi', () => {
     expect(izracunajBodove(primjer)).toBe(780 + 420 + 350 + 125 + 200);
   });
 
-  it('najviše ih je 2825', () => {
-    const sve = { minute: 1510, kulen: 100, suveniri: 10, mamaPozivi: 9, odlicneMiniIgre: 10 };
-    expect(izracunajBodove(sve)).toBe(2825);
+  it('najviše ih je 3075', () => {
+    const sve = { minute: 1510, kulen: 100, suveniri: 12, mamaPozivi: 11, odlicneMiniIgre: 12 };
+    expect(izracunajBodove(sve)).toBe(3075);
   });
 
   it.each([
@@ -74,9 +74,9 @@ describe('brojke', () => {
   it.each([
     ['minute', 1510, 10000],
     ['kulen', 0, 100],
-    ['suveniri', 0, 10],
-    ['mamaPozivi', 0, 9],
-    ['odlicneMiniIgre', 0, 10],
+    ['suveniri', 0, 12],
+    ['mamaPozivi', 0, 11],
+    ['odlicneMiniIgre', 0, 12],
   ])('%s: od %i do %i', (polje, od, najvise) => {
     for (const broj of [od, najvise]) expect(provjeriRezultat({ ...primjer, [polje]: broj })).toHaveProperty('rezultat');
     for (const broj of [od - 1, najvise + 1, od + 0.5, String(od), null, undefined, NaN]) {

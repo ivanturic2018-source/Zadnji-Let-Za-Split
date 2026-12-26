@@ -9,7 +9,7 @@ const O = OSNOVNE.obrub;
 const DRVO = { srednje: '#a5623f', svijetlo: '#d98a5a', tamno: '#7d432f', dubina: '#4a2a2a' };
 
 /** Police za suvenir iz svakog mjesta i jedan tajni, svaki 32x32. Šire su od ekrana, pa klize. */
-export const POLICA = { prva: 4, korak: 35, y: 82, velicina: 32, mjesta: 11, sirina: 389, visina: 43 };
+export const POLICA = { prva: 4, korak: 35, y: 82, velicina: 32, mjesta: 13, sirina: 459, visina: 43 };
 /** Šest uokvirenih slika na zidu iznad vitrine. */
 export const OKVIR = { prvi: 7, korak: 52, y: 28, sirina: 46, visina: 36 };
 

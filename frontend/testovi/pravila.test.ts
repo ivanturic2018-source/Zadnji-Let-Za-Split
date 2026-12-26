@@ -27,7 +27,7 @@ describe('početak', () => {
 
 describe('valuta', () => {
   it('u Dublinu je euro, a od Belfasta do kraja funta', () => {
-    expect(karta.ruta.map(({ mjesto }) => valutaU(mjesto))).toEqual(['€', ...Array(9).fill('£')]);
+    expect(karta.ruta.map(({ mjesto }) => valutaU(mjesto))).toEqual(['€', ...Array(11).fill('£')]);
   });
 });
 

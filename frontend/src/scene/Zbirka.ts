@@ -103,7 +103,7 @@ export class Zbirka extends Phaser.Scene {
     });
   }
 
-  /** Jedanaesta polica: o njoj se ne govori dok nije puna. */
+  /** Zadnja polica: o njoj se ne govori dok nije puna. */
   private dodajTajni(ima: boolean): void {
     const { slika, naslov, tekst } = stonehenge.poslije.zeton.find((r) => 'slika' in r) as { slika: string; naslov: string; tekst: string };
     this.naPolicu(POLICA.prva + karta.ruta.length * POLICA.korak, ima ? slika : 'suvenir-nepoznat', ima ? { naslov, tekst } : tekstovi.skriveno);

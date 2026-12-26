@@ -37,12 +37,30 @@
       "valuta": "£"
     },
     {
+      "mjesto": "edinburgh-podzemlje",
+      "naziv": "Podzemlje",
+      "lon": -2.72,
+      "lat": 55.68,
+      "kraj": "podzemlje",
+      "natpis": "dolje",
+      "valuta": "£"
+    },
+    {
       "mjesto": "manchester",
       "naziv": "Manchester",
       "lon": -2.24,
       "lat": 53.48,
       "kraj": "engleska",
       "natpis": "desno",
+      "valuta": "£"
+    },
+    {
+      "mjesto": "birmingham",
+      "naziv": "Birmingham",
+      "lon": -1.75,
+      "lat": 52.55,
+      "kraj": "engleska",
+      "natpis": "dolje",
       "valuta": "£"
     },
     {

@@ -1,7 +1,7 @@
 import type Phaser from 'phaser';
 import type { ImeLika } from '../sustavi/razgovori';
 
-export type VrstaVozila = 'posta' | 'hidroavion' | 'razgled' | 'vlak' | 'kosti' | 'sirar' | 'zavoji' | 'moris' | 'kocija';
+export type VrstaVozila = 'posta' | 'hidroavion' | 'razgled' | 'riksa' | 'vlak' | 'kosti' | 'curry' | 'sirar' | 'zavoji' | 'moris' | 'kocija';
 
 /** Ono što scene traže od svakog vozila. */
 export interface Vozilo extends Phaser.GameObjects.Container {

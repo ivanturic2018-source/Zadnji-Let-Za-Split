@@ -3,6 +3,9 @@ import { obrisi, pohraniSamoUMemoriju, procitaj, zapisi } from '../src/sustavi/p
 import { provjeriPostavke } from '../src/sustavi/postavke';
 import { novoStanje, type Stanje } from '../src/sustavi/pravila';
 import { obrisiIgru, provjeriZapis, spremiIgru, ucitajIgru } from '../src/sustavi/spremanje';
+import { izracunajBodove } from '../src/sustavi/bodovi';
+import { voznjaIz } from '../src/sustavi/voznje';
+import { preskoceno } from '../src/sustavi/zavrsetak';
 import { dodajUZbirku, provjeriZbirku, ucitajZbirku } from '../src/sustavi/zbirka';
 
 pohraniSamoUMemoriju();
@@ -61,6 +64,23 @@ describe('spremljena igra', () => {
     ['popis koji nije popis', { ...zapis, stanje: { ...stanje, mamaPozivi: 'dublin' } }],
   ])('oštećena se prepozna: %s', (_opis, vrijednost) => {
     expect(provjeriZapis(vrijednost)).toEqual({ vrsta: 'ostecena' });
+  });
+
+  it('ona od prije podzemlja i Birminghama i dalje se učita, a preskočeni level ne donosi bodove', () => {
+    const put = ['dublin', 'belfast', 'loch-ness', 'edinburgh', 'manchester'];
+    const stara = {
+      verzija: 1, mjesto: 'llanfair', gotovaMiniIgra: true,
+      stanje: { ...stanje, suveniri: put, mamaPozivi: put, odluke: Object.fromEntries(put.map((m) => [m, 'B'])), miniIgre: Object.fromEntries(put.map((m) => [m, 'odlicno'])) },
+    };
+    const zapisana = provjeriZapis(stara);
+    expect(zapisana).toMatchObject({ vrsta: 'igra', mjesto: 'llanfair', stanje: stara.stanje });
+    // Nastavlja se od Llanfaira, a ne natrag u novi level.
+    expect(voznjaIz('llanfair').do).toBe('coopers-hill');
+    expect(izracunajBodove(stara.stanje as Stanje)).toMatchObject({ suveniri: 250, mamaPozivi: 125, miniIgre: 250 });
+    expect(preskoceno('birmingham', stara.stanje as Stanje)).toBe(true);
+    // Tko je stao u Edinburghu ili Manchesteru, novi leveli ga tek čekaju.
+    expect(voznjaIz('edinburgh').do).toBe('edinburgh-podzemlje');
+    expect(voznjaIz('manchester').do).toBe('birmingham');
   });
 
   it('ispravna prođe provjeru', () => {

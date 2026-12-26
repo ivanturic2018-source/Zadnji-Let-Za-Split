@@ -138,6 +138,36 @@
       ]
     }
   },
+  "edinburgh-podzemlje": {
+    "upute": "Zapamti kojim redom Morag pali svijeće, pa ponovi: strelicama\nbiraj, a s E upali. Svaki put je svijeća više. Uspij {cilj} puta.",
+    "uputeDodir": "Zapamti kojim redom Morag pali svijeće, pa ih istim redom\ndodirni. Svaki put je svijeća više. Uspij {cilj} puta.",
+    "gumbi": [
+      "lijevo",
+      "desno",
+      "radnja"
+    ],
+    "trajanje": 15,
+    "cilj": 2,
+    "ukupno": 2,
+    "brojac": "Redoslijed: {broj} / {cilj}",
+    "svijeca": 4,
+    "prvi": 3,
+    "pokaz": 0.55,
+    "krivo": "Ispočetka!",
+    "lakse": {
+      "svijeca": 3,
+      "prvi": 2
+    },
+    "neuspjeh": {
+      "prizor": "Svijeće gore, ali unatrag.\nLegenda sad ide od kraja prema početku.",
+      "poslije": [
+        {
+          "tko": "morag",
+          "tekst": "Legenda kaže da je i to nekakav red. Evo ti pet funti."
+        }
+      ]
+    }
+  },
   "manchester": {
     "upute": "Kolica idu sama i zanose. Strelicama gore i dolje drži ih na\niscrtkanoj crti. Barem {cilj} od {ukupno} dijelova mora biti ravno.",
     "uputeDodir": "Kolica idu sama i zanose. Gumbima gore i dolje drži ih na\niscrtkanoj crti. Barem {cilj} od {ukupno} dijelova mora biti ravno.",
@@ -171,6 +201,42 @@
           "tekst": "Valovita. Reći ću da je zbog vrućine. Evo ti pet funti."
         }
       ]
+    }
+  },
+  "birmingham": {
+    "upute": "Pralinke silaze u čokoladu. Pritisni E kad je pralinka umočena\ntočno do zlatne crte. Barem {cilj} od {ukupno} mora biti savršeno.",
+    "uputeDodir": "Pralinke silaze u čokoladu. Pritisni E ili dodirni ekran kad je\numočena točno do zlatne crte. Treba ih {cilj} od {ukupno}.",
+    "gumbi": [
+      "radnja"
+    ],
+    "trajanje": 15,
+    "cilj": 5,
+    "ukupno": 7,
+    "brojac": "Pralinke: {broj} / {cilj}",
+    "brzina": {
+      "od": 30,
+      "do": 58
+    },
+    "doseg": 4,
+    "lakse": {
+      "doseg": 7,
+      "brzina": {
+        "od": 26,
+        "do": 42
+      }
+    },
+    "neuspjeh": {
+      "prizor": "Neke su pralinke gole, a neke su se utopile.\nGospodin Cadwell drži govor nad njima.",
+      "poslije": [
+        {
+          "tko": "cadwell",
+          "tekst": "Bile su... osobne. Evo vam pet funti. I maramica, jer je meni više ne treba."
+        }
+      ]
+    },
+    "krivo": {
+      "rano": "Gola!",
+      "kasno": "Utopljena!"
     }
   },
   "llanfair": {

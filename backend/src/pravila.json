@@ -27,15 +27,15 @@
     },
     "suveniri": {
       "od": 0,
-      "do": 10
+      "do": 12
     },
     "mamaPozivi": {
       "od": 0,
-      "do": 9
+      "do": 11
     },
     "odlicneMiniIgre": {
       "od": 0,
-      "do": 10
+      "do": 12
     }
   },
   "slanje": {
@@ -49,7 +49,9 @@
     "belfast",
     "loch-ness",
     "edinburgh",
+    "edinburgh-podzemlje",
     "manchester",
+    "birmingham",
     "llanfair",
     "coopers-hill",
     "swindon",

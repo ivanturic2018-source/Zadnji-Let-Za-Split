@@ -1,5 +1,5 @@
 {
-  "brzina": 92,
+  "brzina": 100,
   "izlazi": [
     1,
     8,
@@ -7,8 +7,11 @@
     27,
     33,
     41,
+    47,
     52,
     63,
+    66,
+    68,
     70,
     78,
     86,
@@ -16,7 +19,7 @@
     96,
     100
   ],
-  "vrata": 2250,
+  "vrata": 2660,
   "pocetak": { "tko": "razglas", "tekst": "Let za Split, izlaz 99. Ovaj put stvarno." },
   "pocetakKasno": { "tko": "razglas", "tekst": "Let za Split upravo je... Izlaz 99. Trčite svejedno, lijepo vas je vidjeti." },
   "susreti": [
@@ -25,11 +28,13 @@
     { "x": 685, "likovi": [ "maeve", "declan" ], "tekst": "Na vratima svijetli crveno! To znači da je sve u redu!" },
     { "x": 870, "likovi": [ "fiona", "hamish" ], "tekst": "Vidjela sam te! Napokon sam nešto vidjela na vrijeme!" },
     { "x": 1070, "likovi": [ "angus", "agnes" ], "tekst": "Klan trči s tobom! U mislima! Koljena nisu pristala!" },
-    { "x": 1270, "likovi": [ "doris", "trevor" ], "tekst": "Branim ti desnu stranu, zlato! Samo trči!" },
-    { "x": 1470, "likovi": [ "gwen", "gareth" ], "tekst": "Izlaz 99! Ne pitaj kako mu glasi puno ime!" },
-    { "x": 1670, "likovi": [ "colin", "tom" ], "tekst": "Polako! Zavoja imam za još samo jednu nogu!" },
-    { "x": 1870, "likovi": [ "clive", "penny" ], "tekst": "Propuštam te! Napokon netko i prođe!" },
-    { "x": 2060, "likovi": [ "kraljica", "percival" ], "tekst": "Trči, mladiću! Reći ću da je to protokol!" },
-    { "x": 2190, "likovi": [ "sorry" ], "tekst": "Sorry! Izvolite! Sorry, vratima! Sorry, svima!", "tekstKasno": "Sorry! Vrata sam zadržao. Avion, nažalost, nisam uspio." }
+    { "x": 1270, "likovi": [ "hector", "morag" ], "tekst": "Izlaz! Napokon! A sad pitam ja vas: gdje je ulaz?" },
+    { "x": 1470, "likovi": [ "doris", "trevor" ], "tekst": "Branim ti desnu stranu, zlato! Samo trči!" },
+    { "x": 1680, "likovi": [ "barry", "cadwell", "priya" ], "tko": "barry", "tekst": "Trči... polako... ali... odmah!" },
+    { "x": 1880, "likovi": [ "gwen", "gareth" ], "tekst": "Izlaz 99! Ne pitaj kako mu glasi puno ime!" },
+    { "x": 2080, "likovi": [ "colin", "tom" ], "tekst": "Polako! Zavoja imam za još samo jednu nogu!" },
+    { "x": 2280, "likovi": [ "clive", "penny" ], "tekst": "Propuštam te! Napokon netko i prođe!" },
+    { "x": 2470, "likovi": [ "kraljica", "percival" ], "tekst": "Trči, mladiću! Reći ću da je to protokol!" },
+    { "x": 2600, "likovi": [ "sorry" ], "tekst": "Sorry! Izvolite! Sorry, vratima! Sorry, svima!", "tekstKasno": "Sorry! Vrata sam zadržao. Avion, nažalost, nisam uspio." }
   ]
 }

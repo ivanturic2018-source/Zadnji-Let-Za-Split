@@ -98,7 +98,7 @@ describe('POST /api/rezultati', () => {
     };
     expect([await duljine(2048), await duljine(2049)]).toEqual([201, 413]);
     const put = Object.fromEntries(pravila.mjesta.map((m) => [m, { nacin: 'A', ocjena: 'odlicno', suvenir: true, mama: m !== 'aerodrom' }]));
-    const sve = { nadimak: '𐐀'.repeat(15), minute: 10000, kulen: 100, suveniri: 10, mamaPozivi: 9, odlicneMiniIgre: 10, put };
+    const sve = { nadimak: '𐐀'.repeat(15), minute: 10000, kulen: 100, suveniri: 12, mamaPozivi: 11, odlicneMiniIgre: 12, put };
     expect((await posalji(sve)).status).toBe(201);
   });
 

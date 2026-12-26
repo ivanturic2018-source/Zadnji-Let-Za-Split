@@ -6,7 +6,9 @@ import { Kolica } from './Kolica';
 import { Konop } from './Konop';
 import { Krava } from './Krava';
 import { Patke } from './Patke';
+import { Praline } from './Praline';
 import { Raskrizje } from './Raskrizje';
+import { Svijece } from './Svijece';
 import { Zavoji } from './Zavoji';
 import { Zig } from './Zig';
 import { Zlicice } from './Zlicice';
@@ -16,7 +18,9 @@ const POSLOVI: Partial<Record<ImeMjesta, new (okruzenje: Okruzenje) => Posao>> =
   belfast: Konop,
   'loch-ness': Patke,
   edinburgh: Krava,
+  'edinburgh-podzemlje': Svijece,
   manchester: Crta,
+  birmingham: Praline,
   llanfair: Karte,
   'coopers-hill': Zavoji,
   swindon: Raskrizje,

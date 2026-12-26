@@ -1,0 +1,150 @@
+{
+  "uvod": [
+    { "tko": "morag", "tekst": "Legenda kaže da rikša staje sama od sebe! Kod prvog zida!" },
+    { "tko": "mate", "tekst": "Jesmo li stali?" },
+    { "tko": "morag", "tekst": "Legenda kaže da jesmo. I da su to bile prazne bačve." },
+    { "tko": "angus", "tekst": "(s vrha stuba) MacKulene! Jesi živ? Ja ću ostati gore. Poglavica ostaje gore i brine." },
+    { "tko": "morag", "tekst": "Dobro došao u grad ispod grada. Ovo je bila ulica, dok iznad nje nisu sagradili drugu." }
+  ],
+  "mama": {
+    "citav": [
+      { "tko": "mate", "tekst": "Pod Edinburghom, mama. Ne u, nego pod. Čitav je, čuva ga mrak." },
+      { "tko": null, "zvuk": "gajde", "tekst": "(Iza mamina glasa zasviraju gajde. Puno njih. Skoro tiho.)" },
+      { "tko": "mate", "tekst": "Mama, jesu li to gajde? Mi ih ovdje upravo tražimo!" },
+      { "tko": "mama", "tekst": "To je ekspres lonac." },
+      { "tko": "mate", "tekst": "Svira istu pjesmu kao klan." },
+      { "tko": "mama", "tekst": "To je stari lonac, zna sve pjesme. Upali svjetlo, pokvarit ćeš oči!" }
+    ],
+    "nacet": [
+      { "tko": "mate", "tekst": "Pod Edinburghom, mama. Kulen je... u mraku se ne vidi koliko ga ima." },
+      { "tko": "mama", "tekst": "Ja vidim. Vidim i kroz mobitel." },
+      { "tko": null, "zvuk": "gajde", "tekst": "(Iza mamina glasa zasviraju gajde. Puno njih. Skoro tiho.)" },
+      { "tko": "mate", "tekst": "Mama, jesu li to gajde?" },
+      { "tko": "mama", "tekst": "To je ekspres lonac. Kuham grah. Za četrdeset ljudi." }
+    ]
+  },
+  "tocke": {
+    "hrana": {
+      "uputa": "Pojedi slatkiš od maslaca",
+      "prizor": "Mrvi se, topi i lijepi u isto vrijeme.\nZubar iz 1703. ga je i preporučio.",
+      "poslije": []
+    },
+    "posao": {
+      "uputa": "Pali svijeće redom",
+      "prizor": "Svijeće gore točno redom iz legende.\nLegenda je prvi put završila na vrijeme.",
+      "poslije": [
+        { "tko": "morag", "tekst": "Legenda kaže da se pošten rad plaća odmah. Evo ti deset funti. I šibice." }
+      ]
+    },
+    "suvenir": {
+      "uputa": "Nešto se sjaji iza bačava",
+      "poslije": [
+        {
+          "tko": null,
+          "slika": "suvenir-podzemlje",
+          "naslov": "Suvenir: stari mjedeni svijećnjak",
+          "tekst": "Hector tvrdi da ga je posudio susjedu 1741. Susjed ga je uredno vratio, samo u krivi zid."
+        }
+      ]
+    }
+  },
+  "polazak": {
+    "zaglavlje": "Silaziš? Dalje svijetli samo ono što nosiš.",
+    "kreni": "Uzmi svijeću i uđi u prolaze",
+    "scena": [
+      { "tko": "morag", "tekst": "Legenda kaže: mijeh, svirala i bordun. Tri dijela, tri hodnika, jedan izlaz." },
+      { "tko": "hector", "tekst": "Kad se svijeća nagne, to je propuh. Pisao sam gradu o njemu. Sto dvanaest puta." },
+      { "tko": "angus", "tekst": "(s vrha stuba) Jesi našao?" },
+      { "tko": "mate", "tekst": "Našao sam duha!" },
+      { "tko": "angus", "tekst": "(s vrha stuba) Svira li?" },
+      { "tko": null, "slika": "portret-jozo", "naslov": "Jozo", "tekst": "(Jozo vidi savršeno i u mraku. Nitko ga ništa nije pitao.)" }
+    ]
+  },
+  "likovi": {
+    "angus": {
+      "uputa": "Dovikni poglavici Angusu",
+      "prvi": [
+        { "tko": "mate", "tekst": "Zašto ne siđete?" },
+        { "tko": "angus", "tekst": "Klan ima podjelu posla. Ti tražiš, a ja brinem. Brinem jako dobro." },
+        { "tko": "mate", "tekst": "Bojite se mraka?" },
+        { "tko": "angus", "tekst": "Mrak se boji mene! Zato ne silazim. Bilo bi nepristojno prema njemu." },
+        { "tko": "angus", "tekst": "Bez gajdi nema klana, a bez klana nema vagona. Evo, spuštam ti čaj na užetu." }
+      ],
+      "poslije": [
+        { "tko": "angus", "tekst": "Još brinem! Ne ometaj me, baš mi dobro ide!" }
+      ]
+    },
+    "hector": {
+      "uputa": "Razgovaraj s duhom Hectorom",
+      "prvi": [
+        { "tko": "morag", "tekst": "Legenda kaže da ovdje ima duh." },
+        { "tko": "hector", "tekst": "Legenda? Plaćam porez!" },
+        { "tko": "mate", "tekst": "Dobra večer. Koliko dugo tražite izlaz?" },
+        { "tko": "hector", "tekst": "Od 1703." },
+        { "tko": "mate", "tekst": "A jeste pitali koga?" },
+        { "tko": "hector", "tekst": "Muško sam." },
+        { "tko": "hector", "tekst": "Nego, zatvorite za sobom. Vuče me propuh ravno kroz leđa. I kroz prsa, usput." }
+      ],
+      "poslije": [
+        { "tko": "hector", "tekst": "Tri stoljeća bez posjeta, a danas dvojica i pijetao. Nisam ni usisao." }
+      ]
+    },
+    "morag": {
+      "uputa": "Razgovaraj s vodičicom Morag",
+      "prvi": [
+        { "tko": "morag", "tekst": "Legenda kaže da je klan jučer ovdje vježbao, jer su ih gore susjedi zamolili. Pismeno." },
+        { "tko": "mate", "tekst": "I gajde su ostale dolje?" },
+        { "tko": "morag", "tekst": "Legenda kaže da su se rastavile i raspršile po prolazima. Propuh ih čak malo i svira." },
+        { "tko": "mate", "tekst": "Onda idem po njih." },
+        { "tko": "morag", "tekst": "Legenda kaže da su prolazi za posjetitelje zaključani. A legenda ima i ključ." },
+        { "tko": "mate", "tekst": "Kaže li legenda gdje je zahod?" },
+        { "tko": "morag", "tekst": "Legenda kaže: druga vrata lijevo. Za prolaze trebaš vodiča, dobra djela ili kartu od osam funti." }
+      ],
+      "podsjetnik": [
+        { "tko": "morag", "tekst": "Legenda kaže da se vratio neodlučan putnik. Pa?" }
+      ],
+      "izbor": {
+        "zaglavlje": "U svakom slučaju prođe {osnovno}. Uz to:",
+        "A": {
+          "natpis": "Daj Hectoru da pomiriše kulen",
+          "prizor": "Hector je udahnuo prvi put od 1703.\nZatim je pokazao kroz tri zida, bez greške.",
+          "poslije": [
+            { "tko": "hector", "tekst": "Paprika! Sjećam se! Lijevo kod pekara, pa ravno! Pekar je doduše zatvoren od 1760." },
+            { "tko": "mate", "tekst": "Kriška fali, a vi ne jedete." },
+            { "tko": "hector", "tekst": "Propala je kroz mene. Zna se to dogoditi. Bila je izvrsna." },
+            { "tko": "morag", "tekst": "Legenda kaže da uz ovakvog vodiča otključavam besplatno. Javi se kad si spreman." }
+          ]
+        },
+        "B": {
+          "natpis": "Nosi kutije svijeća i pali lampe",
+          "prizor": "Dvanaest kutija, četrdeset lampi.\nPropuh je iza Mate gasio svaku drugu.",
+          "poslije": [
+            { "tko": "mate", "tekst": "Upalio sam sve. Dvaput." },
+            { "tko": "morag", "tekst": "Legenda kaže da nitko nije imao tako čiste lampe ni tako crne uši." },
+            { "tko": "hector", "tekst": "Sad se vidi prašina. Moram priznati da je mrak imao i prednosti." },
+            { "tko": "morag", "tekst": "Legenda kaže: zaslužio je ključ. Javi se kad si spreman." }
+          ]
+        },
+        "C": {
+          "natpis": "Plati ulaznicu i kartu prolaza",
+          "prizor": "Karta je iz 1765. i jako detaljna.\nNa njoj fali samo ono što je srušeno.",
+          "poslije": [
+            { "tko": "morag", "tekst": "Legenda kaže: osam funti, a karta je suvenir i ne prima se natrag." },
+            { "tko": "mate", "tekst": "Na njoj piše \"ovdje su zmajevi\"." },
+            { "tko": "morag", "tekst": "Legenda kaže da je to bila krojačka obitelj. Zmaj, otac i sin. Javi se kad si spreman." }
+          ]
+        },
+        "odustani": {
+          "natpis": "Još ću razmisliti",
+          "poslije": [
+            { "tko": "morag", "tekst": "Legenda kaže da je i Hector rekao isto. Pogledaj ga sad." }
+          ]
+        }
+      },
+      "rijeseno": [
+        { "tko": "morag", "tekst": "Legenda kaže da je netko upravo otključao vrata. Ja sam. Jesi li spreman?" }
+      ],
+      "obavijest": "Morag čeka kraj vrata.\nJavi joj se kad želiš u prolaze."
+    }
+  }
+}

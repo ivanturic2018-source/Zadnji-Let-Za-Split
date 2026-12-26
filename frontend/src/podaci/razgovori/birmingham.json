@@ -1,0 +1,158 @@
+{
+  "uvod": [
+    { "tko": "trevor", "tekst": "Birmingham! Ovdje sam 1998. ostavio gostujuće dresove. Bez njih u Wales ne idemo." },
+    { "tko": "mate", "tekst": "A gdje su točno?" },
+    { "tko": "trevor", "tekst": "Kod kanala." },
+    { "tko": "mate", "tekst": "Koliko ovdje ima kanala?" },
+    { "tko": "doris", "tekst": "Više nego u Veneciji, sinko. Pitaj kuharicu Priyu, ona danas vozi u Wales. I ima čime." }
+  ],
+  "maliAvion": [
+    { "tko": "mate", "tekst": "Opet onaj mali avion! Leti uz kanal kao da mu je to cesta." },
+    { "tko": null, "tekst": "(Pilot maše. Patke mu odmahnu, iz pristojnosti.)" },
+    { "tko": "mate", "tekst": "Patke ga poznaju, a ja ne. Čudan neki svijet." },
+    { "tko": null, "slika": "portret-jozo", "naslov": "Jozo", "tekst": "(Jozo je krilom pokrio oči. Ovo se više ne može objasniti maglom.)" }
+  ],
+  "mama": {
+    "citav": [
+      { "tko": "mate", "tekst": "U Birminghamu, mama. Jesam. Čitav je, i svi ga ovdje pozdravljaju žlicom." },
+      { "tko": null, "zvuk": "navijanje", "tekst": "(Iza mamina glasa pada kiša, a puno ljudi navija u glas.)" },
+      { "tko": "mate", "tekst": "Mama, gdje si ti to?" },
+      { "tko": "mama", "tekst": "Susjedi gledaju utakmicu. Jedna baka brani kao luda." },
+      { "tko": "mate", "tekst": "I ja znam jednu takvu!" },
+      { "tko": "mama", "tekst": "Ma nemoj. Nego, jedi nešto na žlicu!" }
+    ],
+    "nacet": [
+      { "tko": "mate", "tekst": "U Birminghamu, mama. Kulen je na dijeti. Ja nisam." },
+      { "tko": "mama", "tekst": "Kulen ne ide na dijetu, Mate. Kulen ide ljudima." },
+      { "tko": null, "zvuk": "navijanje", "tekst": "(Iza mamina glasa pada kiša, a puno ljudi navija u glas.)" },
+      { "tko": "mate", "tekst": "Mama, gdje si ti to?" },
+      { "tko": "mama", "tekst": "Susjedi gledaju utakmicu. Ne mijenjaj temu, pa ni ja neću." }
+    ]
+  },
+  "tocke": {
+    "hrana": {
+      "uputa": "Pojedi curry s toplim kruhom",
+      "prizor": "Prvi zalogaj je bio blag.\nOstale Mate pamti samo po boji lica.",
+      "poslije": [
+        { "tko": "priya", "tekst": "Jel ti ljuto?" },
+        { "tko": "mate", "tekst": "(crven do ušiju) Ne." },
+        { "tko": "priya", "tekst": "Dobro, onda ovo nije bilo ljuto." }
+      ]
+    },
+    "posao": {
+      "uputa": "Umači pralinke u čokoladu",
+      "prizor": "Svaka pralinka sjaji kao cipela za vjenčanje.\nNijedna nije pojedena. Službeno.",
+      "poslije": [
+        { "tko": "cadwell", "tekst": "Savršene su! Pogledajte ih! Ne jedite ih! Evo vam deset funti, i nemojte me gledati, plačem." }
+      ]
+    },
+    "suvenir": {
+      "uputa": "Nešto se sjaji uz ogradu mosta",
+      "poslije": [
+        {
+          "tko": null,
+          "slika": "suvenir-birmingham",
+          "naslov": "Suvenir: mali mjedeni ključ od ustave",
+          "tekst": "Otvara ustavu broj trinaest. Nje nema od 1912., ali Barry i dalje svako jutro provjeri je li zaključana."
+        }
+      ]
+    }
+  },
+  "polazak": {
+    "zaglavlje": "Isplovljavaš? Tvornica je iza treće ustave.",
+    "kreni": "Preuzmi kormilo uskog broda",
+    "scena": [
+      { "tko": "barry", "tekst": "Brod... je... dug... dvadeset... metara." },
+      { "tko": "mate", "tekst": "A kanal?" },
+      { "tko": "barry", "tekst": "Uzak." },
+      { "tko": "priya", "tekst": "Samo ravno! Kutija čokolade i natrag! To su dvije žlice, najviše tri!" },
+      { "tko": "barry", "tekst": "Brod... ne... koči. Kad... shvatiš... da... trebaš... stati... već... si... stigao." },
+      { "tko": null, "slika": "portret-jozo", "naslov": "Jozo", "tekst": "(Jozo je stao na pramac. Kapetan je onaj tko gleda naprijed.)" }
+    ]
+  },
+  "likovi": {
+    "priya": {
+      "uputa": "Razgovaraj s kuharicom Priyom",
+      "prvi": [
+        { "tko": "mate", "tekst": "Zdravo! Čuo sam da vozite u Wales." },
+        { "tko": "priya", "tekst": "Vozim. Četrdeset porcija curryja i čokoladna torta za jednu ovčju svadbu. Nemoj pitati." },
+        { "tko": "mate", "tekst": "Biste li poveli i mene, pijetla i jedan kulen?" },
+        { "tko": "priya", "tekst": "Bih, ali čokolade nema! Tvornica je tu blizu, a cesta je zakrčena još od ručka." },
+        { "tko": "mate", "tekst": "Je li daleko?" },
+        { "tko": "priya", "tekst": "Tri žlice na karti. Može se samo kanalom, a brod daje Barry. Budi brz. On neće." }
+      ],
+      "poslije": [
+        { "tko": "priya", "tekst": "Curry je spreman, kombi je topao. Fali žlica čokolade. Velika. Teretna." }
+      ]
+    },
+    "cadwell": {
+      "uputa": "Razgovaraj s gospodinom Cadwellom",
+      "prvi": [
+        { "tko": "cadwell", "tekst": "Izvolite pralinku. Ali prvo je pogledajte. Molim vas. Dugo." },
+        { "tko": "mate", "tekst": "Gledam. Lijepa je." },
+        { "tko": "cadwell", "tekst": "Danas ju je jedan čovjek pojeo u hodu. U hodu, gospodine! Nije joj ni rekao ime." },
+        { "tko": "mate", "tekst": "Ima ime?" },
+        { "tko": "cadwell", "tekst": "Imala je. Margareta. Oprostite, imam nešto u oku. Lješnjak." }
+      ],
+      "poslije": [
+        { "tko": "cadwell", "tekst": "Onaj vaš kulen ima medalju. Njega su ljudi gledali prije nego što su ga jeli. Blago njemu." }
+      ]
+    },
+    "barry": {
+      "uputa": "Razgovaraj s čuvarom ustave Barryjem",
+      "prvi": [
+        { "tko": "mate", "tekst": "Zdravo! Trebam brod do tvornice čokolade." },
+        { "tko": "barry", "tekst": "Ustava... se... otvara..." },
+        { "tko": null, "zvuk": "kap", "tekst": "(Voda naraste, vrata se otvore, jedna patka prođe, vrata se zatvore.)" },
+        { "tko": "barry", "tekst": "...polako." },
+        { "tko": "mate", "tekst": "Vidim. A brod?" },
+        { "tko": "barry", "tekst": "Strancima... ga... ne... dajem. Zadnji... je... bio... prebrz. Išao... je... kao... pješak." },
+        { "tko": "mate", "tekst": "Ima li ikakvog načina?" },
+        { "tko": "barry", "tekst": "Tri. Nešto... za... pojesti... vitao... koji... škripi... ili... najam. Osam... funti." }
+      ],
+      "podsjetnik": [
+        { "tko": "barry", "tekst": "Ti... si... onaj... od... maloprije. Bio... si... brz." }
+      ],
+      "izbor": {
+        "zaglavlje": "U svakom slučaju prođe {osnovno}. Uz to:",
+        "A": {
+          "natpis": "Daj Barryju kulen na brodskom kruhu",
+          "prizor": "Barry je zagrizao, prožvakao i progutao.\nSve isti dan.",
+          "poslije": [
+            { "tko": "barry", "tekst": "Dobro." },
+            { "tko": "priya", "tekst": "Je li to upravo rekao u jednom komadu?! Zapišite sat!" },
+            { "tko": "barry", "tekst": "Uzmi brod. Uzmi oba. Ima li još? Javi se kad kreneš." }
+          ]
+        },
+        "B": {
+          "natpis": "Okreći teški vitao na ustavi",
+          "prizor": "Vitao je stariji od grada i jednako tvrdoglav.\nMate je na kraju okretao i u snu.",
+          "poslije": [
+            { "tko": "mate", "tekst": "Gotovo! Je li to to?" },
+            { "tko": "barry", "tekst": "To... je... bila... prva... četvrtina." },
+            { "tko": "barry", "tekst": "Šalim... se. Brod... je... tvoj. Javi... se... kad... kreneš." }
+          ]
+        },
+        "C": {
+          "natpis": "Plati najam uskog broda",
+          "prizor": "Barry je brojao osam kovanica.\nZatim je provjerio. Zatim je pala večer, skoro.",
+          "poslije": [
+            { "tko": "barry", "tekst": "...sedam... i... osam. Hvala. Račun... stiže... poštom." },
+            { "tko": "mate", "tekst": "Kojom poštom?" },
+            { "tko": "barry", "tekst": "Brodom. Javi... se... kad... kreneš." }
+          ]
+        },
+        "odustani": {
+          "natpis": "Još ću razmisliti",
+          "poslije": [
+            { "tko": "barry", "tekst": "Napokon... netko... tko... se... ne... žuri." }
+          ]
+        }
+      },
+      "rijeseno": [
+        { "tko": "barry", "tekst": "Brod... čeka. On... to... najbolje... zna. Isplovljavamo?" }
+      ],
+      "obavijest": "Brod čeka kod ustave.\nJavi se Barryju kad želiš isploviti."
+    }
+  }
+}

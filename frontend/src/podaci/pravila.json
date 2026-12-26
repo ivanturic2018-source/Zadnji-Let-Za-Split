@@ -41,7 +41,8 @@
       "zalazak"
     ],
     "mjesta": [
-      "manchester"
+      "manchester",
+      "birmingham"
     ]
   },
   "hodanje": {
@@ -114,6 +115,9 @@
     "suvenir": 50,
     "mamaPoziv": 25,
     "odlicnaMiniIgra": 50,
-    "najvise": 2825
-  }
+    "najvise": 3075
+  },
+  "podZemljom": [
+    "edinburgh-podzemlje"
+  ]
 }

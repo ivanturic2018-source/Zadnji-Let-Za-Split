@@ -56,11 +56,12 @@ export function doLeta(minute: number, rok = KONACNI_ROK): string {
     : popuni(sucelje.rok.kasni, { trajanje: trajanje(minute - rok) });
 }
 
-/** @param mjesto U Manchesteru po danu pada kiša. */
+/** @param mjesto U Manchesteru i Birminghamu je i po danu sivo, a pod zemljom je uvijek isto: gore samo lampe. */
 export function dobaDana(minute: number, mjesto = ''): DobaDana {
   const m = odPonoci(minute);
   const doba = pravila.dobaDana.findLast((d) => m >= d.od)!.doba as DobaDana;
   const { kisa } = pravila;
+  if (pravila.podZemljom.includes(mjesto)) return 'zalazak';
   if (kisa.mjesta.includes(mjesto) && kisa.umjesto.includes(doba)) return 'kisa';
   return doba;
 }

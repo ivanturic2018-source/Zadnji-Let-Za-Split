@@ -4,6 +4,7 @@ import likovi from '../podaci/likovi.json';
 import { odabrana } from '../sustavi/odjeca';
 import * as aerodrom from './aerodrom';
 import * as belfast from './belfast';
+import * as birmingham from './birmingham';
 import * as coopers from './coopersHill';
 import * as dublin from './dublin';
 import * as edinburgh from './edinburgh';
@@ -26,6 +27,7 @@ import { nacrtajOsobu, nacrtajPortret, type Izgled } from './osobe';
 import { nacrtajPortretMate, STILOVI } from './odjeca';
 import { KADAR_OKRET, PLOCICA, nacrtajPlocicu, nacrtajPlocu } from './ploca';
 import { Platno } from './platno';
+import * as podzemlje from './podzemlje';
 import * as posta from './posta';
 import * as putem from './putem';
 import * as split from './split';
@@ -198,6 +200,31 @@ const SLIKE: Record<string, Slika> = {
   'mate-kilt': { ...edinburgh.MATE_KILT, crtaj: edinburgh.nacrtajMatuUKiltu },
   'suvenir-edinburgh': { sirina: 32, visina: 32, crtaj: edinburgh.nacrtajKomadicTartana },
 
+  'podzemlje-daleko': { sirina: 500, visina: 180, crtaj: (p) => podzemlje.nacrtajDaleko(p, 500) },
+  'podzemlje-sredina': { sirina: 740, visina: 180, crtaj: (p) => podzemlje.nacrtajSredinu(p, 740) },
+  'podzemlje-tlo': { sirina: 1120, visina: 180, crtaj: (p) => podzemlje.nacrtajTlo(p, 1120) },
+  rampa: { sirina: 92, visina: 92, crtaj: podzemlje.nacrtajRampu },
+  ...saSvjetlima('stube-podzemlje', 100, 122, podzemlje.nacrtajStube, podzemlje.nacrtajSvjetloStuba),
+  ...saSvjetlima('lampa-podzemlje', 20, 31, podzemlje.nacrtajLampu, podzemlje.nacrtajSvjetloLampe),
+  perike: { sirina: 96, visina: 100, crtaj: podzemlje.nacrtajPerike },
+  slatkisi: { sirina: 68, visina: 54, crtaj: podzemlje.nacrtajSlatkise },
+  'hectorov-kut': { sirina: 104, visina: 94, crtaj: podzemlje.nacrtajHectorovKut },
+  bacve: { sirina: 46, visina: 49, crtaj: podzemlje.nacrtajBacve },
+  'stalak-svijeca': { sirina: 52, visina: 42, crtaj: podzemlje.nacrtajStalak },
+  'ploca-izlaz': { sirina: 58, visina: 52, crtaj: podzemlje.nacrtajPloca },
+  'kutije-svijeca': { sirina: 60, visina: 51, crtaj: podzemlje.nacrtajKutije },
+  'vrata-prolazi': { sirina: 92, visina: 124, crtaj: podzemlje.nacrtajVrata },
+  riksa: { ...podzemlje.RIKSA, crtaj: podzemlje.nacrtajRiksu },
+  'stari-grad': { sirina: putem.KRUG, visina: 180, crtaj: podzemlje.nacrtajStariGrad },
+  'pod-podzemlje': { sirina: 20, visina: 20, kadrova: 3, crtaj: podzemlje.nacrtajPod },
+  'zid-podzemlje': { sirina: 20, visina: 20, kadrova: 2, crtaj: podzemlje.nacrtajZid },
+  'gajde-dio': { sirina: 16, visina: 16, kadrova: 3, crtaj: podzemlje.nacrtajDio },
+  'lampa-gore': { sirina: 12, visina: 14, kadrova: 2, crtaj: podzemlje.nacrtajLampuOdozgo },
+  'izlaz-podzemlje': { sirina: 20, visina: 20, crtaj: podzemlje.nacrtajIzlaz },
+  'zid-svijece': { sirina: 320, visina: 165, crtaj: podzemlje.nacrtajZidSvijeca },
+  'svijeca-red': { sirina: 30, visina: 54, kadrova: 2, crtaj: podzemlje.nacrtajSvijecuReda },
+  'suvenir-podzemlje': { sirina: 32, visina: 32, crtaj: podzemlje.nacrtajSvijecnjak },
+
   'manchester-daleko': { sirina: 500, visina: 180, crtaj: (p) => manchester.nacrtajDaleko(p, 500) },
   'manchester-sredina': { sirina: 760, visina: 180, crtaj: (p) => manchester.nacrtajSredinu(p, 760) },
   'manchester-tlo': { sirina: 1200, visina: 180, crtaj: (p) => manchester.nacrtajTlo(p, 1200) },
@@ -219,6 +246,30 @@ const SLIKE: Record<string, Slika> = {
   lopta: { sirina: 11, visina: 11, kadrova: 3, crtaj: manchester.nacrtajLoptu },
   travnjak: { sirina: 320, visina: 128, crtaj: manchester.nacrtajTravnjak },
   'suvenir-manchester': { sirina: 32, visina: 32, crtaj: manchester.nacrtajZvizdaljku },
+
+  'birmingham-daleko': { sirina: 500, visina: 180, crtaj: (p) => birmingham.nacrtajDaleko(p, 500) },
+  'birmingham-sredina': { sirina: 780, visina: 180, crtaj: (p) => birmingham.nacrtajSredinu(p, 780) },
+  'birmingham-tlo': { sirina: 1240, visina: 180, crtaj: (p) => birmingham.nacrtajTlo(p, 1240) },
+  ...saSvjetlima('skladiste-kanal', 132, 108, birmingham.nacrtajSkladiste, birmingham.nacrtajSvjetlaSkladista),
+  ...saSvjetlima('restoran-priya', 126, 98, birmingham.nacrtajRestoran, birmingham.nacrtajSvjetlaRestorana),
+  ...saSvjetlima('neon-ulica', 108, 100, birmingham.nacrtajNeon, birmingham.nacrtajSvjetlaNeona),
+  zastoj: { sirina: 101, visina: 54, crtaj: birmingham.nacrtajZastoj },
+  'stol-praline': { sirina: 64, visina: 54, crtaj: birmingham.nacrtajPraline },
+  'most-kanal': { sirina: 140, visina: 70, crtaj: birmingham.nacrtajMost },
+  ...saSvjetlima('kucica-ustava', 80, 74, birmingham.nacrtajKucicu, birmingham.nacrtajSvjetlaKucice),
+  vitao: { sirina: 100, visina: 46, crtaj: birmingham.nacrtajVitao },
+  'uski-brod': { sirina: 150, visina: 24, crtaj: (p) => birmingham.nacrtajBrod(p, 1) },
+  'uski-brod-2': { sirina: 150, visina: 24, crtaj: (p) => birmingham.nacrtajBrod(p, 0) },
+  'kombi-curry': { ...birmingham.KOMBI_CURRY, crtaj: (p) => birmingham.nacrtajKombi(p, false) },
+  'kombi-curry-vozi': { ...birmingham.KOMBI_CURRY, crtaj: (p) => birmingham.nacrtajKombi(p, true) },
+  'brod-gore': { sirina: 47, visina: 15, kadrova: 3, crtaj: birmingham.nacrtajBrodOdozgo },
+  'patka-gore': { sirina: 13, visina: 12, kadrova: 2, crtaj: birmingham.nacrtajPatku },
+  'vrata-ustave': { sirina: 8, visina: 24, crtaj: birmingham.nacrtajVrata },
+  'uz-kanal': { sirina: 25, visina: 25, kadrova: 4, crtaj: birmingham.nacrtajUzKanal },
+  'kuhinja-praline': { sirina: 320, visina: 165, crtaj: birmingham.nacrtajKuhinju },
+  kotao: { sirina: 104, visina: 55, crtaj: birmingham.nacrtajKotao },
+  pralinka: { sirina: 26, visina: 35, kadrova: 3, crtaj: birmingham.nacrtajPralinku },
+  'suvenir-birmingham': { sirina: 32, visina: 32, crtaj: birmingham.nacrtajKljuc },
 
   'llanfair-daleko': { sirina: 500, visina: 180, crtaj: (p) => llanfair.nacrtajDaleko(p, 500) },
   'llanfair-sredina': { sirina: 760, visina: 180, crtaj: (p) => llanfair.nacrtajSredinu(p, 760) },
@@ -456,6 +507,13 @@ SLIKE['lik-sorry'] = { ...swindon.SORRY_LIK, kadrova: 4, crtaj: (p, kadar) => sw
 SLIKE['portret-sorry']!.crtaj = (p, kadar) => {
   nacrtajPortret(p, sorry, kadar);
   swindon.dodajCilindar(p, sorry);
+};
+
+const hector = likovi.hector.izgled as Izgled;
+SLIKE['lik-hector']!.crtaj = (p, kadar) => podzemlje.nacrtajHectora(p, hector, kadar);
+SLIKE['portret-hector']!.crtaj = (p, kadar) => {
+  nacrtajPortret(p, hector, kadar);
+  podzemlje.dodajPeriku(p);
 };
 
 const graham = likovi.graham.izgled as Izgled;
