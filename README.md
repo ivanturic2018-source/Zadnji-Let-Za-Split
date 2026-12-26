@@ -45,10 +45,11 @@ Bez ljestvice sve ostalo u igri radi, a umjesto nje piše "Ljestvica trenutno ni
 
 | | Računalo | Mobitel |
 |---|---|---|
-| Hodanje | strelice ili A i D | gumbi sa strelicama |
+| Hodanje | strelice ili A i D | gumbi sa strelicama dolje lijevo |
 | Trčanje | Shift | gumb s dvostrukom strelicom |
 | Razgovor i radnja | E, razmaknica ili Enter | gumb E |
 | Biranje odgovora | strelice gore i dolje, pa E | gumbi gore i dolje, pa E |
+| Mini igre sa sva četiri smjera | strelice ili W, A, S i D | križ sa strelicama dolje lijevo; palac može kliziti s jedne na drugu |
 | Pauza | Esc | gumb za pauzu |
 
 U svakom mjestu treba riješiti glavni problem (na jedan od tri načina), odigrati mini igru i krenuti dalje prije roka. Usput se može zaraditi sitnim poslom, pojesti nešto, naći suvenir i javiti se mami. Tko obiđe baš sve, vjerojatno će zakasniti.

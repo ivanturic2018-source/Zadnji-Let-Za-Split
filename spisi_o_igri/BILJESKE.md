@@ -140,9 +140,12 @@ Provjere: 264 testa za igru i 100 za backend prolaze, provjera tipova je bez gre
 ## Što treba provjeriti čovjek
 - [ ] Odigrati svih deset mjesta, tajni level i kraj i javiti je li težina dobra
 - [ ] Poslušati melodije i zvukove; provjereno je samo da note popune taktove
-- [ ] Isprobati na pravom mobitelu; dosad je samo simuliran u pregledniku
+- [ ] Isprobati nove strelice na pravom mobitelu; dosad su provjerene samo u pregledniku na računalu
+- [ ] Upisati se na ljestvicu na internetu; pravi upis isproban je samo na računalu
 
 ## Odluke
+- Svi likovi ostaju izmišljeni, pa i gospodin Sorry ostaje u igri kakav jest.
+- Na mobitelu smjer u križu određuje kut palca od sredine (`sustavi/kriz.ts`). Zadatak kojem trebaju i kosi smjerovi ima `"koso"` među svojim gumbima u JSON-u.
 - Siobhan, Maeve, Hamish, Angus, Trevor, Gareth, Colin, Penny, Percival i Beverly vode izbor A, B ili C; ostali likovi u tim mjestima su sporedni.
 - Kilt se u Edinburghu nosi kod sva tri izbora, jer se bez njega ne ulazi u vagon klana.
 - "Kilt na vjetru": ulica je zaleđena, pa Mate stane tek nakon četvrtine sekunde. Najave udara nisu jednako duge i prema kraju su sve kraće.
