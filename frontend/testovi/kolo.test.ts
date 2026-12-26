@@ -81,6 +81,14 @@ describe('kolo na dvoru', () => {
     expect(Math.abs(razlika - Math.round(razlika))).toBeLessThan(0.02);
   });
 
+  it('barem je 30 % lakše nego u prvoj objavi: manje promašaja i neuspjeha', () => {
+    const prije = { ...kolo, prozor: 0.105, stanka: 0.12, brzih: { od: 0, do: 0.34 }, kraljicinih: 0.14, putuje: 1.9 };
+    const promasaja = (brojke: typeof kolo) => Array.from({ length: 200 }, (_, i) => 100 - plesi(SPRETAN, brojke, i + 1)).reduce((a, b) => a + b) / 200;
+    if (import.meta.env.VITE_TEZINA) console.log('kolo promašaja', promasaja(prije), promasaja(kolo));
+    expect(promasaja(kolo)).toBeLessThan(promasaja(prije) * 0.7);
+    expect(udio(SPOR).lose).toBeLessThan(udio(SPOR, prije).lose * 0.7);
+  });
+
   it('težina: odlično je moguće, ali spretnom igraču nije zajamčeno', () => {
     const rezultati = { robot: udio(ROBOT), spretan: udio(SPRETAN), spor: udio(SPOR), sporLakse: udio(SPOR, { ...kolo, ...kolo.lakse }) };
     if (import.meta.env.VITE_TEZINA) console.log('kolo', JSON.stringify(rezultati), [1, 2, 3].map((i) => [plesi(ROBOT, kolo, i), plesi(SPRETAN, kolo, i), plesi(SPOR, kolo, i)].map(Math.round).join('/')).join(' '));

@@ -2,17 +2,17 @@ import type Phaser from 'phaser';
 import { Platno } from '../grafika/platno';
 import { OKRETANJE, TRAKA, nacrtajGumb, nacrtajOkretanje, velicinaGumba } from '../grafika/sucelje';
 import tekstovi from '../podaci/izbornik.json';
-import { crtajGumbe, igraSeDodirom, pritisni, pusti, ukljuciDodir, type Gumb } from '../sustavi/dodir';
+import { crtajGumbe, igraSeDodirom, prikazaniGumbi, pritisni, pusti, ukljuciDodir, type Gumb } from '../sustavi/dodir';
+import { smjeroviKriza } from '../sustavi/kriz';
 import { SIRINA } from '../sustavi/ekran';
 import { utisaj } from '../sustavi/zvuk';
 import './gumbi.css';
 import { jePrekoCijelogZaslona, mozePuniZaslon } from './puniZaslon';
 
 /** Gumbi iste skupine stoje zajedno, a prst smije kliznuti s jednoga na drugi. */
-const SKUPINE: Record<string, Gumb[]> = {
-  hod: ['lijevo', 'desno'],
+const SKUPINE: Record<string, Exclude<Gumb, 'koso'>[]> = {
+  smjer: ['lijevo', 'desno', 'gore', 'dolje'],
   radnje: ['trk', 'radnja'],
-  visina: ['gore', 'dolje'],
   vrh: ['pauza'],
 };
 /** Događaji koje Phaser hvata na cijelom prozoru; s gumba ne smiju doći do njega. */
@@ -91,32 +91,48 @@ function napraviGumbe(igra: Phaser.Game): () => void {
   }
   document.body.append(okvir);
 
-  // Koji prst drži koji gumb; prstiju može biti više odjednom.
-  const prsti = new Map<number, Gumb>();
-  const premjesti = (prst: number, novi?: Gumb) => {
-    const stari = prsti.get(prst);
-    if (stari === novi) return;
+  const smjer = okvir.querySelector<HTMLElement>('.smjer')!;
+
+  // Koji prst drži koje gumbe; prstiju može biti više odjednom, a u križu jedan drži i dva smjera.
+  const prsti = new Map<number, Gumb[]>();
+  const premjesti = (prst: number, novi: Gumb[] = []) => {
+    const stari = prsti.get(prst) ?? [];
     prsti.delete(prst);
-    if (stari && ![...prsti.values()].includes(stari)) {
-      pusti(stari);
-      nacrtajGumb(crtezi.get(stari)!.platno, stari, false);
+    const jos = [...prsti.values()].flat();
+    for (const gumb of stari) {
+      if (novi.includes(gumb) || jos.includes(gumb)) continue;
+      pusti(gumb);
+      nacrtajGumb(crtezi.get(gumb)!.platno, gumb, false);
     }
-    if (!novi) return;
+    if (!novi.length) return;
     prsti.set(prst, novi);
-    nacrtajGumb(crtezi.get(novi)!.platno, novi, true);
-    pritisni(novi);
+    for (const gumb of novi) {
+      if (stari.includes(gumb)) continue;
+      nacrtajGumb(crtezi.get(gumb)!.platno, gumb, true);
+      pritisni(gumb);
+    }
   };
-  const ispodPrsta = ({ clientX, clientY }: PointerEvent) =>
-    (document.elementFromPoint(clientX, clientY)?.closest('#gumbi button') as HTMLElement | null)?.dataset.gumb as
-      | Gumb
-      | undefined;
+  /** U križu odlučuje kut od sredine, pa se smjer mijenja klizanjem palca, bez dizanja. */
+  const uKrizu = ({ clientX, clientY }: PointerEvent): Gumb[] => {
+    const { left, top, width, height } = smjer.getBoundingClientRect();
+    return smjeroviKriza((clientX - left - width / 2) / (width / 2), (clientY - top - height / 2) / (height / 2), prikazaniGumbi());
+  };
+  const jeKriz = () => okvir.classList.contains('kriz');
+  const ispodPrsta = (dogadaj: PointerEvent): Gumb[] => {
+    const element = document.elementFromPoint(dogadaj.clientX, dogadaj.clientY);
+    if (jeKriz() && element?.closest('.smjer')) return uKrizu(dogadaj);
+    const gumb = (element?.closest('#gumbi button') as HTMLElement | null)?.dataset.gumb;
+    return gumb ? [gumb as Gumb] : [];
+  };
 
   okvir.addEventListener('pointerdown', (dogadaj) => premjesti(dogadaj.pointerId, ispodPrsta(dogadaj)));
   okvir.addEventListener('pointermove', (dogadaj) => {
-    const stari = prsti.get(dogadaj.pointerId);
-    const novi = ispodPrsta(dogadaj);
+    const [stari] = prsti.get(dogadaj.pointerId) ?? [];
+    if (!stari) return;
+    // Palac koji sklizne izvan križa i dalje pokazuje smjer.
+    const novi = jeKriz() && (SKUPINE.smjer as Gumb[]).includes(stari) ? uKrizu(dogadaj) : ispodPrsta(dogadaj);
     // Prst koji sklizne pokraj gumba i dalje ga drži, a na susjedni prelazi.
-    const istaSkupina = Object.values(SKUPINE).some((g) => stari && novi && g.includes(stari) && g.includes(novi));
+    const istaSkupina = Object.values(SKUPINE as Record<string, Gumb[]>).some((g) => novi[0] && g.includes(stari) && g.includes(novi[0]));
     if (istaSkupina) premjesti(dogadaj.pointerId, novi);
   });
   // Na prozoru, jer gumb može nestati dok je prst još na njemu.
@@ -129,13 +145,10 @@ function napraviGumbe(igra: Phaser.Game): () => void {
 
   crtajGumbe((vidljivi) => {
     for (const [vrsta, { gumb }] of crtezi) gumb.hidden = !vidljivi.includes(vrsta);
-    // Kad se hoda po cijelom polju, ispod gumba se mora vidjeti Mate.
-    // Kod izbora palac lijeve ruke bira, a desne potvrđuje. Ljestvica se samo lista, i nema pauzu.
-    const bira = vidljivi.includes('radnja') || !vidljivi.includes('pauza');
-    okvir.classList.toggle('biranje', !vidljivi.includes('lijevo') && (vidljivi.includes('gore') || vidljivi.includes('dolje')) && bira);
-    // Kad trebaju i sva četiri smjera i E, gore i dolje prijeđu na lijevu stranu.
-    okvir.classList.toggle('krizni', vidljivi.includes('lijevo') && (vidljivi.includes('gore') || vidljivi.includes('dolje')) && vidljivi.includes('radnja'));
-    okvir.classList.toggle('prozirni', vidljivi.includes('lijevo') && vidljivi.includes('gore'));
+    // Strelice su uvijek dolje lijevo: lijevo i desno jedna do druge, gore i dolje jedna iznad druge, a sve zajedno u križu.
+    const uspravne = vidljivi.includes('gore') || vidljivi.includes('dolje');
+    okvir.classList.toggle('kriz', vidljivi.includes('lijevo') && uspravne);
+    okvir.classList.toggle('stupac', !vidljivi.includes('lijevo') && uspravne);
   });
 
   return () => {

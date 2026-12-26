@@ -99,7 +99,7 @@ describe('utrka', () => {
     expect([u.zatrubi(), u.zatrubi(), u.zatrubi()]).toEqual([true, true, false]);
   });
 
-  it('ocjena: prvi i najviše 2 udarca, prvi s više ili do 3 sekunde iza, pa sve ostalo', () => {
+  it('ocjena: prvi i najviše 3 udarca, prvi s više ili do 3 sekunde iza, pa sve ostalo', () => {
     const zavrsi = (udaraca: number, sorryPrije: number | undefined) => {
       const u = ravno(-50);
       u.udaraca = udaraca;
@@ -109,8 +109,8 @@ describe('utrka', () => {
       if (sorryPrije !== undefined) u.sorry.stigao = u.vrijeme - sorryPrije;
       return u.ocjena;
     };
-    expect(zavrsi(2, undefined)).toBe('odlicno');
-    expect(zavrsi(3, undefined)).toBe('prolaz');
+    expect(zavrsi(3, undefined)).toBe('odlicno');
+    expect(zavrsi(4, undefined)).toBe('prolaz');
     expect(zavrsi(0, 2.9)).toBe('prolaz');
     expect(zavrsi(0, 3.1)).toBe('lose');
   });
@@ -127,6 +127,15 @@ describe('utrka', () => {
     expect(sekunde).toBeLessThan(110);
   });
 
+  it('barem je 30 % lakša nego u prvoj objavi: manje udaraca', () => {
+    const prije = { ...moris, cesta: 62, skretanje: 96, zastita: 1.2, razmak: { od: 125, do: 200 }, promet: { od: 1.5, do: 2.7 }, brzina: { ...moris.brzina, sorry: 152 } };
+    const udaraca = (tko: Vozac, brojke: typeof moris) => Array.from({ length: 150 }, (_, i) => odvozi(tko, brojke, i + 1).udaraca).reduce((a, b) => a + b) / 150;
+    for (const tko of [SPRETAN, SPOR]) {
+      if (import.meta.env.VITE_TEZINA) console.log('moris udaraca', udaraca(tko, prije), udaraca(tko, moris));
+      expect(udaraca(tko, moris)).toBeLessThan(udaraca(tko, prije) * 0.7);
+    }
+  }, 30000);
+
   it('težina: odlično je moguće, ali nije zajamčeno', () => {
     const rezultati = { robot: udio(ROBOT), spretan: udio(SPRETAN), spor: udio(SPOR), sporLakse: udio(SPOR, { ...moris, ...moris.lakse }) };
     if (import.meta.env.VITE_TEZINA) {
@@ -135,9 +144,10 @@ describe('utrka', () => {
       for (const [ime, t, b] of [['robot', ROBOT, moris], ['spretan', SPRETAN, moris], ['spor', SPOR, moris], ['lakse', SPOR, { ...moris, ...moris.lakse }]] as const) console.log('moris', ime, opis(t, b));
     }
     expect(rezultati.robot.odlicno).toBeGreaterThan(0.5);
-    expect(rezultati.robot.odlicno).toBeLessThan(1);
     expect(rezultati.spretan.odlicno).toBeGreaterThan(0.25);
     expect(rezultati.spretan.odlicno).toBeLessThan(0.9);
-    expect(rezultati.spor.lose).toBeGreaterThan(rezultati.sporLakse.lose);
+    // Ni spor vozač više ne gubi često, pa se lakša igra vidi po odličnima.
+    expect(rezultati.spor.lose).toBeLessThan(0.1);
+    expect(rezultati.sporLakse.odlicno).toBeGreaterThan(rezultati.spor.odlicno);
   }, 20000);
 });

@@ -121,13 +121,19 @@ Repozitorij: <https://github.com/ivanturic2018-source/Zadnji-Let-Za-Split>
 - [x] Novi README i bilješke
 - [x] Objava na GitHub Pages: kod na grani `main`, gotova igra na grani `gh-pages`
 
+### Nakon objave: prve primjedbe s mobitela
+- [x] Strelice na mobitelu su zajedno u križu dolje lijevo, u svim zadacima; palac može kliziti s jedne na drugu, a kod Nessie, pokretnih traka i češljanja krave i koso
+- [x] Tražilo kod Nessie je 22 % brže
+- [x] "Kolo na dvoru": 31 % manje promašaja (dulji prozor, manje brzih koraka i kruna, strelice putuju sporije)
+- [x] "Mini Moris": 35 do 39 % manje udaraca (šira cesta, rjeđe smetnje i promet, dulji predah nakon udarca, sporiji protivnik), a za "Odlično" se smiju tri udarca
+
 ### Usput napravljeno prije reda
 - [x] Irska, škotska, engleska, velška i dvorska melodija te melodije svih deset mini igara (korak 10)
 - [x] Zvukovi: avion, brodska sirena, poštanska traka s razglasom, žig, fotoaparat, gajde, grgljanje, vjetar, zviždaljka, udarac lopte, dugačka najava, navijanje, vlak, truba Morisa, kotrljanje, svatovi (korak 10)
 - [x] Rok, bodovi, granice i popis mjesta u backendu, jer testovi traže da se slažu s igrom (korak 11)
 - [x] Stari razgovori, vožnje, mini igre, poslovi i Varaždin obrisani iz `zadnji-let/` (korak 10)
 
-Provjere: 259 testova za igru i 100 za backend prolaze, provjera tipova je bez grešaka.
+Provjere: 264 testa za igru i 100 za backend prolaze, provjera tipova je bez grešaka.
 
 ---
 
@@ -179,17 +185,17 @@ Udio ocjena Odlično / Prolaz / Loše. "Spretan" i "spor" su procjena ljudi, a n
 |---|---|---|---|---|
 | Paketi | 100 / 0 / 0 % | 67 / 33 / 0 % | 0 / 2 / 98 % | 25 / 75 / 1 % |
 | Hidroavion | 99 / 1 / 0 % | 89 / 11 / 0 % | 1 / 41 / 58 % | 19 / 68 / 14 % |
-| Nessie | 98 / 2 / 0 % | 70 / 30 / 0 % | 7 / 72 / 20 % | 93 / 7 / 0 % |
+| Nessie | 99 / 1 / 0 % | 88 / 12 / 0 % | 13 / 75 / 12 % | 98 / 2 / 0 % |
 | Kilt na vjetru | 99 / 1 / 0 % | 56 / 44 / 1 % | 1 / 45 / 54 % | 71 / 29 / 0 % |
 | Penali | 98 / 2 / 0 % | 55 / 43 / 2 % | 7 / 59 / 34 % | 46 / 47 / 7 % |
 | Ploča | 96 / 4 / 0 % | 78 / 22 / 0 % | 9 / 90 / 2 % | 70 / 30 / 0 % |
 | Kolut sira | 99,7 / 0,3 / 0 % | 49 / 47 / 4 % | 0 / 21 / 79 % | 34 / 60 / 6 % |
-| Mini Moris | 88 / 12 / 0 % | 33 / 67 / 0 % | 0 / 88 / 12 % | 2 / 98 / 0 % |
-| Kolo na dvoru | 100 / 0 / 0 % | 41 / 59 / 0 % | 0 / 23 / 77 % | 1 / 97 / 2 % |
+| Mini Moris | 100 / 0 / 0 % | 75 / 25 / 0 % | 2 / 98 / 0 % | 12 / 88 / 0 % |
+| Kolo na dvoru | 100 / 0 / 0 % | 84 / 16 / 0 % | 0 / 56 / 44 % | 1 / 97 / 2 % |
 | Pokretne trake | 98 / 2 / 0 % | 59 / 40 / 1 % | 2 / 30 / 68 % | 40 / 35 / 25 % |
 | Blokovi | 100 / 0 / 0 % | 83 / 10 / 7 % | 41 / 32 / 27 % | 58 / 24 / 18 % |
 
-Dokument traži da "Odlično" ne bude zajamčeno. Savršenom robotu u "Paketima", "Kolu na dvoru" i "Blokovima" jest, a čovjeku nije. U "Blokovima" robot rješenje zna unaprijed, a brojke za ljude najviše ovise o tome koliko dugo netko razmišlja, pa su najmanje pouzdane. Brojke za podešavanje su u `frontend/src/podaci/miniigre.json`.
+Dokument traži da "Odlično" ne bude zajamčeno. Savršenom robotu u "Paketima", "Mini Morisu", "Kolu na dvoru" i "Blokovima" jest, a čovjeku nije. U "Blokovima" robot rješenje zna unaprijed, a brojke za ljude najviše ovise o tome koliko dugo netko razmišlja, pa su najmanje pouzdane. Brojke za podešavanje su u `frontend/src/podaci/miniigre.json`.
 
 ## Kako dodati novo mjesto
 1. Crteži u `grafika/<mjesto>.ts` i upis u `grafika/registar.ts`.

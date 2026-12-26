@@ -1,4 +1,5 @@
-export type Gumb = 'lijevo' | 'desno' | 'gore' | 'dolje' | 'radnja' | 'trk' | 'pauza';
+/** "koso" nema svoj gumb: uz njega križ sa strelicama između dva smjera drži oba. */
+export type Gumb = 'lijevo' | 'desno' | 'gore' | 'dolje' | 'radnja' | 'trk' | 'pauza' | 'koso';
 
 const drzani = new Set<Gumb>();
 const slusaci = new Set<(gumb: Gumb) => void>();

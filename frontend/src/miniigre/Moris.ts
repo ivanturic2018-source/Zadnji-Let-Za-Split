@@ -199,7 +199,8 @@ export class Moris extends MiniIgra<'moris'> {
       g.fillStyle(boja(i < utrka.truba ? OSNOVNE.zlatna : '#58647f')).fillRect(x, 36, 4, 3).fillRect(x + 4, 35, 1, 5).fillRect(x + 5, 34, 2, 7);
     }
     // Put do cilja: plavi je Moris, ružičasti je kombi
-    const [vrh, dno] = [50, 158];
+    // Na mobitelu ispod toga stoji križ sa strelicama.
+    const [vrh, dno] = [50, igraSeDodirom() ? 96 : 158];
     const naPutu = (s: number) => Math.round(dno - (dno - vrh) * Math.min(1, s / put));
     g.fillStyle(boja(OSNOVNE.plocaTamna), 0.88).fillRect(5, vrh - 5, 11, dno - vrh + 10);
     g.fillStyle(boja('#58647f')).fillRect(10, vrh, 1, dno - vrh);

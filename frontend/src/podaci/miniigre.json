@@ -102,7 +102,8 @@
       "desno",
       "gore",
       "dolje",
-      "radnja"
+      "radnja",
+      "koso"
     ],
     "trajanje": 45,
     "pojava": 8,
@@ -112,14 +113,14 @@
       "prolaz": 3
     },
     "punjenje": 1,
-    "brzinaTrazila": 100,
+    "brzinaTrazila": 122,
     "najava": 0.5,
     "vidljiva": {
       "od": 1.35,
       "do": 0.85
     },
     "lakse": {
-      "brzinaTrazila": 125,
+      "brzinaTrazila": 150,
       "mamaca": 4,
       "vidljiva": {
         "od": 2,
@@ -372,39 +373,39 @@
     ],
     "put": 9000,
     "otoka": 5,
-    "cesta": 62,
+    "cesta": 76,
     "brzina": {
       "koci": 45,
       "pusta": 112,
       "gas": 168,
-      "sorry": 152
+      "sorry": 143
     },
-    "skretanje": 96,
+    "skretanje": 106,
     "truba": 3,
     "razmak": {
-      "od": 125,
-      "do": 200
+      "od": 240,
+      "do": 360
     },
     "promet": {
-      "od": 1.5,
-      "do": 2.7
+      "od": 3.2,
+      "do": 5.2
     },
     "propusta": 0.3,
-    "zastita": 1.2,
+    "zastita": 2.2,
     "udaraca": {
-      "odlicno": 2
+      "odlicno": 3
     },
     "zaostatak": 3,
     "lakse": {
-      "cesta": 80,
+      "cesta": 86,
       "propusta": 1,
       "razmak": {
-        "od": 230,
-        "do": 340
+        "od": 300,
+        "do": 430
       },
       "promet": {
-        "od": 3.2,
-        "do": 5
+        "od": 4.2,
+        "do": 6.5
       }
     },
     "natpisi": {
@@ -447,18 +448,18 @@
     "trajanje": 45,
     "tempo": 132,
     "strelica": 4,
-    "putuje": 1.9,
-    "prozor": 0.105,
+    "putuje": 2.1,
+    "prozor": 0.122,
     "posto": {
       "odlicno": 85,
       "prolaz": 55
     },
-    "stanka": 0.12,
+    "stanka": 0.17,
     "brzih": {
       "od": 0,
-      "do": 0.34
+      "do": 0.26
     },
-    "kraljicinih": 0.14,
+    "kraljicinih": 0.1,
     "lakse": {
       "strelica": 2,
       "putuje": 2.6,
@@ -489,7 +490,8 @@
       "lijevo",
       "desno",
       "gore",
-      "dolje"
+      "dolje",
+      "koso"
     ],
     "stupaca": 30,
     "redaka": 5,
