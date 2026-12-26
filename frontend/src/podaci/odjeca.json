@@ -1,0 +1,67 @@
+{
+  "naslov": "Matina odjeća",
+  "natrag": "Natrag",
+  "stanje": {
+    "naSebi": "na sebi",
+    "obuci": "E: obuci",
+    "obuciDodir": "dodirni i obuci",
+    "zakljucano": "zaključano"
+  },
+  "kljuc": "Otključaj završetkom \"{zavrsetak}\".\n{trag}",
+  "nova": {
+    "naslov": "Nova odjeća: {naziv}",
+    "tekst": "Ostaje ti zauvijek. Presvući se možeš\nu glavnom izborniku.",
+    "obuci": "Obuci odmah",
+    "kasnije": "Kasnije"
+  },
+  "stavke": [
+    {
+      "id": "obicna",
+      "naziv": "Zimska jakna",
+      "opis": "Ispod nje je bijela košulja.\nMama je i nju ispeglala."
+    },
+    {
+      "id": "oklop",
+      "zavrsetak": "legenda",
+      "naziv": "Viteški oklop",
+      "opis": "Posuđen iz palače. Jozo i dalje\nima viši čin."
+    },
+    {
+      "id": "odijelo",
+      "zavrsetak": "prvak",
+      "naziv": "Svečano odijelo s medaljom",
+      "opis": "Odijelo je Matino, medalja nije.\nKulen je rekao da se slobodno posluži."
+    },
+    {
+      "id": "dzemper",
+      "zavrsetak": "sin",
+      "naziv": "Božićni džemper tete Kate",
+      "opis": "Na prsima nije sob, nego kulen.\nPere se samo u petom mjesecu."
+    },
+    {
+      "id": "kilt",
+      "zavrsetak": "medalja",
+      "naziv": "Kilt klana MacKulen",
+      "opis": "Osam metara vune i jedna špaga.\nNa Rivi po buri samo za hrabre."
+    },
+    {
+      "id": "pilot",
+      "zavrsetak": "badnjak",
+      "naziv": "Pilotska uniforma",
+      "opis": "Stipe je naručio dvije, za svaki slučaj.\nMate smije sve osim dirati ručice."
+    },
+    {
+      "id": "prsluk",
+      "zavrsetak": "smjena",
+      "naziv": "Fluorescentni prsluk",
+      "opis": "Winstonov rezervni. Vidi se s mjeseca,\na mama ga vidi i s kata."
+    },
+    {
+      "id": "ljetna",
+      "prvaIgra": true,
+      "naziv": "Ljetna košulja",
+      "opis": "Iz onih vremena kad je bilo toplo."
+    }
+  ],
+  "kljucPrveIgre": "Za one koji su Matu već jednom doveli na svadbu,\nu igri \"Zadnji bus za Split\"."
+}

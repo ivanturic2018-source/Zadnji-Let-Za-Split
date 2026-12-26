@@ -1,0 +1,153 @@
+{
+  "uvod": [
+    { "tko": "trevor", "tekst": "Stigli smo! Ovo je Llanfairpwll... Llanfairpwllgwyn... Ovo je Wales." },
+    { "tko": "doris", "tekst": "Sretno, sinko! Mi idemo na utakmicu. Prvo na zahod, pa na utakmicu." },
+    { "tko": "mate", "tekst": "Hvala vam! Čuvajte kuk, gospođo Doris!" },
+    { "tko": null, "zvuk": "mobitel", "tekst": "(Zapišti mobitel. Poruka s londonskog aerodroma.)" },
+    { "tko": "mate", "tekst": "\"Let kasni dva sata. Pala je pahulja.\"" },
+    { "tko": null, "slika": "portret-jozo", "naslov": "Jozo", "tekst": "(Jozo pogleda u nebo. Zatim u Loch Ness, onako u mislima. Pahulja. Jedna.)" },
+    { "tko": "mate", "tekst": "Znači, let je tek u pet! Hvala ti, pahuljo, ma koja bila!" }
+  ],
+  "vlak": [
+    { "tko": null, "zvuk": "najava", "tekst": "(Razglas: \"Na prvi kolosijek ulazi vlak za Llanfairpwllgwyngyllgogery...\")" },
+    { "tko": "mate", "tekst": "Je li ovo bio vlak?" },
+    { "tko": null, "tekst": "(Razglas: \"...chwyrndrobwllllantysilio...\")" },
+    { "tko": "mate", "tekst": "Otišao je!" },
+    { "tko": null, "tekst": "(Razglas: \"...gogogoch. Molimo putnike da požure.\")" }
+  ],
+  "mama": {
+    "citav": [
+      { "tko": "mate", "tekst": "Mama, u Llanfair... Čekaj, nazvat ću te kad pročitam." },
+      { "tko": "mama", "tekst": "Samo mi reci jesi li na suhom i je li ti kulen čitav." },
+      { "tko": "mate", "tekst": "Jesam i je." },
+      { "tko": null, "zvuk": "navijanje", "tekst": "(Iza mamina glasa pada kiša, a puno ljudi navija u glas.)" },
+      { "tko": "mate", "tekst": "Mama, gdje si ti to?" },
+      { "tko": "mama", "tekst": "Susjedi gledaju utakmicu. Jedna baka brani kao luda. Ajde spavat, noć je!" }
+    ],
+    "nacet": [
+      { "tko": "mate", "tekst": "Mama, u Llanfair... Čekaj, nazvat ću te kad pročitam." },
+      { "tko": "mama", "tekst": "Ako je ime dulje od kulena, onda me ne zanima ime. Koliko ga je ostalo?" },
+      { "tko": null, "zvuk": "navijanje", "tekst": "(Iza mamina glasa pada kiša, a puno ljudi navija u glas.)" },
+      { "tko": "mate", "tekst": "Mama, gdje si ti to?" },
+      { "tko": "mama", "tekst": "Susjedi gledaju utakmicu. Ne mijenjaj temu. Ajde spavat, noć je!" }
+    ]
+  },
+  "tocke": {
+    "hrana": {
+      "uputa": "Pojedi velške kolačiće",
+      "prizor": "Topli, s grožđicama i šećerom.\nMate je pojeo pet. Prebrojao je tri.",
+      "poslije": []
+    },
+    "posao": {
+      "uputa": "Prodaj karte na šalteru",
+      "prizor": "Svi su dobili točan ostatak.\nJedan je gospodin zbog toga i zaplakao.",
+      "poslije": [
+        { "tko": "gwen", "tekst": "Do penija! Evo ti deset funti. Kartu ne nudim, kod nas je duga metar i pol." }
+      ]
+    },
+    "suvenir": {
+      "uputa": "Nešto se sjaji iza ovce",
+      "poslije": [
+        {
+          "tko": null,
+          "slika": "suvenir-llanfair",
+          "naslov": "Suvenir: jedno slovo L",
+          "tekst": "Bilo je viška. U imenu ih je jedanaest, a nitko nije primijetio dvanaesto. Osim ovce, koja ga nije htjela."
+        }
+      ]
+    }
+  },
+  "polazak": {
+    "zaglavlje": "Krećeš? Ploča prvo mora biti cijela.",
+    "kreni": "Popuni ploču i kreni",
+    "scena": [
+      { "tko": "emrys", "tekst": "Vjetar opet diže slova! Sad ili nikad! Ili sutra, ja imam vremena." },
+      { "tko": "gareth", "tekst": "Kad pročitam ime, znat ću gdje sam. Kad znam gdje sam, znam i kamo ću." },
+      { "tko": "gwen", "tekst": "Mjesto koje svijetli je ono koje nedostaje. Uzmi točno slovo, krivo te košta živaca." },
+      { "tko": "mate", "tekst": "Ima četiri slova L zaredom!" },
+      { "tko": "emrys", "tekst": "Znam. U svibnju 2009. nisam ni jeo ni spavao." }
+    ]
+  },
+  "likovi": {
+    "emrys": {
+      "uputa": "Razgovaraj sa slikarom Emrysom",
+      "prvi": [
+        { "tko": "mate", "tekst": "Dobra večer! Dugo već farbate tu ploču?" },
+        { "tko": "emrys", "tekst": "Od 1994. Upravo sam stigao do drugog \"g\"." },
+        { "tko": "mate", "tekst": "A koliko ih ima?" },
+        { "tko": "emrys", "tekst": "Sedam. Zadnje farbam u mirovini, a predzadnja dva ostavljam unuku." },
+        { "tko": "emrys", "tekst": "Kad dođem do kraja, početak treba ponoviti. To ti je siguran posao, dečko." },
+        { "tko": "emrys", "tekst": "Čekaj, je li to onaj kulen s medaljom? Popni ga malo bliže. Kakva crvena! Takvu tražim trideset godina!" }
+      ],
+      "poslije": [
+        { "tko": "emrys", "tekst": "Ne ljuljaj ljestve. Upravo radim repić." }
+      ]
+    },
+    "gwen": {
+      "uputa": "Razgovaraj sa šeficom kolodvora Gwen",
+      "prvi": [
+        { "tko": "mate", "tekst": "Kad ide idući vlak za London?" },
+        { "tko": "gwen", "tekst": "Točno u četiri i četiri. Ali ga morate uhvatiti prije nego što ga najavim." },
+        { "tko": "mate", "tekst": "Zašto?" },
+        { "tko": "gwen", "tekst": "Zato što najava traje, a vlak ne. Zadnji putnik koji je stigao ući bio je gluh." },
+        { "tko": "gwen", "tekst": "Čaj? Kod nas se pije iz vrča. Dok vam kažem gdje ste, šalica se ohladi." }
+      ],
+      "poslije": [
+        { "tko": "gwen", "tekst": "Pitajte sirara Garetha. On ide na jug, samo to još ne zna." }
+      ]
+    },
+    "gareth": {
+      "uputa": "Razgovaraj sa sirarom Garethom",
+      "prvi": [
+        { "tko": "gareth", "tekst": "Oprosti, znaš li možda gdje je Llanfair? Vozim u krug od utorka." },
+        { "tko": "mate", "tekst": "Mislim da je ovo Llanfair." },
+        { "tko": "gareth", "tekst": "Ma nije. Na ploči piše \"Lan air wll wyn\". To je negdje drugdje." },
+        { "tko": "mate", "tekst": "Vjetar je odnio slova!" },
+        { "tko": "gareth", "tekst": "Dok ne piše cijelo ime, ja ne krećem. Vozim sir na utrku u Cooper's Hill, a sir ne smije zalutati." },
+        { "tko": "gareth", "tekst": "Pomozi Emrysu, pa te vozim na jug. On zna redoslijed, ovce znaju gdje su slova, a Gwen prodaje rezervna." }
+      ],
+      "podsjetnik": [
+        { "tko": "gareth", "tekst": "Još ne piše sve. Sir se počeo znojiti, a i ja." }
+      ],
+      "izbor": {
+        "zaglavlje": "U svakom slučaju prođe {osnovno}. Uz to:",
+        "A": {
+          "natpis": "Daj Emrysu kulen",
+          "prizor": "Emrys je žvakao i recitirao napamet.\nZa svaki zalogaj po jedno slovo.",
+          "poslije": [
+            { "tko": "emrys", "tekst": "Uz ovakav kulen znam i odostraga! Evo ti ljestve, ja ću ti šaptati." },
+            { "tko": "emrys", "tekst": "I zapamti: poslije trećeg \"l\" dolazi \"l\". Tu svi pogriješe." },
+            { "tko": "gareth", "tekst": "Javi mi se kad kreneš popunjavati. Čitat ću usput, slovo po slovo." }
+          ]
+        },
+        "B": {
+          "natpis": "Drži ljestve i lovi ovce",
+          "prizor": "Jedna je ovca pojela \"w\" i zviždala.\nDruga je pojela \"ch\" i zakašljala.",
+          "poslije": [
+            { "tko": "mate", "tekst": "Vratio sam sva slova. Jedno je malo izgrizeno." },
+            { "tko": "emrys", "tekst": "Izgrizeno \"o\" je \"c\". Ništa se ne baca!" },
+            { "tko": "gareth", "tekst": "Lijepo trčiš za svojim ciljem. Trebat će ti tamo kamo idemo. Javi se kad si spreman." }
+          ]
+        },
+        "C": {
+          "natpis": "Kupi rezervna slova",
+          "prizor": "Prodaju se samo u kompletu.\nKomplet stane u dva kofera.",
+          "poslije": [
+            { "tko": "gwen", "tekst": "Osam funti. Samoglasnike dobivate gratis, ovdje ih ionako nitko ne troši." },
+            { "tko": "gareth", "tekst": "Rezervna slova! Kao da je Božić! Dobro, skoro i je. Javi se kad si spreman." }
+          ]
+        },
+        "odustani": {
+          "natpis": "Još ću razmisliti",
+          "poslije": [
+            { "tko": "gareth", "tekst": "Razmisli. Ako me tražiš, ja sam... ne znam točno gdje." }
+          ]
+        }
+      },
+      "rijeseno": [
+        { "tko": "gareth", "tekst": "Kombi je pun, sir je vezan. Još samo da pročitam gdje sam. Popunjavamo?" }
+      ],
+      "obavijest": "Gareth čeka da ploča bude cijela.\nJavi mu se kad želiš loviti slova."
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "preskoci": "Esc: preskoči",
+  "preskociDodir": "Preskoči",
+  "polazak": "09:40",
+  "kadrovi": [
+    {
+      "sat": "07:10",
+      "tekst": "Dublin. Drugi kulen tete Kate, onaj sa svadbe, postao je prvak svijeta. Mate ga prati kući.",
+      "svjetlo": "dan",
+      "dijelovi": [
+        { "slika": "uvod-soba", "x": 0, "y": 0, "kadar": 0 },
+        { "slika": "mate", "x": 112, "dno": 118, "animacija": "mate-spava" },
+        { "slika": "jozo", "x": 280, "dno": 36, "lijevo": true }
+      ]
+    },
+    {
+      "sat": "08:30",
+      "tekst": "Kulen je u ruksaku. Mate je provjerio deset puta. Ovaj put ništa nije zaboravio.",
+      "svjetlo": "dan",
+      "dijelovi": [
+        { "slika": "uvod-soba", "x": 0, "y": 0, "kadar": 1 },
+        { "slika": "mate", "x": 116, "dno": 120, "animacija": "mate-stoji", "nosiKulen": true },
+        { "slika": "jozo", "x": 150, "dno": 121, "lijevo": true }
+      ]
+    },
+    {
+      "sat": "09:20",
+      "tekst": "Karta je plaćena i mjesto je do prozora. Samo što na karti piše: Putnik, Kulen, g.",
+      "svjetlo": "dan",
+      "dijelovi": [
+        { "slika": "uvod-dvorana", "x": 0, "y": 0 },
+        { "slika": "lik-aoife", "x": 226, "dno": 86, "animacija": "aoife-stoji", "lijevo": true },
+        { "slika": "uvod-pult", "x": 190, "y": 76 },
+        { "slika": "mate", "x": 172, "dno": 118, "animacija": "mate-stoji", "nosiKulen": true },
+        { "slika": "jozo", "x": 140, "dno": 119 },
+        { "slika": "uvod-karta", "x": 12, "y": 32, "naKraju": true }
+      ]
+    },
+    {
+      "sat": "09:36",
+      "tekst": "Idući izravni let je u siječnju. Zadnji let za Split prije Božića kreće iz Londona, sutra u 15:00.",
+      "svjetlo": "dan",
+      "dijelovi": [
+        { "slika": "nebo-dan", "x": 0, "y": -20 },
+        { "slika": "oblak", "x": 40, "y": 12 },
+        { "slika": "irska-daleko", "x": 0, "y": -36 },
+        { "slika": "irska-sredina", "x": 0, "y": -52 },
+        { "slika": "uvod-pista", "x": 0, "y": 0 },
+        { "slika": "avion", "x": 20, "dno": 98, "animacija": "pilot-mase", "ideDo": 210, "ideDoY": 46, "trajanje": 9000 },
+        { "slika": "mate", "x": 24, "dno": 114, "animacija": "mate-trci", "ideDo": 150, "trajanje": 9000, "nosiKulen": true },
+        { "slika": "jozo", "x": 0, "dno": 116, "animacija": "jozo-trci", "ideDo": 112, "trajanje": 9000 }
+      ]
+    }
+  ],
+  "cilj": {
+    "sat": "09:39",
+    "naslov": "Tvoj cilj",
+    "stavke": [
+      { "ikona": "sat", "tekst": "U London do sutra u {rok}.\nOdande ide let za Split." },
+      { "ikona": "kulen", "tekst": "Sačuvaj kulen. Svi žele\nsliku s njim, pa i komad." },
+      { "ikona": "novac", "tekst": "Imaš {novac} €. Ako ponestane,\nzaradi usput." },
+      { "ikona": "energija", "tekst": "Čuvaj energiju. Bez nje\nMate zaspi i gubi sate." }
+    ]
+  }
+}

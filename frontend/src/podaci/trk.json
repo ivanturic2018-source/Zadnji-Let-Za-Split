@@ -1,0 +1,35 @@
+{
+  "brzina": 92,
+  "izlazi": [
+    1,
+    8,
+    14,
+    27,
+    33,
+    41,
+    52,
+    63,
+    70,
+    78,
+    86,
+    91,
+    96,
+    100
+  ],
+  "vrata": 2250,
+  "pocetak": { "tko": "razglas", "tekst": "Let za Split, izlaz 99. Ovaj put stvarno." },
+  "pocetakKasno": { "tko": "razglas", "tekst": "Let za Split upravo je... Izlaz 99. Trčite svejedno, lijepo vas je vidjeti." },
+  "susreti": [
+    { "x": 315, "likovi": [], "tko": "winston", "tekst": "Za mnom! Kroz ormar s metlama pa ravno kroz 2009.!" },
+    { "x": 500, "likovi": [ "slavko", "siobhan" ], "tekst": "Mate! Došli smo ispratiti kulen! I tebe, ako stigneš!" },
+    { "x": 685, "likovi": [ "maeve", "declan" ], "tekst": "Na vratima svijetli crveno! To znači da je sve u redu!" },
+    { "x": 870, "likovi": [ "fiona", "hamish" ], "tekst": "Vidjela sam te! Napokon sam nešto vidjela na vrijeme!" },
+    { "x": 1070, "likovi": [ "angus", "agnes" ], "tekst": "Klan trči s tobom! U mislima! Koljena nisu pristala!" },
+    { "x": 1270, "likovi": [ "doris", "trevor" ], "tekst": "Branim ti desnu stranu, zlato! Samo trči!" },
+    { "x": 1470, "likovi": [ "gwen", "gareth" ], "tekst": "Izlaz 99! Ne pitaj kako mu glasi puno ime!" },
+    { "x": 1670, "likovi": [ "colin", "tom" ], "tekst": "Polako! Zavoja imam za još samo jednu nogu!" },
+    { "x": 1870, "likovi": [ "clive", "penny" ], "tekst": "Propuštam te! Napokon netko i prođe!" },
+    { "x": 2060, "likovi": [ "kraljica", "percival" ], "tekst": "Trči, mladiću! Reći ću da je to protokol!" },
+    { "x": 2190, "likovi": [ "sorry" ], "tekst": "Sorry! Izvolite! Sorry, vratima! Sorry, svima!", "tekstKasno": "Sorry! Vrata sam zadržao. Avion, nažalost, nisam uspio." }
+  ]
+}

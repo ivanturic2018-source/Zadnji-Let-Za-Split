@@ -1,0 +1,321 @@
+{
+  "zajednicko": {
+    "kreni": "Ajmo",
+    "kasnije": "Ne sad",
+    "preostalo": "Još {sekundi} s",
+    "uspjeh": "Uspjelo!",
+    "neuspjeh": "Nije baš uspjelo."
+  },
+  "dublin": {
+    "upute": "Pritisni E kad je paket točno ispod žiga.\nŽigosaj ih barem {cilj} od {ukupno}.",
+    "uputeDodir": "Pritisni E ili dodirni ekran kad je paket ispod žiga.\nŽigosaj ih barem {cilj} od {ukupno}.",
+    "gumbi": [
+      "radnja"
+    ],
+    "trajanje": 14,
+    "cilj": 6,
+    "ukupno": 9,
+    "brojac": "Žigovi: {broj} / {cilj}",
+    "brzina": {
+      "od": 62,
+      "do": 104
+    },
+    "razmak": {
+      "od": 58,
+      "do": 104
+    },
+    "doseg": 9,
+    "zbunjen": 0.35,
+    "lakse": {
+      "doseg": 13,
+      "brzina": {
+        "od": 54,
+        "do": 84
+      }
+    },
+    "neuspjeh": {
+      "prizor": "Traka je žigosana s obje strane.\nPaketi uglavnom nisu.",
+      "poslije": [
+        {
+          "tko": "siobhan",
+          "tekst": "Traka sad ima viza kao diplomat. Evo ti pet eura za trud."
+        }
+      ]
+    }
+  },
+  "belfast": {
+    "upute": "Vuci konop naizmjence: lijevo, desno, lijevo, desno.\nDva puta ista strana ga zapetlja. Treba {cilj} zavoja.",
+    "uputeDodir": "Pritišći gumbe naizmjence: lijevo, desno, lijevo, desno.\nDva puta ista strana ga zapetlja. Treba {cilj} zavoja.",
+    "gumbi": [
+      "lijevo",
+      "desno"
+    ],
+    "trajanje": 12,
+    "cilj": 36,
+    "ukupno": 36,
+    "brojac": "Zavoji: {broj} / {cilj}",
+    "kazna": 2,
+    "zapetljan": 0.45,
+    "lakse": {
+      "cilj": 24,
+      "ukupno": 24
+    },
+    "neuspjeh": {
+      "prizor": "Konop je namotan.\nUglavnom oko Mate.",
+      "poslije": [
+        {
+          "tko": "declan",
+          "tekst": "Ne miči se, sad ćemo te odmotati. Evo ti pet funti, ako možeš do džepa."
+        }
+      ]
+    }
+  },
+  "loch-ness": {
+    "upute": "Hodaj lijevo i desno, a s E baci kruh.\nNahrani barem {cilj} od {ukupno} pataka, svaku jednom.",
+    "uputeDodir": "Hodaj gumbima lijevo i desno, a s E baci kruh.\nNahrani barem {cilj} od {ukupno} pataka, svaku jednom.",
+    "gumbi": [
+      "lijevo",
+      "desno",
+      "radnja"
+    ],
+    "trajanje": 15,
+    "cilj": 5,
+    "ukupno": 6,
+    "brojac": "Site: {broj} / {cilj}",
+    "brzinaMate": 105,
+    "brzinaKruha": 120,
+    "predah": 0.4,
+    "hvat": 10,
+    "brzinaPatke": {
+      "od": 26,
+      "do": 58
+    },
+    "lakse": {
+      "hvat": 14,
+      "brzinaPatke": {
+        "od": 20,
+        "do": 40
+      }
+    },
+    "neuspjeh": {
+      "prizor": "Jezero je puno kruha.\nPatke su pune predbacivanja.",
+      "poslije": [
+        {
+          "tko": "fiona",
+          "tekst": "Dvije su ostale gladne i gledaju me. Evo ti pet funti, pola fonda."
+        }
+      ]
+    }
+  },
+  "edinburgh": {
+    "upute": "Strelicama vuci češalj preko čupa, naprijed-natrag.\nRaščešljaj ih barem {cilj} od {ukupno}.",
+    "uputeDodir": "Prstom ili gumbima vuci češalj preko čupa, naprijed-natrag.\nRaščešljaj ih barem {cilj} od {ukupno}.",
+    "gumbi": [
+      "lijevo",
+      "desno",
+      "gore",
+      "dolje"
+    ],
+    "trajanje": 15,
+    "cilj": 7,
+    "ukupno": 9,
+    "brojac": "Čupe: {broj} / {cilj}",
+    "brzina": 104,
+    "potez": 58,
+    "doseg": 14,
+    "lakse": {
+      "potez": 38,
+      "doseg": 18
+    },
+    "neuspjeh": {
+      "prizor": "Krava je počešljana napola.\nDruga polovica to još ne zna.",
+      "poslije": [
+        {
+          "tko": "murdo",
+          "tekst": "Zanimljiva frizura. Evo ti pet funti, a ostatak ću reći da je moda."
+        }
+      ]
+    }
+  },
+  "manchester": {
+    "upute": "Kolica idu sama i zanose. Strelicama gore i dolje drži ih na\niscrtkanoj crti. Barem {cilj} od {ukupno} dijelova mora biti ravno.",
+    "uputeDodir": "Kolica idu sama i zanose. Gumbima gore i dolje drži ih na\niscrtkanoj crti. Barem {cilj} od {ukupno} dijelova mora biti ravno.",
+    "gumbi": [
+      "gore",
+      "dolje"
+    ],
+    "trajanje": 14,
+    "cilj": 17,
+    "ukupno": 28,
+    "brojac": "Ravno: {broj} / {cilj}",
+    "brzina": 64,
+    "upravljanje": 44,
+    "zanosi": {
+      "od": 10,
+      "do": 20
+    },
+    "dopusteno": 6,
+    "lakse": {
+      "zanosi": {
+        "od": 7,
+        "do": 13
+      },
+      "dopusteno": 8
+    },
+    "neuspjeh": {
+      "prizor": "Crta prolazi kroz oba kaznena prostora.\nI kroz kiosk s pitama.",
+      "poslije": [
+        {
+          "tko": "nigel",
+          "tekst": "Valovita. Reći ću da je zbog vrućine. Evo ti pet funti."
+        }
+      ]
+    }
+  },
+  "llanfair": {
+    "upute": "Putnik plati kartu, a ti strelicom lijevo, dolje ili desno\nvrati točan ostatak. Usluži barem {cilj} od {ukupno} putnika.",
+    "uputeDodir": "Putnik plati kartu, a ti gumbom ili prstom odaberi posudicu\ns točnim ostatkom. Usluži barem {cilj} od {ukupno} putnika.",
+    "gumbi": [
+      "lijevo",
+      "desno",
+      "dolje"
+    ],
+    "trajanje": 15,
+    "cilj": 5,
+    "ukupno": 7,
+    "brojac": "Karte: {broj} / {cilj}",
+    "natpisKarta": "Karta {cijena} £",
+    "natpisDao": "Dajem {dao} £",
+    "najviseCijena": 9,
+    "zbunjen": 0.6,
+    "lakse": {
+      "najviseCijena": 5,
+      "cilj": 4
+    },
+    "neuspjeh": {
+      "prizor": "Jedan je putnik dobio dvije karte i pitu.\nDrugi je dobio objašnjenje.",
+      "poslije": [
+        {
+          "tko": "gwen",
+          "tekst": "Blagajna je u minusu, ali je red bio lijep. Evo ti pet funti."
+        }
+      ]
+    }
+  },
+  "coopers-hill": {
+    "upute": "Drži E da se zavoj odmota, a pusti kad dođe do crvene crte.\nTreba {cilj} od {ukupno} točnih zavoja.",
+    "uputeDodir": "Drži gumb E ili ekran da se zavoj odmota, a pusti na crvenoj crti.\nTreba {cilj} od {ukupno} točnih zavoja.",
+    "gumbi": [
+      "radnja"
+    ],
+    "trajanje": 15,
+    "cilj": 4,
+    "ukupno": 6,
+    "brojac": "Zavoji: {broj} / {cilj}",
+    "brzina": {
+      "od": 120,
+      "do": 210
+    },
+    "doseg": 7,
+    "predah": 0.55,
+    "lakse": {
+      "doseg": 12,
+      "brzina": {
+        "od": 95,
+        "do": 150
+      }
+    },
+    "neuspjeh": {
+      "prizor": "Zavoji su dugi od lakta do Londona.\nJednim je sad zavezan šator.",
+      "poslije": [
+        {
+          "tko": "colin",
+          "tekst": "Ništa zato, bit će dobri za žirafu. Evo ti pet funti."
+        }
+      ]
+    }
+  },
+  "swindon": {
+    "upute": "Auti dolaze slijeva, odozgo i zdesna. Strelicom pusti stranu\ngdje je red najduži. Točno mora biti barem {cilj} od {ukupno} puta.",
+    "uputeDodir": "Auti dolaze slijeva, odozgo i zdesna. Gumbom ili prstom pusti\nstranu s najdužim redom, barem {cilj} od {ukupno} puta.",
+    "gumbi": [
+      "lijevo",
+      "desno",
+      "gore"
+    ],
+    "trajanje": 15,
+    "cilj": 9,
+    "ukupno": 14,
+    "brojac": "Propušteno: {broj} / {cilj}",
+    "prolazi": 0.42,
+    "zbunjen": 0.9,
+    "najvise": 5,
+    "lakse": {
+      "cilj": 6,
+      "zbunjen": 0.5
+    },
+    "neuspjeh": {
+      "prizor": "Svi auti stoje, i svi trube.\nJedan je u međuvremenu parkiran.",
+      "poslije": [
+        {
+          "tko": "clive",
+          "tekst": "Znam taj osjećaj. Ja ga zovem srpanj. Evo ti pet funti."
+        }
+      ]
+    }
+  },
+  "london": {
+    "upute": "Uzimaj žličice od najmanje do najveće: strelicama lijevo i\ndesno biraj, a s E uzmi. Složi ih barem {cilj} od {ukupno}.",
+    "uputeDodir": "Uzimaj žličice od najmanje do najveće: dodirni žličicu, ili\nbiraj gumbima i uzmi s E. Složi ih barem {cilj} od {ukupno}.",
+    "gumbi": [
+      "lijevo",
+      "desno",
+      "radnja"
+    ],
+    "trajanje": 15,
+    "cilj": 7,
+    "ukupno": 8,
+    "brojac": "Žličice: {broj} / {cilj}",
+    "zbunjen": 0.8,
+    "lakse": {
+      "cilj": 5,
+      "zbunjen": 0.4
+    },
+    "neuspjeh": {
+      "prizor": "Žličice su složene po raspoloženju.\nVelika je bila tužna, pa je prva.",
+      "poslije": [
+        {
+          "tko": "percival",
+          "tekst": "Moderno. Ne odobravam. Evo vam pet funti, za čaj koji će me smiriti."
+        }
+      ]
+    }
+  },
+  "aerodrom": {
+    "upute": "Vuci vlak strelicama i pokupi kolica koja stoje posvuda.\nVlak se ne smije zabiti sam u sebe. Treba ih {cilj} od {ukupno}.",
+    "uputeDodir": "Vuci vlak gumbima i pokupi kolica koja stoje posvuda.\nVlak se ne smije zabiti sam u sebe. Treba ih {cilj} od {ukupno}.",
+    "gumbi": [
+      "lijevo",
+      "desno",
+      "gore",
+      "dolje"
+    ],
+    "trajanje": 15,
+    "cilj": 7,
+    "ukupno": 12,
+    "brojac": "Kolica: {broj} / {cilj}",
+    "brzina": 8,
+    "lakse": {
+      "cilj": 5
+    },
+    "neuspjeh": {
+      "prizor": "Vlak od kolica stao je na otvorenom.\nPutnici su dobili topli napitak i ispriku.",
+      "poslije": [
+        {
+          "tko": "winston",
+          "tekst": "Ne brini. I pravi vlakovi ovako rade. Evo ti pet funti."
+        }
+      ]
+    }
+  }
+}

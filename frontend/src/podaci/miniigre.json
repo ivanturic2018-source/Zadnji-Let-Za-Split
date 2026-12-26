@@ -1,0 +1,579 @@
+{
+  "zajednicko": {
+    "ponovi": "Ponovi igru (kameni žeton)",
+    "vrijediBolji": "Žeton je ispravio što se dalo.\nVrijedi bolji rezultat.",
+    "kreni": "Ajmo",
+    "dalje": "Dalje",
+    "lakse": "{naziv} (lakše)",
+    "preostalo": "Još {sekundi} s",
+    "ocjene": {
+      "odlicno": "Odlično!",
+      "prolaz": "Prolazi!",
+      "lose": "Moglo je i bolje."
+    },
+    "zaspao": {
+      "jozo": "Mate je usput zaspao, ali Jozo ga je odmah probudio.",
+      "prespavao": "Mate je od umora zaspao i prespavao 3 sata."
+    }
+  },
+  "paketi": {
+    "naziv": "Paketi",
+    "upute": "Žito ide lijevo, srce dolje, jedrilica desno. Šalji ih strelicama\nčim izađu ispod zavjese. Paketa je {ukupno}, a traka ubrzava.",
+    "uputeDodir": "Žito ide lijevo, srce dolje, jedrilica desno. Šalji ih gumbima\nčim izađu ispod zavjese. Paketa je {ukupno}, a traka ubrzava.",
+    "gumbi": [
+      "lijevo",
+      "desno",
+      "dolje"
+    ],
+    "ukupno": 24,
+    "tocnih": {
+      "odlicno": 21,
+      "prolaz": 14
+    },
+    "brzina": {
+      "od": 38,
+      "do": 82
+    },
+    "razmak": 74,
+    "lakse": {
+      "brzina": {
+        "od": 30,
+        "do": 50
+      }
+    },
+    "natpisi": {
+      "paket": "Paket {broj} od {ukupno}",
+      "tocno": "Točno: {broj}",
+      "krivo": "Krivo!",
+      "propusten": "Prošao!"
+    },
+    "komentari": {
+      "odlicno": "Siobhan: \"Da nemaš let, zaposlila bih te još jučer.\"",
+      "prolaz": "Siobhan: \"Većina će stići. Ostali će upoznati Hrvatsku.\"",
+      "lose": "Siobhan: \"Netko u Zagrebu upravo je dobio dvanaest vesala.\""
+    }
+  },
+  "hidroavion": {
+    "naziv": "Hidroavion",
+    "upute": "Drži E za penjanje, pusti za spuštanje. Traje {trajanje} sekundi.\nIzbjegavaj oluje, galebove i dizalice. More ne smeta.",
+    "uputeDodir": "Drži gumb E ili ekran za penjanje, pusti za spuštanje.\nIzbjegavaj oluje, galebove i dizalice. More ne smeta.",
+    "gumbi": [
+      "radnja"
+    ],
+    "trajanje": 50,
+    "udaraca": {
+      "odlicno": 1,
+      "prolaz": 4
+    },
+    "brzina": {
+      "od": 83,
+      "do": 118
+    },
+    "razmak": {
+      "od": 208,
+      "do": 172
+    },
+    "lakse": {
+      "brzina": {
+        "od": 70,
+        "do": 92
+      },
+      "razmak": {
+        "od": 260,
+        "do": 225
+      }
+    },
+    "zastita": 1.1,
+    "natpisi": {
+      "udarci": "Udarci: {broj}"
+    },
+    "komentari": {
+      "odlicno": "Maeve: \"Ni ogrebotine! Sad mi je žao što je već bio izgreben.\"",
+      "prolaz": "Maeve: \"Svi dijelovi su tu. Neki su u Matinom krilu.\"",
+      "lose": "Maeve: \"Galebovi su nam poslali račun.\""
+    }
+  },
+  "nessie": {
+    "naziv": "Nessie",
+    "upute": "Strelicama pomiči tražilo, E snima. Mjehurići su prvi trag.\nNessie izroni {pojava} puta. Trupac, patka i guma nisu dokaz.",
+    "uputeDodir": "Prstom ili gumbima pomiči tražilo, E snima. Mjehurići su trag.\nNessie izroni {pojava} puta. Trupac, patka i guma nisu dokaz.",
+    "gumbi": [
+      "lijevo",
+      "desno",
+      "gore",
+      "dolje",
+      "radnja"
+    ],
+    "trajanje": 45,
+    "pojava": 8,
+    "mamaca": 7,
+    "slika": {
+      "odlicno": 6,
+      "prolaz": 3
+    },
+    "punjenje": 1,
+    "brzinaTrazila": 100,
+    "najava": 0.5,
+    "vidljiva": {
+      "od": 1.35,
+      "do": 0.85
+    },
+    "lakse": {
+      "brzinaTrazila": 125,
+      "mamaca": 4,
+      "vidljiva": {
+        "od": 2,
+        "do": 1.4
+      }
+    },
+    "natpisi": {
+      "slike": "Slike: {broj}",
+      "pogodak": "Nessie!",
+      "trupac": "Trupac.",
+      "patka": "Patka.",
+      "guma": "Guma.",
+      "prazno": "Voda."
+    },
+    "komentari": {
+      "odlicno": "Hamish: \"Dobro. Vjerujem. Ali samo radnim danom.\"",
+      "prolaz": "Hamish: \"Na jednoj maše. Tko maše, taj i postoji.\"",
+      "lose": "Hamish: \"Lijep trupac. Uokvirit ću ga i zvati Nessie.\""
+    }
+  },
+  "kilt": {
+    "naziv": "Kilt na vjetru",
+    "upute": "Stigni na kolodvor za {trajanje} sekundi. Kad se zastave dignu, stani\ni drži E da vjetar ne digne kilt. Zaleđeno je, pa stani na vrijeme.",
+    "uputeDodir": "Stigni na kolodvor za {trajanje} sekundi. Kad se zastave dignu, stani\ni drži gumb E da vjetar ne digne kilt. Zaleđeno je, pa pazi.",
+    "gumbi": [
+      "lijevo",
+      "desno",
+      "radnja"
+    ],
+    "trajanje": 60,
+    "put": 1160,
+    "brzina": 56,
+    "dizanja": {
+      "odlicno": 1,
+      "prolaz": 4
+    },
+    "najava": {
+      "od": 0.9,
+      "do": 0.58
+    },
+    "hirovitost": 0.42,
+    "puse": {
+      "od": 0.9,
+      "do": 1.4
+    },
+    "mir": {
+      "od": 1.4,
+      "do": 2.6
+    },
+    "sram": 0.8,
+    "lakse": {
+      "brzina": 62,
+      "najava": {
+        "od": 1.2,
+        "do": 0.9
+      },
+      "mir": {
+        "od": 1.8,
+        "do": 3
+      }
+    },
+    "natpisi": {
+      "dizanja": "Dizanja: {broj}",
+      "digao": "Joj!",
+      "cuva": "Drži!"
+    },
+    "komentari": {
+      "odlicno": "Angus: \"Kilt je ostao dolje. To ni ja ne uspijem svaki put.\"",
+      "prolaz": "Murdo: \"Vidjelo se malo kockica. Lijep uzorak, tko ti šije?\"",
+      "lose": "Agnes: \"Gospodine, na kolodvoru svi pitaju za te gaće.\""
+    }
+  },
+  "penali": {
+    "naziv": "Penali",
+    "upute": "Prvi E bira smjer, drugi visinu. Vidi kamo se Doris nagne i pucaj\nna drugu stranu, ili visoko u kut. Udaraca je {udaraca}, a sudac žuri.",
+    "uputeDodir": "Prvi dodir bira smjer, drugi visinu. Vidi kamo se Doris nagne,\npucaj na drugu stranu ili visoko u kut. Udaraca je {udaraca}, a sudac žuri.",
+    "gumbi": [
+      "radnja"
+    ],
+    "udaraca": 5,
+    "golova": {
+      "odlicno": 4,
+      "prolaz": 2
+    },
+    "njihaj": {
+      "smjer": {
+        "od": 2,
+        "do": 1.4
+      },
+      "visina": {
+        "od": 1.7,
+        "do": 1.15
+      }
+    },
+    "predomisli": 0.45,
+    "strpljenje": 5,
+    "lakse": {
+      "njihaj": {
+        "smjer": {
+          "od": 2.9,
+          "do": 2.3
+        },
+        "visina": {
+          "od": 2.5,
+          "do": 2
+        }
+      },
+      "predomisli": 0.15
+    },
+    "natpisi": {
+      "udarac": "Udarac {broj} od {udaraca}",
+      "golovi": "Golovi: {broj}",
+      "gol": "Gol!",
+      "obrana": "Obrana!",
+      "precka": "Preko!",
+      "pored": "Pored!"
+    },
+    "komentari": {
+      "odlicno": "Doris: \"Od 1987. čekam da mi netko zabije. Hvala ti, sinko.\"",
+      "prolaz": "Trevor: \"Dosta za Wales. Njihov golman spava, a i napadač.\"",
+      "lose": "Doris: \"Pokupila sam ih i poslije treninga. Ne plači.\""
+    }
+  },
+  "ploca": {
+    "naziv": "Ploča",
+    "upute": "Na ploči svijetli mjesto koje treba popuniti. Hodaj lijevo i desno\ni s E ulovi točno to slovo. Krivo slovo odnese {kazna} sekunde.",
+    "uputeDodir": "Na ploči svijetli mjesto koje treba popuniti. Hodaj gumbima\ni s E ulovi točno to slovo. Krivo slovo odnese {kazna} sekunde.",
+    "gumbi": [
+      "lijevo",
+      "desno",
+      "radnja"
+    ],
+    "trajanje": 60,
+    "nedostaje": 15,
+    "slova": {
+      "odlicno": 15,
+      "prolaz": 9
+    },
+    "vjetar": {
+      "od": 56,
+      "do": 92
+    },
+    "razmak": {
+      "od": 43,
+      "do": 65
+    },
+    "trazeno": 0.11,
+    "brzinaMate": 92,
+    "doseg": 9,
+    "kazna": 2,
+    "predah": 0.45,
+    "lakse": {
+      "vjetar": {
+        "od": 50,
+        "do": 70
+      },
+      "trazeno": 0.32,
+      "doseg": 13
+    },
+    "natpisi": {
+      "slova": "Slova: {broj} / {nedostaje}",
+      "trazi": "Traži se",
+      "krivo": "-{kazna} s",
+      "prazno": "Zrak!"
+    },
+    "komentari": {
+      "odlicno": "Emrys: \"Sve je na mjestu! Trideset godina posla, a ti u minutu.\"",
+      "prolaz": "Gwen: \"Dovoljno. Ionako svi čitaju samo prvih pet.\"",
+      "lose": "Gareth: \"Sad piše nešto drugo. Mislim da je to u Poljskoj.\""
+    },
+    "najviseBez": 7
+  },
+  "sir": {
+    "naziv": "Kolut sira",
+    "upute": "Trči za sirom {trajanje} sekundi. E je skok preko krtičnjaka i bala,\na strelica dolje kolut ispod ograde.",
+    "uputeDodir": "Trči za sirom {trajanje} sekundi. Gumb E je skok preko krtičnjaka\ni bala, a gumb dolje kolut ispod ograde.",
+    "gumbi": [
+      "dolje",
+      "radnja"
+    ],
+    "trajanje": 45,
+    "padova": {
+      "odlicno": 1,
+      "prolaz": 4
+    },
+    "brzina": {
+      "od": 122,
+      "do": 178
+    },
+    "razmak": {
+      "od": 1.25,
+      "do": 1.9
+    },
+    "parova": 0.5,
+    "uParu": {
+      "od": 0.68,
+      "do": 0.85
+    },
+    "skok": {
+      "trajanje": 0.6,
+      "visina": 30
+    },
+    "kolut": 0.55,
+    "zastita": 1.1,
+    "lakse": {
+      "brzina": {
+        "od": 112,
+        "do": 140
+      },
+      "iznenadi": 0,
+      "parova": 0.1,
+      "razmak": {
+        "od": 1.6,
+        "do": 2.4
+      },
+      "skok": {
+        "trajanje": 0.76,
+        "visina": 34
+      },
+      "kolut": 0.75,
+      "uParu": {
+        "od": 0.95,
+        "do": 1.1
+      }
+    },
+    "natpisi": {
+      "padovi": "Padovi: {broj}"
+    },
+    "komentari": {
+      "odlicno": "Mabel: \"Sir je stigao prvi, ali ti si stigao na nogama!\"",
+      "prolaz": "Tom: \"Lijepi padovi. Onaj treći imao je i dušu.\"",
+      "lose": "Colin: \"Napokon! Već sam mislio da ću čitati do kraja.\""
+    },
+    "iznenadi": 0.36,
+    "izviri": {
+      "od": 0.32,
+      "do": 0.8
+    }
+  },
+  "moris": {
+    "naziv": "Mini Moris",
+    "upute": "Vozi lijevom stranom i kružni tok obiđi slijeva. Gore je gas, dolje\nkočnica. E trubi {truba} puta: gospodin Sorry se tada ispriča i makne.",
+    "uputeDodir": "Vozi lijevom stranom i kružni tok obiđi slijeva. Gas ide sam,\na gumb dolje koči. E trubi {truba} puta, pa se gospodin Sorry makne.",
+    "gumbi": [
+      "lijevo",
+      "desno",
+      "gore",
+      "dolje",
+      "radnja"
+    ],
+    "put": 9000,
+    "otoka": 5,
+    "cesta": 62,
+    "brzina": {
+      "koci": 45,
+      "pusta": 112,
+      "gas": 168,
+      "sorry": 152
+    },
+    "skretanje": 96,
+    "truba": 3,
+    "razmak": {
+      "od": 125,
+      "do": 200
+    },
+    "promet": {
+      "od": 1.5,
+      "do": 2.7
+    },
+    "propusta": 0.3,
+    "zastita": 1.2,
+    "udaraca": {
+      "odlicno": 2
+    },
+    "zaostatak": 3,
+    "lakse": {
+      "cesta": 80,
+      "propusta": 1,
+      "razmak": {
+        "od": 230,
+        "do": 340
+      },
+      "promet": {
+        "od": 3.2,
+        "do": 5
+      }
+    },
+    "natpisi": {
+      "mjesto": "{broj}. mjesto",
+      "udarci": "Udarci: {broj}",
+      "rupa": "Rupa!",
+      "jez": "Oprosti, ježu!",
+      "auto": "Joj!",
+      "sorry": "Sorry!",
+      "otok": "Cvijeće!",
+      "krivo": "Krivi smjer!",
+      "lokva": "Kliže!",
+      "makni": "Sorry! Izvolite!",
+      "cilj": "Cilj!"
+    },
+    "komentari": {
+      "odlicno": "Penny: \"Moris je tvoj do Londona. Hvali ga usput, voli to.\"",
+      "prolaz": "Clive: \"Vidio sam sve. Od ljeta samo i gledam.\"",
+      "lose": "Sorry: \"Sorry! Pobijedio sam slučajno, jako mi je neugodno.\""
+    },
+    "prstima": {
+      "gumbi": [
+        "lijevo",
+        "desno",
+        "dolje",
+        "radnja"
+      ]
+    }
+  },
+  "kolo": {
+    "naziv": "Kolo na dvoru",
+    "upute": "Pritisni strelicu kad stigne na zlatnu crtu, u ritmu glazbe.\nKruna je kraljičin korak: kamo ide, pokaže tek u zadnji čas.",
+    "uputeDodir": "Pritisni gumb sa strelicom kad ona stigne na zlatnu crtu, u ritmu.\nKruna je kraljičin korak: kamo ide, pokaže tek u zadnji čas.",
+    "gumbi": [
+      "lijevo",
+      "desno",
+      "gore",
+      "dolje"
+    ],
+    "trajanje": 45,
+    "tempo": 132,
+    "strelica": 4,
+    "putuje": 1.9,
+    "prozor": 0.105,
+    "posto": {
+      "odlicno": 85,
+      "prolaz": 55
+    },
+    "stanka": 0.12,
+    "brzih": {
+      "od": 0,
+      "do": 0.34
+    },
+    "kraljicinih": 0.14,
+    "lakse": {
+      "strelica": 2,
+      "putuje": 2.6,
+      "stanka": 0.4,
+      "brzih": {
+        "od": 0,
+        "do": 0
+      },
+      "kraljicinih": 0,
+      "prozor": 0.16
+    },
+    "natpisi": {
+      "tocno": "Točno: {broj} %",
+      "niz": "{broj} zaredom!",
+      "krivo": "Joj!"
+    },
+    "komentari": {
+      "odlicno": "Kraljica: \"Napokon ples u kojem se smije vikati!\"",
+      "prolaz": "Percival: \"Dvije su perike pale. To je u okviru protokola.\"",
+      "lose": "Kraljica: \"Zgazio si mi nogu triput. Trebala sam te jučer!\""
+    }
+  },
+  "trake": {
+    "naziv": "Pokretne trake",
+    "upute": "Strelicama trči do kulena prije nego što ode u Sydney.\nTrake te guraju, a kad zazvoni, sve okrenu smjer.",
+    "uputeDodir": "Gumbima ili prstom trči do kulena prije nego što ode u Sydney.\nTrake te guraju, a kad zazvoni, sve okrenu smjer.",
+    "gumbi": [
+      "lijevo",
+      "desno",
+      "gore",
+      "dolje"
+    ],
+    "stupaca": 30,
+    "redaka": 5,
+    "trajanje": 60,
+    "sekundi": {
+      "odlicno": 35,
+      "prolaz": 60
+    },
+    "trk": 74,
+    "traka": 36,
+    "trakasto": 0.6,
+    "prolaza": 0.16,
+    "okret": 9,
+    "najava": 1.2,
+    "lakse": {
+      "stupaca": 20,
+      "traka": 18,
+      "prolaza": 0.35,
+      "okret": 0,
+      "trk": 82
+    },
+    "natpisi": {
+      "okret": "Trake se okreću!",
+      "uhvacen": "Imam te!",
+      "ukrcan": "Sydney!"
+    },
+    "komentari": {
+      "odlicno": "Winston: \"Po trakama kao po Rivi! Tko te to učio?\"",
+      "prolaz": "Beverly: \"Ja ništa nisam vidjela. Ali brzo niste.\"",
+      "lose": "Winston: \"Jozo ga je izvukao kljunom. I stigao srediti perje.\""
+    }
+  },
+  "blokovi": {
+    "naziv": "Blokovi",
+    "upute": "Strelicama guraj tri kamena na označena mjesta. Vući se ne mogu.\nAko kamen zapne, E ga vrati na početak.",
+    "uputeDodir": "Gumbima guraj tri kamena na označena mjesta. Vući se ne mogu.\nAko kamen zapne, E ga vrati na početak.",
+    "gumbi": [
+      "lijevo",
+      "desno",
+      "gore",
+      "dolje",
+      "radnja"
+    ],
+    "stupaca": 14,
+    "redaka": 8,
+    "trajanje": 90,
+    "blokova": {
+      "odlicno": 3,
+      "prolaz": 2
+    },
+    "guranja": {
+      "od": 6,
+      "do": 12
+    },
+    "stijena": 18,
+    "korak": 0.15,
+    "guranje": 0.32,
+    "lakse": {
+      "guranja": {
+        "od": 2,
+        "do": 5
+      },
+      "stijena": 5,
+      "guranje": 0.2
+    },
+    "nagrade": {
+      "odlicno": {
+        "energija": 20
+      },
+      "prolaz": {
+        "energija": 10
+      },
+      "lose": {}
+    },
+    "natpisi": {
+      "blokovi": "Blokovi: {broj} / {ukupno}",
+      "sjeo": "Sjeo!",
+      "natrag": "Natrag!",
+      "nista": "Nema što vratiti."
+    },
+    "komentari": {
+      "odlicno": "Kamenko: \"Sva tri! Prije petka! Nikome ni riječi!\"",
+      "prolaz": "Grom: \"Dva od tri. To ti je kod nas gotova kuća.\"",
+      "lose": "Rosa: \"Vidim kišu. A kamenje vidim ondje gdje je i bilo.\""
+    }
+  }
+}

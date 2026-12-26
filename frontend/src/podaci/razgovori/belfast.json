@@ -1,0 +1,151 @@
+{
+  "uvod": [
+    { "tko": "siobhan", "tekst": "Belfast! Pošiljka je stigla. Potpiši ovdje da si se preuzeo." },
+    { "tko": "mate", "tekst": "Hvala vam. Kako da odavde dođem do Londona?" },
+    { "tko": "siobhan", "tekst": "Maeve leti u Škotsku, eno joj aviona na kraju doka. To je bliže Londonu." },
+    { "tko": "mate", "tekst": "Je li stvarno?" },
+    { "tko": "siobhan", "tekst": "Nije. Ali je bliže nego da stojiš ovdje." },
+    { "tko": null, "tekst": "(Matin novčanik sad je pun funti. Tečaj je po telefonu odredila mama.)" }
+  ],
+  "maliAvion": [
+    { "tko": "mate", "tekst": "Vidi, maše mi netko iz onog malog aviona." },
+    { "tko": null, "slika": "portret-jozo", "naslov": "Jozo", "tekst": "(Jozo gleda za avionom. Jozo nešto zna. Jozo neće reći.)" },
+    { "tko": "mate", "tekst": "Kako su ovdje ljudi pristojni." }
+  ],
+  "mama": {
+    "citav": [
+      { "tko": "mate", "tekst": "U Belfastu, mama. Jesam. Čitav je, i svi ga žele upoznati." },
+      { "tko": null, "zvuk": "razglas", "tekst": "(Iza mamina glasa nešto klopoće, a ženski glas na engleskom doziva pakete.)" },
+      { "tko": "mate", "tekst": "Mama, je li to pošta?" },
+      { "tko": "mama", "tekst": "To je televizija." },
+      { "tko": "mate", "tekst": "Na engleskom?" },
+      { "tko": "mama", "tekst": "Učim. Ne prekidaj me kad učim. Imaš li potkošulju?" }
+    ],
+    "nacet": [
+      { "tko": "mate", "tekst": "U Belfastu, mama. Jesam. Kulen je malo... smršavio na putu." },
+      { "tko": "mama", "tekst": "Kulen ne mršavi, Mate. Kulena netko mršavi." },
+      { "tko": null, "zvuk": "razglas", "tekst": "(Iza mamina glasa nešto klopoće, a ženski glas na engleskom doziva pakete.)" },
+      { "tko": "mate", "tekst": "Mama, je li to pošta?" },
+      { "tko": "mama", "tekst": "To je televizija. Serija o pošti. Jako napeto." }
+    ]
+  },
+  "tocke": {
+    "hrana": {
+      "uputa": "Pojedi pogačice od krumpira",
+      "prizor": "Pogačice su vruće, a maslac curi niz rukav.\nMate to računa kao dvije porcije.",
+      "poslije": []
+    },
+    "posao": {
+      "uputa": "Namotaj brodski konop",
+      "prizor": "Konop je namotan uredno kao klupko.\nZajedno s jednom Declanovom rukavicom.",
+      "poslije": [{ "tko": "declan", "tekst": "Lijepo! Evo ti deset funti. Rukavicu ću izvaditi na proljeće." }]
+    },
+    "suvenir": {
+      "uputa": "Nešto se sjaji među kontejnerima",
+      "poslije": [
+        {
+          "tko": null,
+          "slika": "suvenir-belfast",
+          "naslov": "Suvenir: mornarski čvor",
+          "tekst": "Nitko ga nije uspio odvezati, pa su ga proglasili ukrasom. Tako je nastala i mamina frizura."
+        }
+      ]
+    }
+  },
+  "polazak": {
+    "zaglavlje": "Krećeš? Hidroavion se ne okreće natrag.",
+    "kreni": "Poleti prema Loch Nessu",
+    "scena": [
+      { "tko": "maeve", "tekst": "Sjedni naprijed. Drugi pilot mi je na godišnjem." },
+      { "tko": "mate", "tekst": "Od kada?" },
+      { "tko": "maeve", "tekst": "Od 2011. Drži ovu ručicu: povučeš, ide gore. Pustiš, ide dolje. To ti je cijela škola." },
+      { "tko": "mate", "tekst": "A slijetanje?" },
+      { "tko": "maeve", "tekst": "To je isto kao dolje, samo zadnji put." }
+    ]
+  },
+  "likovi": {
+    "declan": {
+      "uputa": "Razgovaraj s mehaničarom Declanom",
+      "prvi": [
+        { "tko": "mate", "tekst": "Je li Maevin avion siguran?" },
+        { "tko": "declan", "tekst": "Potpuno. Osobno sam ga popravio 214 puta." },
+        { "tko": "mate", "tekst": "To je puno popravaka." },
+        { "tko": "declan", "tekst": "To je puno iskustva. Čekaj, čekaj... Je li to onaj kulen iz Dublina? Prvak?" },
+        { "tko": "declan", "tekst": "Moja žena ima njegovu sliku na hladnjaku! Smijem li se slikati s njim? Ti slobodno drži mobitel." },
+        { "tko": null, "tekst": "(Mate snimi šest slika. Ni na jednoj nema Mate.)" },
+        { "tko": "declan", "tekst": "Evo, za uspomenu, i šalica čaja. Mala, jer za sad nemaš velik problem." }
+      ],
+      "poslije": [
+        { "tko": "declan", "tekst": "Ako ti u zraku nešto otpadne, zapamti gdje. Meni će trebati." }
+      ]
+    },
+    "bronagh": {
+      "uputa": "Razgovaraj s lučkom čuvaricom Bronagh",
+      "prvi": [
+        { "tko": "bronagh", "tekst": "Stani na vagu. Pijetao također. I kulen, zasebno." },
+        { "tko": "mate", "tekst": "Zašto važete pijetla?" },
+        { "tko": "bronagh", "tekst": "Važem sve što se kreće. Prošli tjedan sam vagala maglu. Dva kilograma, bez kapi." },
+        { "tko": "bronagh", "tekst": "Avion smije nositi 400 kila. S vašim ruksakom nosi 401. Ja za tu jednu ne potpisujem." },
+        { "tko": "mate", "tekst": "Jedan jedini kilogram?" },
+        { "tko": "bronagh", "tekst": "Danas jedan, sutra slon. Riješite to s Maeve." }
+      ],
+      "poslije": [
+        { "tko": "bronagh", "tekst": "Udahnuli ste. To je pola grama. Vidim ja sve." }
+      ]
+    },
+    "maeve": {
+      "uputa": "Razgovaraj s pilotkinjom Maeve",
+      "prvi": [
+        { "tko": "mate", "tekst": "Koliko je star ovaj avion?" },
+        { "tko": "maeve", "tekst": "Koji dio?" },
+        { "tko": "mate", "tekst": "Pa... cijeli." },
+        { "tko": "maeve", "tekst": "Cijeli nikad nije bio. Krilo je iz šezdesetih, rep iz osamdesetih, a sjedalo je iz kina." },
+        { "tko": "maeve", "tekst": "Vozim do Loch Nessa i ima mjesta. Ali Bronagh kaže da smo preteški za jedan ruksak. Tvoj." },
+        { "tko": "maeve", "tekst": "Otraga su i sanduci sa sidrima. Ili smanji kulen, ili iskrcaj sidra, ili plati višak. Ja znam samo letjeti." }
+      ],
+      "podsjetnik": [
+        { "tko": "maeve", "tekst": "Onda? Vjetar je dobar, a Bronagh nije. Što radimo s tim kilogramom?" }
+      ],
+      "izbor": {
+        "zaglavlje": "U svakom slučaju prođe {osnovno}. Uz to:",
+        "A": {
+          "natpis": "Smanji kulen za kilogram",
+          "prizor": "Problem je riješen matematički.\nMatematiku su pojele Maeve i Bronagh.",
+          "poslije": [
+            { "tko": "bronagh", "tekst": "Točno 400. Službeno potvrđujem. I službeno pitam ima li još." },
+            { "tko": "mate", "tekst": "A niste li sad vi teže za to što ste pojele?" },
+            { "tko": "maeve", "tekst": "Pst. Ne buni je. Reci kad si spreman i letimo!" }
+          ]
+        },
+        "B": {
+          "natpis": "Iskrcaj sanduke sa sidrima",
+          "prizor": "Četiri sanduka, dvanaest sidara.\nJedna leđa.",
+          "poslije": [
+            { "tko": "mate", "tekst": "Tko šalje sidra avionom?" },
+            { "tko": "maeve", "tekst": "Netko kome je brod stvarno pobjegao. Hvala ti, sad smo laki kao pero!" },
+            { "tko": "maeve", "tekst": "Kao mokro pero. Reci kad si spreman i letimo!" }
+          ]
+        },
+        "C": {
+          "natpis": "Plati višak za Jozu",
+          "prizor": "Na potvrdi piše: \"Pijetao, 1 kom,\nručna prtljaga s vlastitim mišljenjem.\"",
+          "poslije": [
+            { "tko": "bronagh", "tekst": "Osam funti. Za njega ima i kartica vjernosti, svaki deseti let je besplatan." },
+            { "tko": null, "slika": "portret-jozo", "naslov": "Jozo", "tekst": "(Jozo je uzeo karticu. Izgleda da ozbiljno razmišlja.)" },
+            { "tko": "maeve", "tekst": "Riješeno! Reci kad si spreman i letimo!" }
+          ]
+        },
+        "odustani": {
+          "natpis": "Još ću razmisliti",
+          "poslije": [
+            { "tko": "maeve", "tekst": "Polako. Motoru ionako treba pola sata da se sjeti kako se pali." }
+          ]
+        }
+      },
+      "rijeseno": [
+        { "tko": "maeve", "tekst": "Motor radi, vrata uglavnom također. Jesi spreman?" }
+      ],
+      "obavijest": "Maeve je spremna.\nJavi joj se kad želiš poletjeti."
+    }
+  }
+}

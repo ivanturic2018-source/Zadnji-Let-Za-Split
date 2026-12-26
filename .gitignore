@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.wrangler/
+.claude/
+*.log
+*.db
+# Komentari igrača nisu javni, a repozitorij jest.
+feedback/komentari.txt

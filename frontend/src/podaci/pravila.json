@@ -1,0 +1,119 @@
+{
+  "pocetak": {
+    "minute": 0,
+    "novac": 20,
+    "energija": 100,
+    "kulen": 100
+  },
+  "polazakMinuta": 580,
+  "rok": 1760,
+  "noviRok": 1880,
+  "prviDan": {
+    "dan": 23,
+    "mjesec": 12
+  },
+  "dobaDana": [
+    {
+      "od": 0,
+      "doba": "noc"
+    },
+    {
+      "od": 420,
+      "doba": "zora"
+    },
+    {
+      "od": 510,
+      "doba": "dan"
+    },
+    {
+      "od": 930,
+      "doba": "zalazak"
+    },
+    {
+      "od": 1020,
+      "doba": "noc"
+    }
+  ],
+  "kisa": {
+    "umjesto": [
+      "zora",
+      "dan",
+      "zalazak"
+    ],
+    "mjesta": [
+      "manchester"
+    ]
+  },
+  "hodanje": {
+    "hod": 62,
+    "trk": 118
+  },
+  "san": {
+    "minute": 180,
+    "energija": 40
+  },
+  "radnje": {
+    "osnovno": {
+      "minute": 30
+    },
+    "A": {
+      "minute": 10,
+      "energija": -5,
+      "kulen": -11
+    },
+    "B": {
+      "minute": 40,
+      "energija": -20
+    },
+    "C": {
+      "minute": 20,
+      "energija": -10,
+      "novac": -8
+    },
+    "razgovor": {
+      "minute": 5
+    },
+    "mama": {
+      "minute": 5
+    },
+    "posao": {
+      "minute": 20,
+      "energija": -5,
+      "novac": 10
+    },
+    "posaoLose": {
+      "minute": 20,
+      "energija": -5,
+      "novac": 5
+    },
+    "hrana": {
+      "minute": 5,
+      "energija": 15,
+      "novac": -2
+    }
+  },
+  "miniIgre": {
+    "odlicno": {
+      "energija": 10
+    },
+    "prolaz": {
+      "minute": 10
+    },
+    "lose": {
+      "minute": 25,
+      "energija": -10
+    }
+  },
+  "drijemezUVoznji": {
+    "energija": 10
+  },
+  "bodovi": {
+    "postotakKulena": 10,
+    "minutaRanije": 2,
+    "najviseMinuta": 300,
+    "suvenir": 50,
+    "mamaPoziv": 25,
+    "odlicnaMiniIgra": 50,
+    "najvise": 2825
+  }
+}

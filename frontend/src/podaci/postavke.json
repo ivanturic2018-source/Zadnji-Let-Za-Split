@@ -1,0 +1,16 @@
+{
+  "pocetne": { "glazba": 3, "zvukovi": 4, "brzinaTeksta": "normalno", "lakseMiniIgre": false },
+  "brzineTeksta": { "sporo": 24, "normalno": 45, "brzo": 100, "odmah": 100000 },
+  "naslov": "Postavke",
+  "stavke": [
+    { "id": "glazba", "natpis": "Glazba", "opis": "Glasnoća glazbe." },
+    { "id": "zvukovi", "natpis": "Zvukovi", "opis": "Glasnoća koraka, mobitela i svega ostalog." },
+    { "id": "brzinaTeksta", "natpis": "Brzina teksta", "opis": "Koliko brzo se ispisuju razgovori." },
+    { "id": "lakseMiniIgre", "natpis": "Lakše mini igre", "opis": "Sve je sporije i blaže. Vrijedi od iduće mini igre." },
+    { "id": "natrag", "natpis": "Natrag", "opis": "Promjene su već spremljene." }
+  ],
+  "iskljuceno": "isključeno",
+  "da": "da",
+  "ne": "ne",
+  "uputa": "Lijevo i desno mijenjaju vrijednost."
+}

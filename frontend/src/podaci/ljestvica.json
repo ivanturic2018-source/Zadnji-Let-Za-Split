@@ -1,0 +1,50 @@
+{
+  "naslov": "Ljestvica",
+  "stupci": { "nadimak": "Putnik (odaberi za detalje)", "stigao": "Stigao", "kulen": "Kulen", "bodovi": "Bodovi" },
+  "ucitava": "Ploča se okreće...",
+  "prazna": "Još nitko nije stigao. Budi prvi!",
+  "nedostupno": "Ljestvica trenutno nije dostupna",
+  "nedostupnoOpis": "Igra radi i bez nje. Let ionako kasni.",
+  "tvoje": "Tvoje mjesto: {mjesto}. ({bodovi} bodova)",
+  "ponovi": "Pokušaj ponovno",
+  "natrag": "Glavni izbornik",
+  "ukupno": "Putnika: {broj}",
+  "putnik": {
+    "uneseno": "Upisano {datum}",
+    "sazetak": "Stigao {stigao}, kulen {kulen} %, bodova {bodovi}",
+    "stupci": { "mjesto": "Mjesto", "kako": "Kako je prošao", "igra": "Mini igra", "suvenir": "Suv.", "mama": "Mama" },
+    "ocjene": { "odlicno": "odlično", "prolaz": "prolaz", "lose": "loše" },
+    "da": "da",
+    "ne": "ne",
+    "bezPuta": "O ovom putu nema zapisanih pojedinosti.",
+    "natrag": "Natrag na ljestvicu",
+    "prethodni": "Prethodni",
+    "iduci": "Idući"
+  },
+  "nadimak": { "od": 2, "do": 15 },
+  "komentar": {
+    "od": 2,
+    "do": 200,
+    "naslov": "Upisano! Kako ti se svidjela igra?",
+    "polje": "Napiši svoj komentar",
+    "posalji": "Pošalji komentar",
+    "preskoci": "Preskoči",
+    "uputa": "Komentar vidi samo autor igre. Ne upisuj osobne podatke.",
+    "salje": "Šaljem...",
+    "hvala": "Hvala! Komentar je poslan.",
+    "duljina": "Napiši bar dva znaka ili odaberi Preskoči.",
+    "nedostupno": "Slanje trenutno ne radi. Pokušaj ponovno ili preskoči."
+  },
+  "upis": {
+    "naslov": "Upiši se na ljestvicu",
+    "bodova": "Bodova: {bodovi}",
+    "polje": "Upiši nadimak",
+    "posalji": "Pošalji",
+    "preskoci": "Preskoči",
+    "uputa": "Od 2 do 15 znakova. Ne upisuj puno ime.",
+    "salje": "Šaljem...",
+    "duljina": "Nadimak mora imati od 2 do 15 znakova.",
+    "znakovi": "Samo slova, brojke, razmak, crtica i podvlaka.",
+    "nedostupno": "Ljestvica trenutno nije dostupna. Možeš pokušati ponovno ili preskočiti."
+  }
+}

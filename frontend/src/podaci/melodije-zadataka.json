@@ -1,0 +1,200 @@
+{
+  "paketi": {
+    "tempo": 176,
+    "jacina": 1.1,
+    "njihaj": 0,
+    "glazbalo": "frula",
+    "pratnja": "juris",
+    "akordi": [
+      "Em",
+      "D",
+      "Em",
+      "D",
+      "C",
+      "G",
+      "D",
+      "Em"
+    ],
+    "note": "E5:1 E5:1 B5:1 E5:1 G5:1 E5:1 B5:1 E5:1 D5:1 F#5:1 A5:1 F#5:1 D5:2 F#5:2 E5:1 G5:1 B5:1 G5:1 E6:2 D6:1 B5:1 A5:1 F#5:1 D5:1 F#5:1 A5:2 A5:2 C5:1 E5:1 G5:1 E5:1 C6:2 B5:1 A5:1 B5:1 G5:1 D5:1 G5:1 B5:1 A5:1 G5:2 A5:1 A5:1 F#5:1 A5:1 D6:1 C6:1 A5:1 F#5:1 G5:1 F#5:1 E5:1 D5:1 E5:4"
+  },
+  "hidroavion": {
+    "tempo": 166,
+    "jacina": 1.2,
+    "njihaj": 0,
+    "glazbalo": "mandolina",
+    "pratnja": "juris",
+    "akordi": [
+      "G",
+      "G",
+      "C",
+      "D",
+      "Em",
+      "C",
+      "D",
+      "G"
+    ],
+    "note": "G5:1 D5:1 G5:1 B5:1 D6:2 B5:2 A5:1 G5:1 D5:1 G5:1 B5:2 G5:2 E5:1 G5:1 C6:1 G5:1 E6:2 C6:2 D6:1 A5:1 F#5:1 A5:1 D6:2 A5:2 E5:1 G5:1 B5:1 G5:1 E6:1 D6:1 B5:2 C6:1 B5:1 A5:1 G5:1 E5:2 G5:2 F#5:1 A5:1 D6:1 A5:1 C6:1 A5:1 F#5:2 G5:2 B5:1 A5:1 G5:4"
+  },
+  "nessie": {
+    "tempo": 132,
+    "jacina": 1.1,
+    "njihaj": 0.2,
+    "glazbalo": "klarinet",
+    "pratnja": "otkucaj",
+    "akordi": [
+      "Am",
+      "Am",
+      "Dm",
+      "E",
+      "Am",
+      "F",
+      "E",
+      "Am"
+    ],
+    "note": "A4:1 -:1 C5:1 -:1 E5:2 D5:1 C5:1 B4:1 C5:1 A4:2 -:2 E4:2 D5:1 -:1 F5:1 -:1 A5:2 G5:1 F5:1 E5:1 D5:1 B4:2 G#4:2 -:2 A4:1 -:1 C5:1 -:1 E5:1 F5:1 E5:2 F5:1 E5:1 C5:2 A4:2 -:2 B4:1 D5:1 E5:1 D5:1 B4:2 G#4:2 A4:4 -:4"
+  },
+  "kilt": {
+    "tempo": 150,
+    "jacina": 1.1,
+    "njihaj": 0,
+    "glazbalo": "klarinet",
+    "pratnja": "juris",
+    "akordi": [
+      "D",
+      "C",
+      "D",
+      "C",
+      "G",
+      "D",
+      "C",
+      "D"
+    ],
+    "note": "D5:1 D5:1 F#5:1 A5:1 F#5:1 D5:1 A4:2 C5:1 C5:1 E5:1 G5:1 E5:1 C5:1 G4:2 D5:1 F#5:1 A5:1 D6:1 A5:2 F#5:2 E5:1 G5:1 E5:1 C5:1 E5:2 C5:2 B5:2 A5:1 G5:1 B5:1 A5:1 G5:2 A5:2 F#5:1 D5:1 F#5:1 E5:1 D5:2 E5:1 C5:1 E5:1 G5:1 A5:1 G5:1 E5:2 D5:2 A4:1 C5:1 D5:4"
+  },
+  "penali": {
+    "tempo": 128,
+    "jacina": 1.2,
+    "njihaj": 0,
+    "glazbalo": "mandolina",
+    "pratnja": "otkucaj",
+    "akordi": [
+      "Em",
+      "Em",
+      "Am",
+      "B",
+      "Em",
+      "C",
+      "B",
+      "Em"
+    ],
+    "note": "E4:1 -:1 G4:1 -:1 B4:2 -:2 E4:1 -:1 G4:1 -:1 E5:2 D5:1 B4:1 C5:1 -:1 A4:1 -:1 E5:2 -:2 D#5:1 -:1 B4:1 -:1 F#5:2 D#5:2 E5:1 F#5:1 G5:2 E5:1 B4:1 G4:2 C5:1 D5:1 E5:2 G5:2 E5:2 F#5:1 E5:1 D#5:2 B4:2 A4:2 G4:1 F#4:1 E4:2 -:4"
+  },
+  "ploca": {
+    "tempo": 134,
+    "jacina": 1.2,
+    "njihaj": 0.15,
+    "glazbalo": "harfa",
+    "pratnja": "otkucaj",
+    "akordi": [
+      "Dm",
+      "C",
+      "Bb",
+      "A",
+      "Dm",
+      "Gm",
+      "A",
+      "Dm"
+    ],
+    "note": "D5:1 F5:1 A5:1 F5:1 D5:1 A4:1 D5:2 C5:1 E5:1 G5:1 E5:1 C5:2 G4:2 Bb4:1 D5:1 F5:1 D5:1 Bb5:2 A5:1 F5:1 E5:1 C#5:1 A4:2 E5:2 C#5:2 D5:1 A4:1 F5:1 D5:1 A5:2 F5:2 G5:1 D5:1 Bb4:1 D5:1 G5:2 Bb5:2 A5:1 G5:1 E5:1 C#5:1 A4:1 C#5:1 E5:2 D5:2 F5:1 E5:1 D5:4"
+  },
+  "sir": {
+    "tempo": 178,
+    "jacina": 1.1,
+    "njihaj": 0,
+    "glazbalo": "frula",
+    "pratnja": "juris",
+    "akordi": [
+      "A",
+      "A",
+      "D",
+      "E",
+      "A",
+      "D",
+      "E",
+      "A"
+    ],
+    "note": "A5:1 G#5:1 F#5:1 E5:1 C#5:1 E5:1 A5:2 E5:1 F#5:1 E5:1 C#5:1 A4:2 C#5:2 D5:1 F#5:1 A5:1 F#5:1 D6:2 A5:2 B5:1 A5:1 G#5:1 F#5:1 E5:2 B4:2 C#5:1 E5:1 A5:1 E5:1 C#6:2 B5:1 A5:1 F#5:1 A5:1 D6:1 A5:1 F#5:2 D5:2 E5:1 F#5:1 G#5:1 A5:1 B5:1 G#5:1 E5:2 A5:2 E5:1 C#5:1 A4:4"
+  },
+  "moris": {
+    "tempo": 172,
+    "jacina": 1.1,
+    "njihaj": 0,
+    "glazbalo": "klarinet",
+    "pratnja": "juris",
+    "akordi": [
+      "C",
+      "C",
+      "F",
+      "G",
+      "Am",
+      "F",
+      "G",
+      "C"
+    ],
+    "note": "C5:1 E5:1 G5:1 E5:1 C5:1 G4:1 C5:2 E5:1 F5:1 G5:1 A5:1 G5:2 E5:2 F5:1 A5:1 C6:1 A5:1 F5:1 C5:1 F5:2 G5:1 F5:1 D5:1 B4:1 G4:2 B4:2 A4:1 C5:1 E5:1 A5:1 G5:1 E5:1 C5:2 F5:1 E5:1 D5:1 C5:1 A4:2 C5:2 B4:1 D5:1 G5:1 F5:1 D5:1 B4:1 G4:2 C5:2 E5:1 G5:1 C6:4"
+  },
+  "kolo": {
+    "tempo": 132,
+    "jacina": 1.15,
+    "njihaj": 0,
+    "glazbalo": "cembalo",
+    "pratnja": "juris",
+    "akordi": [
+      "G",
+      "G",
+      "D",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G"
+    ],
+    "note": "B4:1 C5:1 D5:1 B4:1 G5:2 D5:2 B4:1 C5:1 D5:1 E5:1 D5:1 B4:1 G4:2 A4:1 B4:1 C5:1 A4:1 F#5:2 D5:2 B4:1 D5:1 G5:1 D5:1 G5:2 G5:2 E5:1 F#5:1 G5:1 E5:1 C5:1 E5:1 G5:2 D5:1 E5:1 D5:1 B4:1 G4:1 B4:1 D5:2 C5:1 B4:1 A4:1 C5:1 F#4:1 A4:1 D5:2 G4:2 B4:1 D5:1 G5:2 G5:2"
+  },
+  "trake": {
+    "tempo": 142,
+    "jacina": 1,
+    "njihaj": 0,
+    "glazbalo": "zvoncici",
+    "pratnja": "juris",
+    "akordi": [
+      "Em",
+      "Em",
+      "C",
+      "D",
+      "Em",
+      "G",
+      "C",
+      "B"
+    ],
+    "note": "E5:1 G5:1 B5:1 G5:1 E5:1 G5:1 B5:2 D6:1 B5:1 G5:1 B5:1 E5:2 G5:2 E5:1 G5:1 C6:1 G5:1 E5:1 G5:1 C6:2 A5:1 F#5:1 D5:1 F#5:1 A5:2 F#5:2 G5:1 B5:1 E6:1 B5:1 G5:1 B5:1 E6:2 D6:1 B5:1 G5:1 D5:1 G5:2 B5:2 C6:1 B5:1 A5:1 G5:1 E5:2 G5:2 F#5:1 D#5:1 F#5:1 A5:1 B5:4"
+  },
+  "blokovi": {
+    "tempo": 116,
+    "jacina": 1,
+    "njihaj": 0,
+    "glazbalo": "frula",
+    "pratnja": "otkucaj",
+    "akordi": [
+      "Dm",
+      "Dm",
+      "C",
+      "Dm",
+      "F",
+      "C",
+      "Gm",
+      "Dm"
+    ],
+    "note": "D5:1 -:1 D5:1 F5:1 E5:1 D5:1 A4:2 D5:1 -:1 F5:1 G5:1 A5:2 F5:2 G5:1 E5:1 C5:2 E5:1 G5:1 E5:2 F5:1 E5:1 D5:2 A4:2 D5:2 A5:1 -:1 A5:1 C6:1 A5:1 F5:1 C5:2 G5:1 E5:1 G5:2 E5:1 D5:1 C5:2 Bb4:1 D5:1 G5:2 F5:1 E5:1 D5:2 F5:1 E5:1 D5:4 -:2"
+  }
+}

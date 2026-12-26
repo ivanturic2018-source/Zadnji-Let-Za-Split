@@ -1,0 +1,1157 @@
+{
+  "dublin": {
+    "do": "belfast",
+    "minute": 110,
+    "vozilo": "posta",
+    "brzina": 96,
+    "krajolik": "irska",
+    "vozi": "Siobhan, poštanski kombi",
+    "dijelovi": [
+      {
+        "redci": [
+          {
+            "tko": "siobhan",
+            "tekst": "Je l' ti udobno, tu među paketima?"
+          },
+          {
+            "tko": "mate",
+            "tekst": "Zašto imam marku na čelu?"
+          },
+          {
+            "tko": "siobhan",
+            "tekst": "Da te netko ne izbaci u Newryju. Bez marke si izgubljena stvar."
+          },
+          {
+            "tko": null,
+            "slika": "portret-jozo",
+            "naslov": "Jozo",
+            "tekst": "(Jozo je odbio marku. On ima putovnicu.)"
+          }
+        ]
+      },
+      {
+        "redci": [
+          {
+            "tko": "siobhan",
+            "tekst": "Taj do tebe je gramofon. Onaj iza su dvije lutke koje se ne podnose."
+          },
+          {
+            "tko": "mate",
+            "tekst": "A ovaj što kuca?"
+          },
+          {
+            "tko": "siobhan",
+            "tekst": "Sat s kukavicom. Nadam se."
+          },
+          {
+            "tko": null,
+            "tekst": "(Paket kaže: ku-ku. Svi odahnu.)"
+          }
+        ]
+      },
+      {
+        "dogadaj": "putokaz-belfast",
+        "redci": [
+          {
+            "tko": "siobhan",
+            "tekst": "Odavde se plaća funtama. Imaš li funti?"
+          },
+          {
+            "tko": "mate",
+            "tekst": "Imam eure. Ali mama kaže da je to isto, samo treba biti uporan."
+          },
+          {
+            "tko": "siobhan",
+            "tekst": "Taj tečaj nema nijedna banka."
+          },
+          {
+            "tko": "mate",
+            "tekst": "Nijedna banka nije razgovarala s mojom mamom."
+          }
+        ]
+      },
+      {
+        "redci": [
+          {
+            "tko": "siobhan",
+            "tekst": "Nego, tvoj ruksak. Cijelim putem ga slušam i ne mogu odrediti. Smijem li ga otvoriti?"
+          }
+        ]
+      }
+    ],
+    "pitanje": "Što ćeš reći Siobhan?",
+    "odgovori": [
+      {
+        "natpis": "Smijete ga samo poslušati.",
+        "ucinak": {
+          "energija": 5
+        },
+        "poslije": [
+          {
+            "tko": "siobhan",
+            "tekst": "(prisloni uho) Čuje se kako zrije. Predivno. Sad i ti malo odspavaj."
+          }
+        ]
+      },
+      {
+        "natpis": "Smijete. Uzmite krišku.",
+        "ucinak": {
+          "kulen": -4,
+          "energija": 5
+        },
+        "poslije": [
+          {
+            "tko": "siobhan",
+            "tekst": "Trideset godina dostavljam tuđe pakete. Ovo je prvi koji je otvoren na vrijeme."
+          }
+        ]
+      },
+      {
+        "natpis": "Poslušajte radije Jozu.",
+        "ucinak": {
+          "energija": -5,
+          "novac": 5
+        },
+        "poslije": [
+          {
+            "tko": null,
+            "zvuk": "pijetao",
+            "tekst": "Jozo je kukuriknuo. Tri paketa su odgovorila."
+          },
+          {
+            "tko": "siobhan",
+            "tekst": "Našao mi je izgubljenu pošiljku iz 2009! Evo ti pet, zaslužio je nalazninu."
+          }
+        ]
+      }
+    ],
+    "dolazak": "Mate je zaspao između gramofona i dviju lutki.\nU Belfast je stigao neoštećen."
+  },
+  "belfast": {
+    "do": "loch-ness",
+    "minute": 90,
+    "vozilo": "hidroavion",
+    "brzina": 80,
+    "krajolik": "let",
+    "vozi": "Maeve, stari hidroavion",
+    "dijelovi": [
+      {
+        "redci": [
+          {
+            "tko": "mate",
+            "tekst": "Maeve, upalilo se crveno svjetlo!"
+          },
+          {
+            "tko": "maeve",
+            "tekst": "Znam. Ovo crveno svjetlo se upali kad je sve u redu."
+          },
+          {
+            "tko": "mate",
+            "tekst": "A kad nije u redu?"
+          },
+          {
+            "tko": "maeve",
+            "tekst": "Onda se ne upali ništa."
+          }
+        ]
+      },
+      {
+        "dogadaj": "galeb",
+        "redci": [
+          {
+            "tko": "mate",
+            "tekst": "Upravo nas je pretekao galeb."
+          },
+          {
+            "tko": "maeve",
+            "tekst": "Taj me pretječe svaki dan. Ima manje papira."
+          },
+          {
+            "tko": null,
+            "tekst": "(Jozo i galeb su se pogledali. Nisu se pozdravili.)",
+            "slika": "portret-jozo",
+            "naslov": "Jozo"
+          }
+        ]
+      },
+      {
+        "redci": [
+          {
+            "tko": "maeve",
+            "tekst": "Ispod nas je sad granica između Irskog mora i magle."
+          },
+          {
+            "tko": "mate",
+            "tekst": "Ne vidim nikakvu granicu."
+          },
+          {
+            "tko": "maeve",
+            "tekst": "To ti je magla."
+          }
+        ]
+      },
+      {
+        "redci": [
+          {
+            "tko": "maeve",
+            "tekst": "Čuj, motor malo kašlje. Moraš nešto učiniti, ti si drugi pilot."
+          }
+        ]
+      }
+    ],
+    "pitanje": "Što će učiniti drugi pilot?",
+    "odgovori": [
+      {
+        "natpis": "Lupi po ploči s kazaljkama.",
+        "ucinak": {
+          "energija": 5
+        },
+        "poslije": [
+          {
+            "tko": "maeve",
+            "tekst": "Kao da si se ovdje rodio! Declan to radi čekićem, ali bez osjećaja."
+          }
+        ]
+      },
+      {
+        "natpis": "Ponudi motoru kulen.",
+        "ucinak": {
+          "kulen": -4,
+          "energija": 5
+        },
+        "poslije": [
+          {
+            "tko": "maeve",
+            "tekst": "Motor ne jede. Ja jedem. Motor se smiri kad sam ja sita."
+          },
+          {
+            "tko": null,
+            "tekst": "(Motor se stvarno smirio.)"
+          }
+        ]
+      },
+      {
+        "natpis": "Uplati u šešir za popravke.",
+        "ucinak": {
+          "novac": -3,
+          "energija": 5
+        },
+        "poslije": [
+          {
+            "tko": "maeve",
+            "tekst": "Hvala! Ide u fond za novi rep. Skupljam od osamdesetih."
+          }
+        ]
+      }
+    ],
+    "dolazak": "Mate je zaspao s ručicom u ruci.\nAvion je to jedva primijetio."
+  },
+  "loch-ness": {
+    "do": "edinburgh",
+    "minute": 180,
+    "vozilo": "razgled",
+    "brzina": 88,
+    "krajolik": "skotska",
+    "snijeg": true,
+    "vozi": "Hamish, turistički bus",
+    "dijelovi": [
+      {
+        "redci": [
+          {
+            "tko": "hamish",
+            "tekst": "Dobro došli na razgled! Lijevo vidite maglu. Desno je ista ta magla."
+          },
+          {
+            "tko": "mate",
+            "tekst": "Hamish, pada snijeg. Bus nema krov."
+          },
+          {
+            "tko": "hamish",
+            "tekst": "Pitanja na kraju. Snijeg je uračunat u cijenu."
+          }
+        ]
+      },
+      {
+        "redci": [
+          {
+            "tko": "hamish",
+            "tekst": "Iza magle je planina. Vjerujte mi na riječ, i ja vjerujem drugima."
+          },
+          {
+            "tko": "mate",
+            "tekst": "Mislio sam da vi ne vjerujete ni u što što niste vidjeli."
+          },
+          {
+            "tko": "hamish",
+            "tekst": "Od danas vjerujem u jednu stvar. Zalijepio sam je na stražnje staklo."
+          },
+          {
+            "tko": null,
+            "tekst": "(Jozo ima snijeg na krijesti. Izgleda kao manja planina.)",
+            "slika": "portret-jozo",
+            "naslov": "Jozo"
+          }
+        ]
+      },
+      {
+        "dogadaj": "bor",
+        "redci": [
+          {
+            "tko": "hamish",
+            "tekst": "Ovo je naš poznati bor. Poznat je po tome što je blizu ceste."
+          },
+          {
+            "tko": "mate",
+            "tekst": "Je li ovo bio isti bor kao prije?"
+          },
+          {
+            "tko": "hamish",
+            "tekst": "Isti. Zimi vozim u krug dok se motor ne zagrije."
+          }
+        ]
+      },
+      {
+        "redci": [
+          {
+            "tko": "hamish",
+            "tekst": "A sad dio razgleda u kojem gost nešto kaže u mikrofon."
+          }
+        ]
+      }
+    ],
+    "pitanje": "Što ćeš reći u mikrofon?",
+    "odgovori": [
+      {
+        "natpis": "Ispričaj kako si sreo Nessie.",
+        "ucinak": {
+          "energija": 5
+        },
+        "poslije": [
+          {
+            "tko": "hamish",
+            "tekst": "Prekrasno. Obrisao sam oko. To je bio snijeg. Uglavnom snijeg."
+          }
+        ]
+      },
+      {
+        "natpis": "Predstavi prvaka svijeta.",
+        "ucinak": {
+          "kulen": -4,
+          "novac": 5
+        },
+        "poslije": [
+          {
+            "tko": "hamish",
+            "tekst": "Prvak! U mom busu! Evo pet funti, a krišku uzimam kao suvenir."
+          }
+        ]
+      },
+      {
+        "natpis": "Zapjevaj da se zagriješ.",
+        "ucinak": {
+          "energija": -5,
+          "novac": 5
+        },
+        "poslije": [
+          {
+            "tko": null,
+            "tekst": "(Dvije ovce uz cestu ustale su iz poštovanja.)"
+          },
+          {
+            "tko": "hamish",
+            "tekst": "Pet funti od mene. Za to da ne bude druge pjesme."
+          }
+        ]
+      }
+    ],
+    "dolazak": "Mate je zaspao pod snijegom kao pod dekom.\nHamish je i njega uvrstio u razgled."
+  },
+  "edinburgh": {
+    "do": "manchester",
+    "minute": 215,
+    "vozilo": "vlak",
+    "brzina": 110,
+    "krajolik": "pruga",
+    "snijeg": true,
+    "vozi": "Klan, noćni vlak",
+    "dijelovi": [
+      {
+        "redci": [
+          {
+            "tko": "agnes",
+            "tekst": "Dame i gospodo, ovo je tihi vagon. Molim vas za tišinu do Manchestera."
+          },
+          {
+            "tko": "angus",
+            "tekst": "Naravno, Agnes. Dogovorili smo se da ćemo biti tiho."
+          },
+          {
+            "tko": null,
+            "zvuk": "gajde",
+            "tekst": "(Četrdeset gajdi počinje svirati. Tiho. Prozori se malo miču.)"
+          },
+          {
+            "tko": "mate",
+            "tekst": "Ovo je tiho?"
+          },
+          {
+            "tko": "angus",
+            "tekst": "Ovo je tiho. Za glasno imamo dozvolu samo u Norveškoj."
+          }
+        ]
+      },
+      {
+        "redci": [
+          {
+            "tko": null,
+            "slika": "portret-jozo",
+            "naslov": "Jozo",
+            "tekst": "(Jozo putuje na krovu. Pada snijeg, ali kaže da je unutra gore.)"
+          },
+          {
+            "tko": "mate",
+            "tekst": "Kako vi uopće spavate?"
+          },
+          {
+            "tko": "angus",
+            "tekst": "U taktu."
+          },
+          {
+            "tko": "agnes",
+            "tekst": "Ja već dvadeset godina ne čujem ništa. To je najljepši dio posla."
+          }
+        ]
+      },
+      {
+        "dogadaj": "putokaz-engleska",
+        "redci": [
+          {
+            "tko": "agnes",
+            "tekst": "Upravo ulazimo u Englesku. Molim vas da se namjestite pristojno."
+          },
+          {
+            "tko": "mate",
+            "tekst": "Je li se nešto promijenilo?"
+          },
+          {
+            "tko": "agnes",
+            "tekst": "Snijeg je počeo stajati u redu."
+          }
+        ]
+      },
+      {
+        "redci": [
+          {
+            "tko": "angus",
+            "tekst": "MacKulene, novi član uvijek nešto pridonese. Što ćeš ti?"
+          }
+        ]
+      }
+    ],
+    "pitanje": "Što ćeš pridonijeti klanu?",
+    "odgovori": [
+      {
+        "natpis": "Zasviraj devetu sviralu.",
+        "ucinak": {
+          "energija": -5,
+          "novac": 5
+        },
+        "poslije": [
+          {
+            "tko": null,
+            "zvuk": "ispuh",
+            "tekst": "(Mate puhne. Gajde se ispušu do kraja, kao da su čule lošu vijest. Negdje u daljini odgovori jedna krava.)"
+          },
+          {
+            "tko": "angus",
+            "tekst": "To je bila pogreška, ali hrabra. Evo pet funti iz blagajne klana. Za poduku."
+          }
+        ]
+      },
+      {
+        "natpis": "Podijeli krišku klanu.",
+        "ucinak": {
+          "kulen": -4,
+          "energija": 5
+        },
+        "poslije": [
+          {
+            "tko": null,
+            "tekst": "(Četrdeset ljudi žvače. Prva prava tišina od Edinburgha.)"
+          },
+          {
+            "tko": "agnes",
+            "tekst": "Čujem kotače! Zaboravila sam kako lijepo lupkaju. Hvala vam, gospodine MacKulen."
+          }
+        ]
+      },
+      {
+        "natpis": "Predloži natjecanje u šutnji.",
+        "ucinak": {
+          "energija": 5
+        },
+        "poslije": [
+          {
+            "tko": "angus",
+            "tekst": "Prihvaćam! Klan nikad nije izgubio nijedno natjecanje!"
+          },
+          {
+            "tko": null,
+            "tekst": "(Šutjeli su sedam minuta. Pobijedio je Jozo.)"
+          }
+        ]
+      }
+    ],
+    "dolazak": "Mate je zaspao u taktu.\nKlan ga je tiho otpratio. Čulo se do Liverpoola."
+  },
+  "manchester": {
+    "do": "llanfair",
+    "minute": 120,
+    "vozilo": "kosti",
+    "brzina": 92,
+    "krajolik": "engleska",
+    "kisa": true,
+    "vozi": "Trevor, kombi \"Stare kosti\"",
+    "dijelovi": [
+      {
+        "redci": [
+          {
+            "tko": "trevor",
+            "tekst": "Do Llanfaira ima dva sata. Bez stajanja je sat i pol."
+          },
+          {
+            "tko": "mate",
+            "tekst": "A zašto stajemo?"
+          },
+          {
+            "tko": "trevor",
+            "tekst": "Zbroj godina nam je 611. Sad zbroji i mjehure."
+          }
+        ]
+      },
+      {
+        "dogadaj": "zahod",
+        "redci": [
+          {
+            "tko": "doris",
+            "tekst": "Stani! Stanley mora."
+          },
+          {
+            "tko": "mate",
+            "tekst": "Tko je Stanley?"
+          },
+          {
+            "tko": "doris",
+            "tekst": "Lijevi bek. Kad on mora, moraju i ostali. To je obrana u zoni."
+          },
+          {
+            "tko": null,
+            "tekst": "(Prošla su tri kilometra.)"
+          }
+        ]
+      },
+      {
+        "dogadaj": "zahod",
+        "redci": [
+          {
+            "tko": "trevor",
+            "tekst": "Znam, znam. Vidim ga."
+          },
+          {
+            "tko": "mate",
+            "tekst": "Pa sad smo stali!"
+          },
+          {
+            "tko": "trevor",
+            "tekst": "To je bilo prvo poluvrijeme."
+          },
+          {
+            "tko": null,
+            "slika": "portret-jozo",
+            "naslov": "Jozo",
+            "tekst": "(Jozo je na krovu pobrojao zahode. Zadovoljan je. Ima sustav.)"
+          }
+        ]
+      },
+      {
+        "redci": [
+          {
+            "tko": "doris",
+            "tekst": "Sinko, dok čekamo, zabavi nas malo. Moj radio hvata samo šahovske utakmice."
+          }
+        ]
+      }
+    ],
+    "pitanje": "Čime ćeš zabaviti ekipu?",
+    "odgovori": [
+      {
+        "natpis": "Prepričaj svoj najbolji gol.",
+        "ucinak": {
+          "energija": 5
+        },
+        "poslije": [
+          {
+            "tko": "mate",
+            "tekst": "Bio je u dvorištu. Golman je bio pijetao."
+          },
+          {
+            "tko": null,
+            "slika": "portret-jozo",
+            "naslov": "Jozo",
+            "tekst": "(Jozo tvrdi da je bilo zaleđe.)"
+          },
+          {
+            "tko": "trevor",
+            "tekst": "Suze su mi na oči. Dalje voziš besplatno. I dosad si, ali sad i službeno."
+          }
+        ]
+      },
+      {
+        "natpis": "Izvadi kulen za poluvrijeme.",
+        "ucinak": {
+          "kulen": -4,
+          "energija": 5
+        },
+        "poslije": [
+          {
+            "tko": "doris",
+            "tekst": "Bolje od narančinih kriški! Trevor, zapiši, od danas je ovo u ugovoru."
+          }
+        ]
+      },
+      {
+        "natpis": "Kladi se kad će idući zahod.",
+        "ucinak": {
+          "energija": -5,
+          "novac": 5
+        },
+        "poslije": [
+          {
+            "tko": "mate",
+            "tekst": "Za tri kilometra."
+          },
+          {
+            "tko": "trevor",
+            "tekst": "Kako si znao? Evo ti pet funti. S tobom se više nitko ne kladi."
+          }
+        ]
+      }
+    ],
+    "dolazak": "Mate je zaspao između dva zahoda.\nKombi je stao još šest puta. Možda sedam."
+  },
+  "llanfair": {
+    "do": "coopers-hill",
+    "minute": 210,
+    "vozilo": "sirar",
+    "brzina": 88,
+    "krajolik": "wales",
+    "vozi": "Gareth, kombi s kolutom sira",
+    "dijelovi": [
+      {
+        "dogadaj": "ploca-cijela",
+        "redci": [
+          {
+            "tko": "gareth",
+            "tekst": "Napokon znam gdje sam bio! Vidi, još uvijek prolazimo pokraj ploče."
+          },
+          {
+            "tko": "mate",
+            "tekst": "Zašto se ja nemam za što vezati?"
+          },
+          {
+            "tko": "gareth",
+            "tekst": "Pojas ima sir. Pojaseva nemam više. Ti se drži za sir."
+          },
+          {
+            "tko": null,
+            "tekst": "(Mate zagrli kolut sira. Kolut je hladan, ali pouzdan.)"
+          }
+        ]
+      },
+      {
+        "redci": [
+          {
+            "tko": "mate",
+            "tekst": "Zašto je sir vezan, a ja nisam?"
+          },
+          {
+            "tko": "gareth",
+            "tekst": "Ti znaš gdje su vrata. Njega sam jednom pustio nevezanog, i pobijedio je na utrci."
+          },
+          {
+            "tko": null,
+            "slika": "portret-jozo",
+            "naslov": "Jozo",
+            "tekst": "(Jozo gleda sir. Sir gleda naprijed. Napetost raste.)"
+          }
+        ]
+      },
+      {
+        "redci": [
+          {
+            "tko": "mate",
+            "tekst": "Koliko još ima?"
+          },
+          {
+            "tko": "gareth",
+            "tekst": "Do prvog mjesta koje mogu pročitati bez stajanja."
+          },
+          {
+            "tko": "gareth",
+            "tekst": "Nego, nešto me muči. Tvoj kulen i moj sir. Tko bi pobijedio, kad bi se utrkivali?"
+          }
+        ]
+      }
+    ],
+    "pitanje": "Tko bi pobijedio?",
+    "odgovori": [
+      {
+        "natpis": "Sir. Okrugao je.",
+        "ucinak": {
+          "energija": 5
+        },
+        "poslije": [
+          {
+            "tko": "gareth",
+            "tekst": "Pošteno rečeno. Evo ti deka od sira. Dobro, deka u kojoj je bio sir."
+          }
+        ]
+      },
+      {
+        "natpis": "Kulen. Evo, probaj zašto.",
+        "ucinak": {
+          "kulen": -4,
+          "novac": 5
+        },
+        "poslije": [
+          {
+            "tko": "gareth",
+            "tekst": "O, Bože. Oprosti, sire, nisam znao. Evo ti pet funti, a ti ovo nisi čuo."
+          },
+          {
+            "tko": null,
+            "tekst": "(Sir je ostatak puta šutio.)"
+          }
+        ]
+      },
+      {
+        "natpis": "Jozo bi ih prestigao obojicu.",
+        "ucinak": {
+          "energija": -5,
+          "novac": 5
+        },
+        "poslije": [
+          {
+            "tko": null,
+            "slika": "portret-jozo",
+            "naslov": "Jozo",
+            "tekst": "(Jozo to odmah dokaže. Dva kruga oko kombija, u vožnji.)"
+          },
+          {
+            "tko": "gareth",
+            "tekst": "Pet funti, i nikome ni riječi. Imam ugled."
+          }
+        ]
+      }
+    ],
+    "dolazak": "Mate je zaspao zagrljen s kolutom sira.\nKažu da je sir prvi zahrkao."
+  },
+  "coopers-hill": {
+    "do": "swindon",
+    "minute": 45,
+    "vozilo": "zavoji",
+    "brzina": 96,
+    "krajolik": "sela",
+    "vozi": "Bolničar Colin, kombi pun zavoja",
+    "dijelovi": [
+      {
+        "redci": [
+          {
+            "tko": "colin",
+            "tekst": "Imaš ogrebotinu na laktu. Zamotat ću, za svaki slučaj."
+          },
+          {
+            "tko": "mate",
+            "tekst": "To je od marke. S poštanskog kombija."
+          },
+          {
+            "tko": "colin",
+            "tekst": "Marka je papir. Papir je opasan. Digni ruke."
+          }
+        ]
+      },
+      {
+        "umotaj": 1,
+        "redci": [
+          {
+            "tko": "mate",
+            "tekst": "Colin, meni je ovo do pojasa."
+          },
+          {
+            "tko": "colin",
+            "tekst": "Zavoj ide i na zdravo. Tako ozljeda ne zna gdje bi počela."
+          },
+          {
+            "tko": "mate",
+            "tekst": "A tko sad vozi?"
+          },
+          {
+            "tko": "colin",
+            "tekst": "Koljena. Mirna su, imaju dvadeset godina staža."
+          }
+        ]
+      },
+      {
+        "dogadaj": "bala-inje",
+        "umotaj": 2,
+        "redci": [
+          {
+            "tko": null,
+            "slika": "portret-mumija",
+            "naslov": "Mate",
+            "tekst": "\"Mmm mmm mm!\""
+          },
+          {
+            "tko": "colin",
+            "tekst": "Tako je, lijepo ti stoji. Diši na uši."
+          },
+          {
+            "tko": null,
+            "slika": "portret-jozo",
+            "naslov": "Jozo",
+            "tekst": "(Jozo je ponuđeni zavoj odbio. Zatim je tražio da mu se pokaže putovnica od zavoja.)"
+          }
+        ]
+      },
+      {
+        "redci": [
+          {
+            "tko": "colin",
+            "tekst": "Ostalo mi je još pola metra. Što da zamotam?"
+          }
+        ]
+      }
+    ],
+    "pitanje": "Što još treba zamotati?",
+    "odgovori": [
+      {
+        "natpis": "Kulen, da se ne prehladi.",
+        "ucinak": {
+          "energija": 5
+        },
+        "poslije": [
+          {
+            "tko": "colin",
+            "tekst": "Najmirniji pacijent u mojoj karijeri. I najljepše miriše."
+          }
+        ]
+      },
+      {
+        "natpis": "Ništa, dajte ga za krišku.",
+        "ucinak": {
+          "kulen": -4,
+          "energija": 5
+        },
+        "poslije": [
+          {
+            "tko": "colin",
+            "tekst": "Prihvaćam. Liječnički savjet: dvaput dnevno, poslije jela, umjesto jela."
+          }
+        ]
+      },
+      {
+        "natpis": "Volan. Klizi vam.",
+        "ucinak": {
+          "energija": -5,
+          "novac": 5
+        },
+        "poslije": [
+          {
+            "tko": "colin",
+            "tekst": "Trideset godina vozim, a toga se nisam sjetio! Evo ti pet funti, savjetniče."
+          },
+          {
+            "tko": null,
+            "tekst": "(Volan je sad mekan. Kombi se ne slaže.)"
+          }
+        ]
+      }
+    ],
+    "dolazak": "U Swindon je stigla mumija s pijetlom.\nNitko ništa nije pitao. Bili su pristojni."
+  },
+  "swindon": {
+    "do": "london",
+    "minute": 90,
+    "vozilo": "moris",
+    "brzina": 100,
+    "krajolik": "sela",
+    "vozi": "Mate, Mini Moris",
+    "dijelovi": [
+      {
+        "redci": [
+          {
+            "tko": "sorry",
+            "tekst": "Hvala što ste me povezli. Moj se kombi pokvario. Mislim da mu je bilo neugodno što vodi."
+          },
+          {
+            "tko": "mate",
+            "tekst": "Nema na čemu. Prvi put vozim lijevom stranom, pa mi recite ako griješim."
+          },
+          {
+            "tko": "sorry",
+            "tekst": "Ako vam nije teško, možda biste, kad stignete, a samo ako želite, malo skrenuli lijevo."
+          },
+          {
+            "tko": "mate",
+            "tekst": "Kada?"
+          },
+          {
+            "tko": "sorry",
+            "tekst": "Prije dva kilometra. Ali lijepo ste vozili, nisam htio smetati."
+          }
+        ]
+      },
+      {
+        "dogadaj": "ovca-slovo",
+        "redci": [
+          {
+            "tko": "sorry",
+            "tekst": "Sorry! Oprostite, gospođo!"
+          },
+          {
+            "tko": "mate",
+            "tekst": "To je bila ovca."
+          },
+          {
+            "tko": "sorry",
+            "tekst": "Znam. Prekinuli smo joj doručak."
+          }
+        ]
+      },
+      {
+        "dogadaj": "ovca-slovo",
+        "redci": [
+          {
+            "tko": "sorry",
+            "tekst": "Sorry! I vama, gospodine!"
+          },
+          {
+            "tko": null,
+            "slika": "portret-jozo",
+            "naslov": "Jozo",
+            "tekst": "(Jozo je na krovu, tik do cilindra. Smatra ga lošom krijestom.)"
+          },
+          {
+            "tko": "mate",
+            "tekst": "Koliko ih još ima do Londona?"
+          },
+          {
+            "tko": "sorry",
+            "tekst": "Četiristo dvanaest. Nedjeljom i njihovi rođaci."
+          }
+        ]
+      },
+      {
+        "redci": [
+          {
+            "tko": "mate",
+            "tekst": "Čudno, kočnice malo škripe."
+          },
+          {
+            "tko": "sorry",
+            "tekst": "Možda se i one ispričavaju. Nego, ako vam nije teško, na semaforu iza nas stoji red. Što da im kažemo?"
+          }
+        ]
+      }
+    ],
+    "pitanje": "Što ćeš poručiti vozačima iza vas?",
+    "odgovori": [
+      {
+        "natpis": "Mahni im i nasmiješi se.",
+        "ucinak": {
+          "energija": 5
+        },
+        "poslije": [
+          {
+            "tko": null,
+            "zvuk": "truba",
+            "tekst": "(Cijeli red otrubi zahvalu. Moris pocrveni, koliko to plav auto može.)"
+          },
+          {
+            "tko": "sorry",
+            "tekst": "Prekrasno! Ovo je najkraći zastoj koji sam ikad izazvao."
+          }
+        ]
+      },
+      {
+        "natpis": "Pošalji im krišku kulena.",
+        "ucinak": {
+          "kulen": -4,
+          "novac": 5
+        },
+        "poslije": [
+          {
+            "tko": null,
+            "tekst": "(Kriška putuje od auta do auta. Natrag stigne prazan tanjur i pet funti.)"
+          },
+          {
+            "tko": "sorry",
+            "tekst": "Nisam znao da red može biti ukusan."
+          }
+        ]
+      },
+      {
+        "natpis": "Prepusti ispriku stručnjaku.",
+        "ucinak": {
+          "energija": -5,
+          "novac": 5
+        },
+        "poslije": [
+          {
+            "tko": "sorry",
+            "tekst": "Smijem li? Hvala! SORRY! SVIMA! POJEDINAČNO!"
+          },
+          {
+            "tko": null,
+            "tekst": "(Trajalo je četrdeset minuta mira i pet funti napojnice.)"
+          }
+        ]
+      }
+    ],
+    "dolazak": "Mate je vozio, a gospodin Sorry se ispričavao.\nKočnice su do Londona prestale škripati. I raditi."
+  },
+  "london": {
+    "do": "aerodrom",
+    "minute": 50,
+    "vozilo": "kocija",
+    "brzina": 24,
+    "krajolik": "autocesta",
+    "vozi": "Kraljica osobno, zlatna kočija",
+    "dijelovi": [
+      {
+        "redci": [
+          {
+            "tko": "kraljica",
+            "tekst": "Zakon kaže da kočija smije na autocestu. Donijela sam ga jutros, u papučama."
+          },
+          {
+            "tko": "mate",
+            "tekst": "Veličanstvo, možemo li malo brže?"
+          },
+          {
+            "tko": "kraljica",
+            "tekst": "Ovo je brže. Inače stojimo i mašemo."
+          }
+        ]
+      },
+      {
+        "dogadaj": "puz",
+        "redci": [
+          {
+            "tko": "kraljica",
+            "tekst": "Nas je to upravo pretekao puž?"
+          },
+          {
+            "tko": "mate",
+            "tekst": "To je onaj isti."
+          },
+          {
+            "tko": "kraljica",
+            "tekst": "Vi se poznajete?"
+          },
+          {
+            "tko": "mate",
+            "tekst": "Prije pola godine pretekao me kod Vukovara. Nisam znao da ide u inozemstvo."
+          }
+        ]
+      },
+      {
+        "redci": [
+          {
+            "tko": null,
+            "slika": "portret-jozo",
+            "naslov": "Jozo",
+            "tekst": "(Jozo i Lady Henrietta sjede na krovu. Vizir je podignut. Promet je stao, iz obzira.)"
+          },
+          {
+            "tko": null,
+            "slika": "portret-henrietta",
+            "naslov": "Lady Henrietta",
+            "tekst": "(Lady Henrietta mu stavi pero pod krilo. Za uspomenu, i protiv propuha.)"
+          },
+          {
+            "tko": "mate",
+            "tekst": "Hoće li se oni opet vidjeti?"
+          },
+          {
+            "tko": "kraljica",
+            "tekst": "Vitezovi uvijek odlaze. Ali vraćaju se kad ogladne."
+          }
+        ]
+      },
+      {
+        "redci": [
+          {
+            "tko": "kraljica",
+            "tekst": "Iza nas je kolona do Škotske. Trebala bih nešto reći narodu. Imaš li prijedlog?"
+          }
+        ]
+      }
+    ],
+    "pitanje": "Što kraljica treba reći narodu?",
+    "odgovori": [
+      {
+        "natpis": "Sretan Božić i polako.",
+        "ucinak": {
+          "energija": 5
+        },
+        "poslije": [
+          {
+            "tko": "kraljica",
+            "tekst": "Kratko i toplo. Moji su govori dosad imali četrdeset stranica i jednu misao."
+          },
+          {
+            "tko": null,
+            "zvuk": "svatovi",
+            "tekst": "(Kolona otrubi natrag. Jedan kamion i zaplače.)"
+          }
+        ]
+      },
+      {
+        "natpis": "Ponudite im kulen.",
+        "ucinak": {
+          "kulen": -4,
+          "novac": 5
+        },
+        "poslije": [
+          {
+            "tko": "kraljica",
+            "tekst": "Jednu krišku, simbolično! Evo ti pet funti iz državne riznice. Zapravo iz mojeg džepa, isto je."
+          },
+          {
+            "tko": null,
+            "tekst": "(Kriška je izložena u zadnjem prozoru. Kolona se klanja.)"
+          }
+        ]
+      },
+      {
+        "natpis": "Naučite ih kolo.",
+        "ucinak": {
+          "energija": -5,
+          "novac": 5
+        },
+        "poslije": [
+          {
+            "tko": null,
+            "tekst": "(Tri trake autoceste uhvate se za ruke. Kroz prozore. Osamnaest minuta.)"
+          },
+          {
+            "tko": "kraljica",
+            "tekst": "Najveće kolo u povijesti! Evo ti pet funti, i molim te, dođi i za Uskrs."
+          }
+        ]
+      }
+    ],
+    "dolazak": "Mate je zaspao na baršunu.\nNa aerodrom su stigli uz pratnju jednog puža."
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "uvod": [
+    { "tko": "colin", "tekst": "Swindon! Ne miči se naglo, zavoj je još svjež." },
+    { "tko": null, "slika": "portret-mumija", "naslov": "Mate", "tekst": "\"Mmm. Mmm mmm?\"" },
+    { "tko": "colin", "tekst": "Točno, možeš ga skinuti. Ozljeda se dosad sigurno predomislila." },
+    { "tko": null, "slika": "portret-mumija", "naslov": "Mate", "tekst": "(Zavoj se odmotava. Dug je. Dva vozača stanu i pričekaju, iz pristojnosti.)" },
+    { "tko": "mate", "tekst": "Zrak! Hvala vam, Colin. Gdje je cesta za London?" },
+    { "tko": "colin", "tekst": "S druge strane kružnog toka. Ima ih šest, jedan oko drugoga. Zovu ga čarobni, jer ljudi u njemu nestanu." }
+  ],
+  "mama": {
+    "citav": [
+      { "tko": "mate", "tekst": "Kod kružnog toka, mama. Jesam. Čitav je, samo mu se malo vrti." },
+      { "tko": null, "zvuk": "kotrljanje", "tekst": "(Iza mamina glasa nešto se kotrlja nizbrdo. Dugo. Sve brže.)" },
+      { "tko": "mate", "tekst": "Mama, što se to kotrlja?" },
+      { "tko": "mama", "tekst": "Pao mi je poklopac." },
+      { "tko": "mate", "tekst": "Još uvijek pada." },
+      { "tko": "mama", "tekst": "Veliki je to lonac. Jesi doručkovao? Čaj nije doručak!" }
+    ],
+    "nacet": [
+      { "tko": "mate", "tekst": "Kod kružnog toka, mama. Jesam. Kulen je zaokružio priču. S jedne strane." },
+      { "tko": "mama", "tekst": "Kruh ima dvije strane, Mate. Kulen ima početak i sramotu." },
+      { "tko": null, "zvuk": "kotrljanje", "tekst": "(Iza mamina glasa nešto se kotrlja nizbrdo. Dugo. Sve brže.)" },
+      { "tko": "mate", "tekst": "Mama, što se to kotrlja?" },
+      { "tko": "mama", "tekst": "Pao mi je poklopac. Moram ići, bježi mi!" }
+    ]
+  },
+  "tocke": {
+    "hrana": {
+      "uputa": "Popij čaj iz termosice",
+      "prizor": "Termosica je veća od Jozina ega.\nČaj je vruć, a keks je bio nečiji.",
+      "poslije": []
+    },
+    "posao": {
+      "uputa": "Zamijeni Clivea na raskrižju",
+      "prizor": "Promet teče kao čaj.\nJedan je vozač prvi put stigao kući po danu.",
+      "poslije": [
+        { "tko": "clive", "tekst": "Odlično! Odmorio sam ruku. Evo ti deset funti, ionako ih ovdje nemam gdje potrošiti." }
+      ]
+    },
+    "suvenir": {
+      "uputa": "Nešto se sjaji u živici",
+      "poslije": [
+        {
+          "tko": null,
+          "slika": "suvenir-swindon",
+          "naslov": "Suvenir: mali prometni znak \"Možda lijevo\"",
+          "tekst": "Skinuli su ga jer je jedini govorio istinu. Vozači su pred njim stajali i razmišljali o životu."
+        }
+      ]
+    }
+  },
+  "polazak": {
+    "zaglavlje": "Krećeš? Utrka ide do izlaza za London.",
+    "kreni": "Sjedni u Morisa i utrkuj se",
+    "scena": [
+      { "tko": null, "tekst": "(Mate sjedne u Morisa. Ponosno čeka. Prođe minuta.)" },
+      { "tko": "penny", "tekst": "Volan je s druge strane." },
+      { "tko": "mate", "tekst": "Znam. Samo sam... provjeravao je li suvozaču udobno." },
+      { "tko": "penny", "tekst": "Drži se lijeve strane. Kružni tok obiđeš slijeva. A truba ima tri punjenja, pa štedi." },
+      { "tko": "sorry", "tekst": "Želim vam puno sreće. Ako vas usput pobijedim, unaprijed se ispričavam." }
+    ]
+  },
+  "likovi": {
+    "clive": {
+      "uputa": "Razgovaraj s prometnikom Cliveom",
+      "prvi": [
+        { "tko": "mate", "tekst": "Dobar dan. Stanujete li vi ovdje?" },
+        { "tko": "clive", "tekst": "Ne! Ja ovdje radim. Došao sam u lipnju na petnaest minuta." },
+        { "tko": "mate", "tekst": "Zašto ne odete?" },
+        { "tko": "clive", "tekst": "Zato što nitko ne staje. Ja ih propuštam, oni mi mahnu, i tako do jeseni." },
+        { "tko": "clive", "tekst": "Naviknuo sam se. Imam šator, čunjeve i pogled na sve strane svijeta, redom." },
+        { "tko": "clive", "tekst": "Je li to prvak iz Dublina? Prođi kroz raskrižje, prvače! Ti slobodno čekaj." }
+      ],
+      "poslije": [
+        { "tko": "clive", "tekst": "Ako vidiš moju ženu, reci joj da kasnim na ručak. Onaj od lipnja." }
+      ]
+    },
+    "sorry": {
+      "uputa": "Razgovaraj s gospodinom u cilindru",
+      "prvi": [
+        { "tko": "mate", "tekst": "Dobar dan, ja sam Mate." },
+        { "tko": "sorry", "tekst": "Sorry." },
+        { "tko": "mate", "tekst": "Ništa, ništa." },
+        { "tko": "sorry", "tekst": "Ne, to mi je prezime. Archibald Sorry. Oprostite na zabuni." },
+        { "tko": "mate", "tekst": "Prodajete sladoled? U prosincu?" },
+        { "tko": "sorry", "tekst": "Ljeti je gužva, a ja se ne volim gurati. Jednom sam propuštao pješaka od Uskrsa do Duhova." },
+        { "tko": "sorry", "tekst": "Penny je spomenula neku utrku. Ja je ne želim, ali nisam znao kako da to kažem, pa sam se prijavio." },
+        { "tko": "sorry", "tekst": "Izvolite čaj. Šalica je u obliku kante, jer slutim da imate velik problem." }
+      ],
+      "poslije": [
+        { "tko": "sorry", "tekst": "Oprostite što sam još uvijek ovdje. Izvolite proći. Ne, vi prvi. Inzistiram." }
+      ]
+    },
+    "penny": {
+      "uputa": "Razgovaraj s mehaničarkom Penny",
+      "prvi": [
+        { "tko": "mate", "tekst": "Dobar dan! Ide li netko danas u London?" },
+        { "tko": "penny", "tekst": "Moris ide. To je ovaj mali. Mini je jer je malen, a Moris jer mu je tako ime." },
+        { "tko": "mate", "tekst": "Zašto su mu jedna vrata narančasta?" },
+        { "tko": "penny", "tekst": "Ta su od njegova brata. Brat je sad polica u mojoj kuhinji." },
+        { "tko": "penny", "tekst": "Posudit ću ga onome tko oko kružnog toka pobijedi gospodina Sorryja. Njega nitko ne može prestići, jer se svi zaustave da mu zahvale." },
+        { "tko": "penny", "tekst": "Ali Moris prvo mora upaliti. Mogu ja to brže, uz dobar zalogaj. Možeš ga i gurati, a imam i akumulator za osam funti." }
+      ],
+      "podsjetnik": [
+        { "tko": "penny", "tekst": "Moris još spava. Budi se na miris, na guranje ili na struju. Kao i ja." }
+      ],
+      "izbor": {
+        "zaglavlje": "U svakom slučaju prođe {osnovno}. Uz to:",
+        "A": {
+          "natpis": "Daj Penny kulen",
+          "prizor": "Penny je zagrizla i popravila motor.\nJednom rukom. Druga je držala kulen.",
+          "poslije": [
+            { "tko": "penny", "tekst": "Dvije minute! Inače mi treba dan. I mast je dobra, podmazala sam vrata." },
+            { "tko": null, "zvuk": "truba", "tekst": "(Moris zatrubi. Zvuči kao patka koja je dobila povišicu.)" },
+            { "tko": "penny", "tekst": "Sviđaš mu se. Javi mi se kad si spreman za utrku." }
+          ]
+        },
+        "B": {
+          "natpis": "Guraj Morisa dok ne upali",
+          "prizor": "Tri kruga oko kružnog toka.\nU trećem je Moris malo gurao Matu.",
+          "poslije": [
+            { "tko": "mate", "tekst": "Upalio... je... tek kad sam ga... zamolio." },
+            { "tko": "penny", "tekst": "To uvijek pomogne. Zato ga gospodin Sorry pali iz prve." },
+            { "tko": "penny", "tekst": "Javi mi se kad dođeš do daha i do utrke." }
+          ]
+        },
+        "C": {
+          "natpis": "Plati novi akumulator",
+          "prizor": "Akumulator je veći od motora.\nMotor se zbog toga malo uvrijedio.",
+          "poslije": [
+            { "tko": "penny", "tekst": "Osam funti, i dobiješ osvježivač zraka. Miriše na stari akumulator." },
+            { "tko": null, "zvuk": "truba", "tekst": "(Moris zatrubi. Jozo mu odgovori. Dogovorili su se.)" },
+            { "tko": "penny", "tekst": "Radi kao sat! Kasni pet minuta. Javi mi se kad si spreman za utrku." }
+          ]
+        },
+        "odustani": {
+          "natpis": "Još ću razmisliti",
+          "poslije": [
+            { "tko": "penny", "tekst": "Razmisli. Kružni tok nema kraja, pa ni žurbe." }
+          ]
+        }
+      },
+      "rijeseno": [
+        { "tko": "penny", "tekst": "Moris prede, a gospodin Sorry se već triput ispričao startnoj crti. Jesi li spreman?" }
+      ],
+      "obavijest": "Moris je upaljen i čeka utrku.\nJavi se Penny kad si spreman."
+    }
+  }
+}

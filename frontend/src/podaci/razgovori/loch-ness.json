@@ -1,0 +1,131 @@
+{
+  "uvod": [
+    { "tko": "maeve", "tekst": "Loch Ness! Voda je hladna, brda su bijela, a mi smo sletjeli iz prve." },
+    { "tko": "mate", "tekst": "Odskočili smo četiri puta." },
+    { "tko": "maeve", "tekst": "Iz prve, četiri puta. Za jug pitaj Hamisha, on vozi turiste u Edinburgh." },
+    { "tko": "maeve", "tekst": "I nemoj ga pitati za čudovište. Jako je osjetljiv na to." }
+  ],
+  "mama": {
+    "citav": [
+      { "tko": "mate", "tekst": "U Škotskoj, mama. Jesam. Čitav je, samo ima malo inja na medalji." },
+      { "tko": null, "zvuk": "sirena", "tekst": "(Iza mamina glasa zatrubi brodska sirena. Dugo.)" },
+      { "tko": "mate", "tekst": "Mama, jesi li ti u luci?" },
+      { "tko": "mama", "tekst": "Susjed je kupio brod." },
+      { "tko": "mate", "tekst": "Barba Ante? On živi na trećem katu." },
+      { "tko": "mama", "tekst": "Zato i trubi. Ne može ga unijeti. Stavi kapu!" }
+    ],
+    "nacet": [
+      { "tko": "mate", "tekst": "U Škotskoj, mama. Jesam. Kulen je... kompaktan." },
+      { "tko": "mama", "tekst": "Kompaktan je auto, Mate. Kulen je ili čitav ili te sram može biti." },
+      { "tko": null, "zvuk": "sirena", "tekst": "(Iza mamina glasa zatrubi brodska sirena. Dugo.)" },
+      { "tko": "mate", "tekst": "Mama, jesi li ti u luci?" },
+      { "tko": "mama", "tekst": "Susjed je kupio brod. Isprobava ga. Na balkonu." }
+    ]
+  },
+  "tocke": {
+    "hrana": {
+      "uputa": "Pojedi zobenu kašu",
+      "prizor": "Kaša je toliko gusta da žlica stoji sama.\nMate je stajao pokraj nje, iz poštovanja.",
+      "poslije": []
+    },
+    "posao": {
+      "uputa": "Nahrani patke kruhom",
+      "prizor": "Sve su patke site i ravnopravne.\nJedna je tražila i maslac.",
+      "poslije": [
+        { "tko": "fiona", "tekst": "Hvala! Site patke manje smetaju znanosti. Evo ti deset funti iz istraživačkog fonda." },
+        { "tko": "fiona", "tekst": "Fond je limenka. Ali službena je." }
+      ]
+    },
+    "suvenir": {
+      "uputa": "Nešto se sjaji u snijegu kraj čamca",
+      "poslije": [
+        {
+          "tko": null,
+          "slika": "suvenir-loch-ness",
+          "naslov": "Suvenir: kamen s uklesanom spiralom",
+          "tekst": "Star je tisućama godina, a topao kao da ga je netko upravo ispustio. Na dnu sitno piše: \"Vratiti majstoru.\""
+        }
+      ]
+    }
+  },
+  "polazak": {
+    "zaglavlje": "Krećeš? Dokaz još treba snimiti.",
+    "kreni": "Snimi Nessie i kreni",
+    "scena": [
+      { "tko": "hamish", "tekst": "Evo ti fotoaparat. Ako mi doneseš mutnu mrlju, takvih imam album." },
+      { "tko": "fiona", "tekst": "Ja ću paziti na suprotnu obalu. Osjećam da će danas tamo!" },
+      { "tko": null, "slika": "portret-nessie", "naslov": "Nessie", "tekst": "(Nessie viri iza Fione i popravlja frizuru. Prvi put je netko pitao za sliku.)" },
+      { "tko": "mate", "tekst": "Osmijeh, gospođo!" }
+    ]
+  },
+  "likovi": {
+    "fiona": {
+      "uputa": "Razgovaraj s doktoricom Fionom",
+      "prvi": [
+        { "tko": "fiona", "tekst": "Trideset godina. Trideset godina i ni jednog jedinog dokaza!" },
+        { "tko": null, "slika": "portret-nessie", "naslov": "Nessie", "tekst": "(Iza Fione, iz vode, Nessie jede Fionin sendvič.)" },
+        { "tko": "mate", "tekst": "Gospođo... iza vas." },
+        { "tko": "fiona", "tekst": "Iza mene je samo jezero. Čudovište se očekuje sprijeda, sve je u mojoj knjizi. A netko mi stalno krade ručak." },
+        { "tko": null, "slika": "portret-nessie", "naslov": "Nessie", "tekst": "(\"Oprostite\", šapne Nessie i vrati koricu.)" },
+        { "tko": "fiona", "tekst": "Zanimljivo, vjetar ovdje ima jako lijep odgoj. Čekaj, je li to prvak iz Dublina? Pa ON je stvarno viđen!" },
+        { "tko": "fiona", "tekst": "Popij čaj. Srednja šalica, jer ti se vidi da problem raste." }
+      ],
+      "poslije": [
+        { "tko": "fiona", "tekst": "Tiho! Mislim da sam nešto vidjela. Ne, to je opet moj odraz." }
+      ]
+    },
+    "hamish": {
+      "uputa": "Razgovaraj s vodičem Hamishem",
+      "prvi": [
+        { "tko": "hamish", "tekst": "Prije nego pitaš: ne, nema čudovišta. Ima jezero. Jezero je mokro. Hvala na dolasku." },
+        { "tko": "mate", "tekst": "Ja bih samo do Edinburgha." },
+        { "tko": "hamish", "tekst": "Svi tako kažu. A onda usput: \"Hamish, a gdje je Nessie?\" Četrdeset puta na dan. Ne vozim više." },
+        { "tko": "mate", "tekst": "Nikad više?" },
+        { "tko": "hamish", "tekst": "Dok mi netko ne donese dokaz. Pravi. Da ga zalijepim na bus i da me nitko više ništa ne pita." },
+        { "tko": "hamish", "tekst": "Možeš je namamiti, možeš Fioni odveslati opremu, a imam i bolji fotoaparat za najam. Meni je svejedno, ja ne vjerujem." }
+      ],
+      "podsjetnik": [
+        { "tko": "hamish", "tekst": "Nemaš dokaz? Eto. Rekao sam ti da je jezero samo mokro." }
+      ],
+      "izbor": {
+        "zaglavlje": "U svakom slučaju prođe {osnovno}. Uz to:",
+        "A": {
+          "natpis": "Namami Nessie kulenom",
+          "prizor": "Komad kulena stavljen je na kamen.\nKamen je sad čist, a u vodi netko pjevuši.",
+          "poslije": [
+            { "tko": null, "slika": "portret-nessie", "naslov": "Nessie", "tekst": "(\"Dimljeno na bukvi?\" šapne netko iz vode. \"Predivno. Doći ću bliže.\")" },
+            { "tko": "hamish", "tekst": "To je bio vjetar. Vjetar koji se razumije u kulen. Javi se kad ideš snimati." }
+          ]
+        },
+        "B": {
+          "natpis": "Odveslaj Fioninu opremu",
+          "prizor": "Čamac, Mate i dvjesto kila znanosti.\nNetko je odozdo pristojno gurao.",
+          "poslije": [
+            { "tko": "fiona", "tekst": "Preveslao si jezero za dvadeset minuta! Kako?" },
+            { "tko": "mate", "tekst": "Nemam pojma. U jednom trenutku nisam ni veslao." },
+            { "tko": "hamish", "tekst": "Struja. Obična struja. U jezeru. Javi se kad ideš snimati." }
+          ]
+        },
+        "C": {
+          "natpis": "Unajmi bolji fotoaparat",
+          "prizor": "Stari snima samo mrlje.\nNovi snima mrlje u boji.",
+          "poslije": [
+            { "tko": "hamish", "tekst": "Osam funti, uključena i torbica. Prošli put je na slici ispao moj palac. Najbolja slika godine." },
+            { "tko": "mate", "tekst": "A baterija?" },
+            { "tko": "hamish", "tekst": "Između dvije slike malo predahne. Kao i ja. Javi se kad ideš snimati." }
+          ]
+        },
+        "odustani": {
+          "natpis": "Još ću razmisliti",
+          "poslije": [
+            { "tko": "hamish", "tekst": "Razmišljaj. Ja ću tu stajati i ne vjerovati." }
+          ]
+        }
+      },
+      "rijeseno": [
+        { "tko": "hamish", "tekst": "Bus je topao. Dobro, bus nema krov. Ali motor je topao. Ideš li po taj dokaz?" }
+      ],
+      "obavijest": "Hamish čeka dokaz.\nJavi mu se kad želiš snimiti Nessie."
+    }
+  }
+}

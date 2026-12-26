@@ -1,0 +1,29 @@
+{
+  "nedostaje": {
+    "novac": "Za to nemaš dovoljno novca.",
+    "kulen": "Za to nemaš dovoljno kulena."
+  },
+  "san": {
+    "jozo": [
+      { "tko": null, "zvuk": "pijetao", "tekst": "Mate je zaspao na nogama. Jozo mu je kukuriknuo ravno u uho." },
+      { "tko": "mate", "tekst": "Budan sam! Budan sam." },
+      { "tko": null, "tekst": "Jozo ga gleda. Taj pogled kaže: idući put spavaš." }
+    ],
+    "prespavao": [
+      { "tko": null, "tekst": "Mate je zaspao od umora i prespavao puna 3 sata." },
+      { "tko": "mate", "tekst": "Samo sam zatvorio oči. Koliko je sati?!" }
+    ]
+  },
+  "mama": {
+    "zaglavlje": "Zvoni mobitel. Zove mama.",
+    "javiSe": "Javi se",
+    "neJaviSe": "Pravi se da ne čuješ",
+    "pitanje": { "tko": "mama", "tekst": "Di si? Jesi jeo? Jel kulen čitav?" },
+    "propusteno": [
+      { "tko": null, "tekst": "Mobitel je prestao zvoniti. Mama to pamti, i pamtit će." }
+    ]
+  },
+  "polazak": {
+    "ostani": "Imam još posla ovdje"
+  }
+}

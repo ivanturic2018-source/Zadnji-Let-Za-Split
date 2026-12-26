@@ -1,0 +1,20 @@
+{
+  // Ljestvica na internetu. Na internet se šalje s "npm run internet".
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "zadnji-let-ljestvica",
+  "main": "ljestvica.ts",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "vars": {
+    // Jedine stranice koje smiju do ljestvice: objavljena igra i igra na računalu.
+    "FRONTEND_ADRESE": "https://ivanturic2018-source.github.io,http://localhost:5174"
+  },
+  "d1_databases": [
+    // Baza samo ove igre. Broj baze prve igre ovdje ne smije stajati.
+    { "binding": "BAZA", "database_name": "zadnji-let-ljestvica", "database_id": "f58441db-ba76-4f63-9f61-049cb114ba8d", "migrations_dir": "migracije" }
+  ],
+  // Najviše 10 slanja u minuti s iste adrese; isto piše u src/pravila.json.
+  "ratelimits": [
+    { "name": "OGRANICENJE", "namespace_id": "1002", "simple": { "limit": 10, "period": 60 } }
+  ]
+}

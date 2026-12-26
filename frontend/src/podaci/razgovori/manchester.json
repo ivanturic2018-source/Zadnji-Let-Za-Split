@@ -1,0 +1,161 @@
+{
+  "uvod": [
+    { "tko": "angus", "tekst": "Manchester! Mi idemo dalje, a ti si ovdje, MacKulene. Čuvaj ime klana!" },
+    { "tko": "mate", "tekst": "Što kažete?" },
+    { "tko": "angus", "tekst": "ČUVAJ IME KLANA!" },
+    { "tko": "mate", "tekst": "Ne čujem! Sve mi još svira!" },
+    { "tko": "agnes", "tekst": "Vlak je stao usred ulice jer je strojovođa trebao pet minuta tišine. Izlaz je na bilo koju stranu." }
+  ],
+  "susreti": {
+    "navijacica": [
+      { "tko": "mate", "tekst": "Dobra večer! Kako da odavde dođem do Londona?" },
+      { "tko": "navijacica", "tekst": "Taj naglasak! Odakle si?" },
+      { "tko": "mate", "tekst": "Iz Splita. Hrvatska." },
+      { "tko": "navijacica", "tekst": "Nogometaš! Znala sam po nogama!" },
+      { "tko": "mate", "tekst": "Nisam nogometaš. Pratim kulen." },
+      { "tko": "navijacica", "tekst": "I skroman je. Evo, potpiši mi kišobran." }
+    ],
+    "cuvar": [
+      { "tko": "cuvar", "tekst": "Stoj! Tko ide? Aha, to ste vi, onaj Hrvat. Lijevo krilo?" },
+      { "tko": "mate", "tekst": "Nisam nogometaš! Stvarno nisam." },
+      { "tko": "cuvar", "tekst": "Razumijem, tajni prijelaz. Nisam vas vidio." },
+      { "tko": null, "tekst": "(Noćni čuvar se okrene i javi to trojici ljudi.)" }
+    ]
+  },
+  "mama": {
+    "citav": [
+      { "tko": "mate", "tekst": "U Manchesteru, mama. Jesam. Čitav je, i suh. On jedini." },
+      { "tko": null, "zvuk": "gajde", "tekst": "(Iza mamina glasa zasviraju gajde. Puno njih. Skoro tiho.)" },
+      { "tko": "mate", "tekst": "Mama, jesu li to gajde?" },
+      { "tko": "mama", "tekst": "To je ekspres lonac." },
+      { "tko": "mate", "tekst": "Svira istu pjesmu kao klan u vlaku." },
+      { "tko": "mama", "tekst": "To je stari lonac, zna sve pjesme. Jesi mokar? Presvuci čarape!" }
+    ],
+    "nacet": [
+      { "tko": "mate", "tekst": "U Manchesteru, mama. Jesam. Kulen je u natjecateljskoj težini." },
+      { "tko": "mama", "tekst": "On je tu težinu već pobijedio, Mate. Ne mora je braniti." },
+      { "tko": null, "zvuk": "gajde", "tekst": "(Iza mamina glasa zasviraju gajde. Puno njih. Skoro tiho.)" },
+      { "tko": "mate", "tekst": "Mama, jesu li to gajde?" },
+      { "tko": "mama", "tekst": "To je ekspres lonac. Kuham grah. Za četrdeset ljudi." }
+    ]
+  },
+  "tocke": {
+    "hrana": {
+      "uputa": "Pojedi toplu pitu",
+      "prizor": "Pita je toliko vruća da grije i Jozu.\nKiša je na njoj samo zašištala.",
+      "poslije": []
+    },
+    "posao": {
+      "uputa": "Nacrtaj crtu na igralištu",
+      "prizor": "Crta je ravna kao šank.\nJedan je crv ispred nje stao i pričekao.",
+      "poslije": [
+        { "tko": "nigel", "tekst": "Ravna! Po njoj ću objesiti slike. Evo ti deset funti, ne moraš ih sušiti, danas je suho." }
+      ]
+    },
+    "suvenir": {
+      "uputa": "Nešto se sjaji u travi uz pločnik",
+      "poslije": [
+        {
+          "tko": null,
+          "slika": "suvenir-manchester",
+          "naslov": "Suvenir: sudačka zviždaljka",
+          "tekst": "Pripadala je sucu koji je 1987. svirao kraj utakmice, a nitko nije htio kući. Traži se već godinama. I sudac i zviždaljka."
+        }
+      ]
+    }
+  },
+  "polazak": {
+    "zaglavlje": "Krećeš? Doris te čeka na golu.",
+    "kreni": "Izađi na teren",
+    "scena": [
+      { "tko": "trevor", "tekst": "Pet penala. Ako zabiješ makar dva, sjediš naprijed. Ako ne zabiješ, sjediš do zahoda." },
+      { "tko": "mate", "tekst": "Kombi ima zahod?" },
+      { "tko": "trevor", "tekst": "Nema. U tome i jest stvar." },
+      { "tko": "doris", "tekst": "Slobodno pucaj jako, sinko. Naočale sam ostavila u svlačionici, a kuk mi je nov." },
+      { "tko": "nigel", "tekst": "Teren je suh! Pazite samo da se ne utopite na desnoj strani!" }
+    ]
+  },
+  "likovi": {
+    "nigel": {
+      "uputa": "Razgovaraj s domarom Nigelom",
+      "prvi": [
+        { "tko": "mate", "tekst": "Dobra večer. Pada li ovdje uvijek ovako?" },
+        { "tko": "nigel", "tekst": "Što pada?" },
+        { "tko": "mate", "tekst": "Pa... kiša." },
+        { "tko": "nigel", "tekst": "Kakva kiša? Ovo je suho s prekidima. Prekidi su od rujna do lipnja." },
+        { "tko": "nigel", "tekst": "Kišu smo imali jednom, 1994. Tada su patke tražile da ih pustimo unutra." },
+        { "tko": "nigel", "tekst": "Drži šalicu čaja. Najveću koju imam. Dok je popiješ, opet je puna, i to besplatno, s neba." }
+      ],
+      "poslije": [
+        { "tko": "nigel", "tekst": "Lijepa noć. Vidi se i do vlastitih cipela." }
+      ]
+    },
+    "doris": {
+      "uputa": "Razgovaraj s bakom Doris",
+      "prvi": [
+        { "tko": "mate", "tekst": "Gospođo, vi ste golmanica?" },
+        { "tko": "doris", "tekst": "Od 1964. Imam 78 godina, a nitko mi nije zabio od 1987. I tada je bio vjetar." },
+        { "tko": "mate", "tekst": "Trideset i nešto godina bez gola?" },
+        { "tko": "doris", "tekst": "Kad pucaju, ja im kažem: \"Pozdravi mamu.\" I odmah pucaju mekše." },
+        { "tko": "doris", "tekst": "Jednu manu imam, i reći ću ti je, jer si pristojan. Malo se nagnem prije skoka. Reuma." },
+        { "tko": "doris", "tekst": "A gore u kut više ne skačem. Tamo držim termosicu." }
+      ],
+      "poslije": [
+        { "tko": "doris", "tekst": "Zakopčaj jaknu, sinko. Zabijati možeš i zakopčan." }
+      ]
+    },
+    "trevor": {
+      "uputa": "Razgovaraj s kapetanom Trevorom",
+      "prvi": [
+        { "tko": "trevor", "tekst": "Čuo sam da je u gradu Hrvat. Penale pucaš ti." },
+        { "tko": "mate", "tekst": "Ja u školi nisam smio ni na klupu." },
+        { "tko": "trevor", "tekst": "Skroman. Svi su takvi." },
+        { "tko": "mate", "tekst": "Dobro. Nogometaš sam. Vozi li netko odavde na jug?" },
+        { "tko": "trevor", "tekst": "Mi! \"Stare kosti\" sutra igraju u Walesu. Zbroj godina nam je 611, a penale nema tko pucati." },
+        { "tko": "trevor", "tekst": "Prvo te moramo isprobati. Ali momci su umorni, dresovi blatni, a jedini termin je u pola jedan noću i košta osam funti." }
+      ],
+      "podsjetnik": [
+        { "tko": "trevor", "tekst": "Termin nam bježi, a momci zijevaju. Kako ćemo?" }
+      ],
+      "izbor": {
+        "zaglavlje": "U svakom slučaju prođe {osnovno}. Uz to:",
+        "A": {
+          "natpis": "Nahrani ekipu kulenom",
+          "prizor": "Nakon prve kriške netko je čučnuo.\nNakon druge je i ustao, prvi put od 1987.",
+          "poslije": [
+            { "tko": "trevor", "tekst": "Osjećam koljena! Oba! I nijedno ne boli!" },
+            { "tko": "doris", "tekst": "Trevor je upravo potrčao. Ja sam mislila da on to ne zna." },
+            { "tko": "trevor", "tekst": "S ovakvom formom teren nam daju besplatno, iz straha. Javi se kad si spreman za Doris." }
+          ]
+        },
+        "B": {
+          "natpis": "Operi jedanaest dresova",
+          "prizor": "Prvih pet dresova bilo je crveno.\nOstali su bili bijeli, ali više nisu.",
+          "poslije": [
+            { "tko": "mate", "tekst": "Oprao sam ih, ali na ovoj kiši se neće osušiti." },
+            { "tko": "nigel", "tekst": "Kojoj kiši?" },
+            { "tko": "trevor", "tekst": "Opet se vide brojevi! Znači ja sam ipak šestica. Javi se kad si spreman za Doris." }
+          ]
+        },
+        "C": {
+          "natpis": "Plati noćni termin",
+          "prizor": "U cijenu ulaze travnjak, dva gola\ni sva voda koju popiješ stojeći.",
+          "poslije": [
+            { "tko": "nigel", "tekst": "Osam funti. Za još jednu palim i drugi reflektor, da vidiš koliko je suho." },
+            { "tko": "trevor", "tekst": "Teren je naš do jedan! Javi se kad si spreman za Doris." }
+          ]
+        },
+        "odustani": {
+          "natpis": "Još ću razmisliti",
+          "poslije": [
+            { "tko": "trevor", "tekst": "Razmisli. Mi se ionako zagrijavamo od utorka." }
+          ]
+        }
+      },
+      "rijeseno": [
+        { "tko": "trevor", "tekst": "Doris je na golu i već zijeva. Jesi li spreman, zvijezdo?" }
+      ],
+      "obavijest": "Trevor i Doris te čekaju.\nJavi se Trevoru kad želiš pucati."
+    }
+  }
+}

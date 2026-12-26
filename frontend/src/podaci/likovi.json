@@ -1,0 +1,588 @@
+{
+  "mate": {
+    "ime": "Mate",
+    "izgled": {
+      "koza": "#f6bf8f",
+      "kosa": "#5e3423",
+      "frizura": "kratka",
+      "gore": "#fffaf0",
+      "dolje": "#3f6cb8",
+      "pozadina": "#3f9a72"
+    }
+  },
+  "mama": {
+    "ime": "Mama Nediljka",
+    "izgled": {
+      "koza": "#efb184",
+      "kosa": "#4a2b33",
+      "frizura": "pundja",
+      "gore": "#8a5bb0",
+      "dolje": "#4a3d9e",
+      "naocale": true,
+      "star": true,
+      "pozadina": "#f5b3b0"
+    }
+  },
+  "siobhan": {
+    "ime": "Poštarica Siobhan",
+    "izgled": {
+      "koza": "#fbcfa4",
+      "kosa": "#8a3f2b",
+      "frizura": "duga",
+      "pokrivalo": "silterica",
+      "bojaPokrivala": "#1f9a6a",
+      "gore": "#136552",
+      "dolje": "#33334f",
+      "tregeri": "#ffd84a",
+      "pozadina": "#ffd98c"
+    }
+  },
+  "aoife": {
+    "ime": "Aoife sa šaltera",
+    "izgled": {
+      "koza": "#f6bf8f",
+      "kosa": "#33233f",
+      "frizura": "pundja",
+      "gore": "#27407a",
+      "dolje": "#27407a",
+      "suknja": true,
+      "pozadina": "#8fd4e8"
+    }
+  },
+  "slavko": {
+    "ime": "Slavko iz Đakova",
+    "izgled": {
+      "koza": "#eaa878",
+      "kosa": "#6b4a33",
+      "frizura": "kratka",
+      "brkovi": true,
+      "pokrivalo": "vunena",
+      "bojaPokrivala": "#d8342f",
+      "gore": "#6f82a8",
+      "dolje": "#4a3d2e",
+      "pozadina": "#5fd09a"
+    }
+  },
+  "prolaznik": {
+    "ime": "Prolaznik",
+    "izgled": {
+      "koza": "#f3b98a",
+      "kosa": "#33233f",
+      "frizura": "kratka",
+      "gore": "#2f63c4",
+      "dolje": "#33334f",
+      "pozadina": "#b98fd8"
+    }
+  },
+  "prolaznica": {
+    "ime": "Prolaznica",
+    "izgled": {
+      "koza": "#fbcfa4",
+      "kosa": "#e0b45a",
+      "frizura": "duga",
+      "pokrivalo": "vunena",
+      "bojaPokrivala": "#8a5bb0",
+      "gore": "#c9669f",
+      "dolje": "#4a3d9e",
+      "pozadina": "#8fd4e8"
+    }
+  },
+  "gospodin": {
+    "ime": "Gospodin s novinama",
+    "izgled": {
+      "koza": "#efb184",
+      "kosa": "#d9d0e0",
+      "frizura": "celav",
+      "brkovi": true,
+      "star": true,
+      "naocale": true,
+      "gore": "#5e4a3a",
+      "dolje": "#4a4460",
+      "pozadina": "#ffc27a"
+    }
+  },
+  "maeve": {
+    "ime": "Pilotkinja Maeve",
+    "izgled": {
+      "koza": "#eaa878",
+      "kosa": "#7d432f",
+      "frizura": "duga",
+      "pokrivalo": "letacka",
+      "gore": "#a5623f",
+      "dolje": "#33456e",
+      "pozadina": "#83ccf8"
+    }
+  },
+  "declan": {
+    "ime": "Mehaničar Declan",
+    "izgled": {
+      "koza": "#f3b98a",
+      "kosa": "#4a2b33",
+      "frizura": "kratka",
+      "brkovi": true,
+      "pokrivalo": "silterica",
+      "bojaPokrivala": "#33456e",
+      "gore": "#6f93b8",
+      "dolje": "#33456e",
+      "tregeri": "#d98a3f",
+      "pozadina": "#c96a55"
+    }
+  },
+  "bronagh": {
+    "ime": "Čuvarica Bronagh",
+    "izgled": {
+      "koza": "#fbcfa4",
+      "kosa": "#33233f",
+      "frizura": "pundja",
+      "naocale": true,
+      "gore": "#f4c430",
+      "dolje": "#27407a",
+      "pozadina": "#8794ad"
+    }
+  },
+  "fiona": {
+    "ime": "Doktorica Fiona",
+    "izgled": {
+      "koza": "#f6bf8f",
+      "kosa": "#d9d0e0",
+      "frizura": "duga",
+      "naocale": true,
+      "star": true,
+      "pokrivalo": "vunena",
+      "bojaPokrivala": "#ffc247",
+      "gore": "#e0a52a",
+      "dolje": "#4a4460",
+      "pozadina": "#a79fd0"
+    }
+  },
+  "hamish": {
+    "ime": "Vodič Hamish",
+    "izgled": {
+      "koza": "#efb184",
+      "kosa": "#c2602f",
+      "frizura": "kratka",
+      "brkovi": true,
+      "pokrivalo": "vunena",
+      "bojaPokrivala": "#1f5a52",
+      "gore": "#6b4a9a",
+      "dolje": "#33334f",
+      "pozadina": "#86d4b0"
+    }
+  },
+  "angus": {
+    "ime": "Poglavica Angus",
+    "izgled": {
+      "koza": "#f3b98a",
+      "kosa": "#c2602f",
+      "frizura": "kratka",
+      "brada": true,
+      "pokrivalo": "beretka",
+      "bojaPokrivala": "#1f5a52",
+      "gore": "#33456e",
+      "dolje": "#7a4a9a",
+      "suknja": true,
+      "tartan": "#86d4b0",
+      "pozadina": "#c9b8e8"
+    }
+  },
+  "agnes": {
+    "ime": "Kondukterka Agnes",
+    "izgled": {
+      "koza": "#fbcfa4",
+      "kosa": "#4a2b33",
+      "frizura": "duga",
+      "pokrivalo": "silterica",
+      "bojaPokrivala": "#27407a",
+      "gore": "#27407a",
+      "dolje": "#33334f",
+      "tregeri": "#ffc247",
+      "pozadina": "#e58a7c"
+    }
+  },
+  "murdo": {
+    "ime": "Krojač Murdo",
+    "izgled": {
+      "koza": "#f6bf8f",
+      "kosa": "#a59bb0",
+      "frizura": "celav",
+      "naocale": true,
+      "star": true,
+      "gore": "#1f7a55",
+      "dolje": "#4a4460",
+      "tregeri": "#ffd84a",
+      "pozadina": "#8fb4d8"
+    }
+  },
+  "navijacica": {
+    "ime": "Navijačica",
+    "izgled": {
+      "koza": "#b97a55",
+      "kosa": "#2f2438",
+      "frizura": "duga",
+      "pokrivalo": "vunena",
+      "bojaPokrivala": "#2f63c4",
+      "gore": "#ffc247",
+      "dolje": "#33456e",
+      "pozadina": "#e8705f"
+    }
+  },
+  "cuvar": {
+    "ime": "Noćni čuvar",
+    "izgled": {
+      "koza": "#efb184",
+      "kosa": "#33233f",
+      "frizura": "kratka",
+      "brkovi": true,
+      "pokrivalo": "silterica",
+      "bojaPokrivala": "#33334f",
+      "gore": "#3f4a78",
+      "dolje": "#33334f",
+      "pozadina": "#ffd98c"
+    }
+  },
+  "nigel": {
+    "ime": "Domar Nigel",
+    "izgled": {
+      "koza": "#fbcfa4",
+      "kosa": "#d9973a",
+      "frizura": "kratka",
+      "pokrivalo": "silterica",
+      "bojaPokrivala": "#f2b632",
+      "gore": "#f2b632",
+      "dolje": "#33456e",
+      "pozadina": "#8fa3c4"
+    }
+  },
+  "doris": {
+    "ime": "Baka Doris",
+    "izgled": {
+      "koza": "#f3b98a",
+      "kosa": "#e9e2ee",
+      "frizura": "pundja",
+      "star": true,
+      "gore": "#3fb86a",
+      "dolje": "#33456e",
+      "pozadina": "#ffb3a0"
+    }
+  },
+  "trevor": {
+    "ime": "Kapetan Trevor",
+    "izgled": {
+      "koza": "#eaa878",
+      "kosa": "#c9c0d0",
+      "frizura": "celav",
+      "brkovi": true,
+      "star": true,
+      "kratke": true,
+      "gore": "#d8342f",
+      "dolje": "#fffaf0",
+      "pozadina": "#7fb48a"
+    }
+  },
+  "gwen": {
+    "ime": "Šefica kolodvora Gwen",
+    "izgled": {
+      "koza": "#8a5a44",
+      "kosa": "#2f2438",
+      "frizura": "pundja",
+      "pokrivalo": "silterica",
+      "bojaPokrivala": "#c2352f",
+      "gore": "#33456e",
+      "dolje": "#33456e",
+      "suknja": true,
+      "tregeri": "#ffc247",
+      "pozadina": "#a9c8d8"
+    }
+  },
+  "gareth": {
+    "ime": "Sirar Gareth",
+    "izgled": {
+      "koza": "#f3b98a",
+      "kosa": "#4a2b33",
+      "frizura": "kratka",
+      "brada": true,
+      "gore": "#66b578",
+      "dolje": "#4a4460",
+      "pregaca": "#fffaf0",
+      "pozadina": "#ffd98c"
+    }
+  },
+  "emrys": {
+    "ime": "Slikar Emrys",
+    "izgled": {
+      "koza": "#efb184",
+      "kosa": "#e4dbe6",
+      "frizura": "celav",
+      "star": true,
+      "brada": true,
+      "pokrivalo": "beretka",
+      "bojaPokrivala": "#2f63c4",
+      "gore": "#d9d0e0",
+      "dolje": "#6f82a8",
+      "tregeri": "#c2352f",
+      "pozadina": "#9ad8a4"
+    }
+  },
+  "mabel": {
+    "ime": "Farmerica Mabel",
+    "izgled": {
+      "koza": "#fbcfa4",
+      "kosa": "#c2602f",
+      "frizura": "pundja",
+      "pokrivalo": "marama",
+      "bojaPokrivala": "#1f7a55",
+      "gore": "#e8a03a",
+      "dolje": "#7a5238",
+      "suknja": true,
+      "pregaca": "#fffaf0",
+      "pozadina": "#c6e6a4"
+    }
+  },
+  "colin": {
+    "ime": "Bolničar Colin",
+    "izgled": {
+      "koza": "#c98a62",
+      "kosa": "#2f2438",
+      "frizura": "kratka",
+      "naocale": true,
+      "gore": "#ffffff",
+      "dolje": "#33456e",
+      "tregeri": "#d8342f",
+      "pozadina": "#a9d8e6"
+    }
+  },
+  "tom": {
+    "ime": "Prvak Tom",
+    "izgled": {
+      "koza": "#f6bf8f",
+      "kosa": "#e0b45a",
+      "frizura": "kratka",
+      "gips": true,
+      "gore": "#d8342f",
+      "dolje": "#3f6cb8",
+      "pozadina": "#ffd1c4"
+    }
+  },
+  "sorry": {
+    "ime": "Gospodin Sorry",
+    "izgled": {
+      "koza": "#fbcfa4",
+      "kosa": "#c9572a",
+      "frizura": "kratka",
+      "pokrivalo": "cilindar",
+      "gore": "#ffd23f",
+      "dolje": "#4a4660",
+      "pozadina": "#b9d3e4"
+    }
+  },
+  "penny": {
+    "ime": "Mehaničarka Penny",
+    "izgled": {
+      "koza": "#8a5a44",
+      "kosa": "#2f2438",
+      "frizura": "duga",
+      "pokrivalo": "marama",
+      "bojaPokrivala": "#d9743a",
+      "gore": "#fffaf0",
+      "dolje": "#2b4a8c",
+      "tregeri": "#2b4a8c",
+      "pozadina": "#ffc27a"
+    }
+  },
+  "clive": {
+    "ime": "Prometnik Clive",
+    "izgled": {
+      "koza": "#efb184",
+      "kosa": "#6b4a33",
+      "frizura": "kratka",
+      "brada": true,
+      "pokrivalo": "silterica",
+      "bojaPokrivala": "#33334f",
+      "gore": "#33456e",
+      "dolje": "#33334f",
+      "tregeri": "#e8f04a",
+      "pozadina": "#93cc7c"
+    }
+  },
+  "kraljica": {
+    "ime": "Kraljica Elizabeta III.",
+    "izgled": {
+      "koza": "#c98a62",
+      "kosa": "#3a2430",
+      "frizura": "duga",
+      "pokrivalo": "kruna",
+      "gore": "#7a3f8a",
+      "dolje": "#7a3f8a",
+      "suknja": true,
+      "pregaca": "#fffaf0",
+      "pozadina": "#f2c04a"
+    }
+  },
+  "percival": {
+    "ime": "Batler Percival",
+    "izgled": {
+      "koza": "#f3c9a8",
+      "kosa": "#c9c0d0",
+      "frizura": "celav",
+      "star": true,
+      "gore": "#2f2c44",
+      "dolje": "#4a4660",
+      "tregeri": "#fffaf0",
+      "pozadina": "#b98f8f"
+    }
+  },
+  "graham": {
+    "ime": "Gardist Graham",
+    "izgled": {
+      "koza": "#fbcfa4",
+      "kosa": "#6b4a33",
+      "frizura": "kratka",
+      "gore": "#d02f35",
+      "dolje": "#2a2840",
+      "pozadina": "#93b8cc"
+    }
+  },
+  "beverly": {
+    "ime": "Zaštitarka Beverly",
+    "izgled": {
+      "koza": "#8a5a44",
+      "kosa": "#2f2438",
+      "frizura": "pundja",
+      "gore": "#4f7ac0",
+      "dolje": "#2a2840",
+      "tregeri": "#ffd23f",
+      "pozadina": "#c3cede"
+    }
+  },
+  "winston": {
+    "ime": "Spremač Winston",
+    "izgled": {
+      "koza": "#6e4636",
+      "kosa": "#d9d0e0",
+      "frizura": "kratka",
+      "brkovi": true,
+      "star": true,
+      "gore": "#2f8fa8",
+      "dolje": "#33456e",
+      "tregeri": "#33456e",
+      "pozadina": "#ffe08a"
+    }
+  },
+  "razglas": {
+    "ime": "Glas s razglasa",
+    "izgled": {
+      "koza": "#fbcfa4",
+      "kosa": "#4a2b33",
+      "frizura": "duga",
+      "gore": "#33456e",
+      "dolje": "#33456e",
+      "pozadina": "#6f94bc"
+    }
+  },
+  "grom": {
+    "ime": "Majstor Grom",
+    "izgled": {
+      "koza": "#e0986a",
+      "kosa": "#8a5a3c",
+      "frizura": "duga",
+      "brada": true,
+      "brkovi": true,
+      "gore": "#7a5238",
+      "dolje": "#5c3a30",
+      "tregeri": "#c9a870",
+      "star": true,
+      "pozadina": "#5d7f8a"
+    }
+  },
+  "kamenko": {
+    "ime": "Šegrt Kamenko",
+    "izgled": {
+      "koza": "#f3b98a",
+      "kosa": "#d9973a",
+      "frizura": "kratka",
+      "gore": "#a08a5c",
+      "dolje": "#6b4a33",
+      "kratke": true,
+      "pozadina": "#c98a5a"
+    }
+  },
+  "rosa": {
+    "ime": "Druidica Rosa",
+    "izgled": {
+      "koza": "#8a5a44",
+      "kosa": "#e4dbe6",
+      "frizura": "duga",
+      "pokrivalo": "marama",
+      "bojaPokrivala": "#5d8f6c",
+      "gore": "#dfe6e0",
+      "dolje": "#dfe6e0",
+      "suknja": true,
+      "star": true,
+      "pozadina": "#6b6aa8"
+    }
+  },
+  "kata": {
+    "ime": "Teta Kata",
+    "izgled": {
+      "koza": "#f3b98a",
+      "kosa": "#9a8fa6",
+      "frizura": "pundja",
+      "gore": "#c2447a",
+      "dolje": "#c2447a",
+      "suknja": true,
+      "pregaca": "#fff1d0",
+      "star": true,
+      "pozadina": "#8fc7dc"
+    }
+  },
+  "toni": {
+    "ime": "Kum Toni",
+    "izgled": {
+      "koza": "#d98f63",
+      "kosa": "#33233f",
+      "frizura": "kratka",
+      "gore": "#2f63c4",
+      "dolje": "#e8392f",
+      "kratke": true,
+      "pozadina": "#74dcd6",
+      "tregeri": "#fffaf0"
+    }
+  },
+  "ana": {
+    "ime": "Sestra Ana",
+    "izgled": {
+      "koza": "#f6bf8f",
+      "kosa": "#5e3423",
+      "frizura": "duga",
+      "gore": "#1f7a55",
+      "dolje": "#33456e",
+      "pozadina": "#f7b7c8"
+    }
+  },
+  "duje": {
+    "ime": "Zet Duje",
+    "izgled": {
+      "koza": "#eaa878",
+      "kosa": "#3b2338",
+      "frizura": "kratka",
+      "gore": "#c2352f",
+      "dolje": "#33334f",
+      "pozadina": "#a9d8a0"
+    }
+  },
+  "stipe": {
+    "ime": "Kapetan Stipe",
+    "izgled": {
+      "koza": "#f0b080",
+      "kosa": "#e8e2ee",
+      "frizura": "kratka",
+      "pokrivalo": "silterica",
+      "bojaPokrivala": "#27407a",
+      "gore": "#33456e",
+      "dolje": "#27407a",
+      "tregeri": "#ffc247",
+      "star": true,
+      "pozadina": "#2ba7b8"
+    }
+  }
+}

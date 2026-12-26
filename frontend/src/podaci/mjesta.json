@@ -1,0 +1,1556 @@
+{
+  "dublin": {
+    "naziv": "Dublin",
+    "sirina": 1200,
+    "tlo": 153,
+    "pocetakX": 78,
+    "miniigra": "paketi",
+    "slojevi": [
+      {
+        "slika": "dublin-daleko",
+        "brzina": 0.2
+      },
+      {
+        "slika": "dublin-sredina",
+        "brzina": 0.5
+      },
+      {
+        "slika": "dublin-tlo",
+        "brzina": 1
+      }
+    ],
+    "oblaci": [
+      {
+        "kadar": 0,
+        "x": 30,
+        "y": 20,
+        "brzina": 2.4
+      },
+      {
+        "kadar": 1,
+        "x": 150,
+        "y": 34,
+        "brzina": 1.7
+      },
+      {
+        "kadar": 0,
+        "x": 250,
+        "y": 12,
+        "brzina": 2.1
+      }
+    ],
+    "predmeti": [
+      {
+        "slika": "aerodrom-dublin",
+        "x": 6,
+        "y": 147
+      },
+      {
+        "slika": "lampa-dublin",
+        "x": 160,
+        "y": 149,
+        "svjetla": true
+      },
+      {
+        "slika": "kuca-crvena",
+        "x": 208,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "kuca-zuta",
+        "x": 267,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "kuca-plava",
+        "x": 326,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "lampice",
+        "x": 208,
+        "y": 102,
+        "animacija": "lampice-trepere"
+      },
+      {
+        "slika": "lampice",
+        "x": 299,
+        "y": 102,
+        "animacija": "lampice-trepere"
+      },
+      {
+        "slika": "lampa-dublin",
+        "x": 392,
+        "y": 149,
+        "svjetla": true
+      },
+      {
+        "slika": "lampa-dublin",
+        "x": 487,
+        "y": 149,
+        "svjetla": true
+      },
+      {
+        "slika": "jelka",
+        "x": 432,
+        "y": 149,
+        "animacija": "jelka-treperi"
+      },
+      {
+        "slika": "klupa",
+        "x": 464,
+        "y": 149
+      },
+      {
+        "slika": "juha",
+        "x": 520,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "kuca-zelena",
+        "x": 613,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "lampa-dublin",
+        "x": 676,
+        "y": 149,
+        "svjetla": true
+      },
+      {
+        "slika": "lampa-dublin",
+        "x": 771,
+        "y": 149,
+        "svjetla": true
+      },
+      {
+        "slika": "lampice",
+        "x": 691,
+        "y": 107,
+        "animacija": "lampice-trepere"
+      },
+      {
+        "slika": "sanducic",
+        "x": 734,
+        "y": 149
+      },
+      {
+        "slika": "kuca-ljubicasta",
+        "x": 806,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "posta",
+        "x": 865,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "paketi",
+        "x": 868,
+        "y": 150
+      },
+      {
+        "slika": "stol-zig",
+        "x": 838,
+        "y": 151
+      },
+      {
+        "slika": "putokaz-belfast",
+        "x": 1130,
+        "y": 148
+      },
+      {
+        "slika": "kombi-posta",
+        "x": 1024,
+        "y": 153
+      }
+    ],
+    "sat": {
+      "x": 941,
+      "y": 82
+    },
+    "likovi": [
+      {
+        "lik": "aoife",
+        "x": 122
+      },
+      {
+        "lik": "slavko",
+        "x": 506
+      },
+      {
+        "lik": "siobhan",
+        "x": 992
+      }
+    ],
+    "tocke": {
+      "hrana": 590,
+      "posao": 850,
+      "posaoSlika": "stol-zig",
+      "suvenir": 1184
+    },
+    "jozo": {
+      "x": 742,
+      "y": 124
+    },
+    "uputa": "Hodaj strelicama ili tipkama A i D.\nShift je trčanje, E razgovor, Esc pauza.",
+    "uputaDodir": "Hodaj gumbima lijevo i desno.\nDvostruka strelica je trčanje, E razgovor.",
+    "mamaZoveX": 410,
+    "avion": {
+      "x": -40,
+      "y": 104
+    },
+    "susreti": [
+      {
+        "lik": "prolaznik",
+        "x": 264,
+        "odX": 240
+      },
+      {
+        "lik": "prolaznica",
+        "x": 652,
+        "odX": 628
+      },
+      {
+        "lik": "gospodin",
+        "x": 792,
+        "odX": 768
+      }
+    ]
+  },
+  "belfast": {
+    "naziv": "Belfast",
+    "sirina": 1200,
+    "tlo": 153,
+    "pocetakX": 142,
+    "miniigra": "hidroavion",
+    "slojevi": [
+      {
+        "slika": "belfast-daleko",
+        "brzina": 0.2
+      },
+      {
+        "slika": "belfast-sredina",
+        "brzina": 0.5
+      },
+      {
+        "slika": "belfast-tlo",
+        "brzina": 1
+      }
+    ],
+    "oblaci": [
+      {
+        "kadar": 1,
+        "x": 40,
+        "y": 20,
+        "brzina": 2.6
+      },
+      {
+        "kadar": 0,
+        "x": 180,
+        "y": 32,
+        "brzina": 2
+      },
+      {
+        "kadar": 1,
+        "x": 290,
+        "y": 16,
+        "brzina": 2.3
+      }
+    ],
+    "predmeti": [
+      {
+        "slika": "kontejneri-luka",
+        "x": 8,
+        "y": 148
+      },
+      {
+        "slika": "lucka-kucica",
+        "x": 168,
+        "y": 148,
+        "svjetla": true
+      },
+      {
+        "slika": "lampa-dublin",
+        "x": 270,
+        "y": 149,
+        "svjetla": true
+      },
+      {
+        "slika": "radionica",
+        "x": 310,
+        "y": 148
+      },
+      {
+        "slika": "lampa-dublin",
+        "x": 448,
+        "y": 149,
+        "svjetla": true
+      },
+      {
+        "slika": "pogacice",
+        "x": 490,
+        "y": 149
+      },
+      {
+        "slika": "skladiste-sidra",
+        "x": 578,
+        "y": 148
+      },
+      {
+        "slika": "bitva",
+        "x": 706,
+        "y": 150
+      },
+      {
+        "slika": "konop",
+        "x": 738,
+        "y": 151
+      },
+      {
+        "slika": "lampa-dublin",
+        "x": 792,
+        "y": 149,
+        "svjetla": true
+      },
+      {
+        "slika": "vaga",
+        "x": 836,
+        "y": 150
+      },
+      {
+        "slika": "sanduci-sidra",
+        "x": 926,
+        "y": 150
+      },
+      {
+        "slika": "bitva",
+        "x": 1012,
+        "y": 150
+      },
+      {
+        "slika": "hidroavion",
+        "x": 1056,
+        "y": 153
+      }
+    ],
+    "likovi": [
+      {
+        "lik": "declan",
+        "x": 424
+      },
+      {
+        "lik": "bronagh",
+        "x": 908
+      },
+      {
+        "lik": "maeve",
+        "x": 1044
+      }
+    ],
+    "tocke": {
+      "hrana": 522,
+      "posao": 760,
+      "posaoSlika": "konop",
+      "suvenir": 122
+    },
+    "mamaZoveX": 600,
+    "maliAvionX": 680,
+    "sakrijKadRijeseno": [
+      "sanduci-sidra"
+    ],
+    "jozo": {
+      "x": 50,
+      "y": 92
+    },
+    "dolazak": {
+      "x": 30,
+      "y": 177,
+      "vozilo": "posta"
+    },
+    "uputa": ""
+  },
+  "loch-ness": {
+    "naziv": "Loch Ness",
+    "sirina": 1200,
+    "tlo": 153,
+    "pocetakX": 172,
+    "miniigra": "nessie",
+    "snijeg": true,
+    "slojevi": [
+      {
+        "slika": "loch-daleko",
+        "brzina": 0.2
+      },
+      {
+        "slika": "loch-sredina",
+        "brzina": 0.5
+      },
+      {
+        "slika": "loch-tlo",
+        "brzina": 1
+      }
+    ],
+    "oblaci": [
+      {
+        "kadar": 0,
+        "x": 70,
+        "y": 14,
+        "brzina": 1.8
+      },
+      {
+        "kadar": 1,
+        "x": 230,
+        "y": 24,
+        "brzina": 1.4
+      }
+    ],
+    "predmeti": [
+      {
+        "slika": "nessie",
+        "x": 548,
+        "y": 143,
+        "animacija": "nessie-viri"
+      },
+      {
+        "slika": "bor",
+        "x": 206,
+        "y": 150
+      },
+      {
+        "slika": "kasa",
+        "x": 262,
+        "y": 150
+      },
+      {
+        "slika": "bor",
+        "x": 332,
+        "y": 149
+      },
+      {
+        "slika": "sator-fiona",
+        "x": 396,
+        "y": 150
+      },
+      {
+        "slika": "teleskop",
+        "x": 486,
+        "y": 151
+      },
+      {
+        "slika": "camac",
+        "x": 634,
+        "y": 150
+      },
+      {
+        "slika": "patke",
+        "x": 736,
+        "y": 143
+      },
+      {
+        "slika": "bor",
+        "x": 812,
+        "y": 149
+      },
+      {
+        "slika": "kiosk-razgled",
+        "x": 866,
+        "y": 150
+      },
+      {
+        "slika": "razgled",
+        "x": 980,
+        "y": 154
+      },
+      {
+        "slika": "putokaz-edinburgh",
+        "x": 1130,
+        "y": 151
+      }
+    ],
+    "likovi": [
+      {
+        "lik": "fiona",
+        "x": 528,
+        "okrenutOd": true
+      },
+      {
+        "lik": "hamish",
+        "x": 960
+      }
+    ],
+    "tocke": {
+      "hrana": 292,
+      "posao": 758,
+      "posaoSlika": "patke",
+      "suvenir": 712
+    },
+    "mamaZoveX": 800,
+    "jozo": {
+      "x": 440,
+      "y": 109
+    },
+    "dolazak": {
+      "x": 20,
+      "y": 141,
+      "vozilo": "hidroavion",
+      "uzlet": true
+    },
+    "uputa": ""
+  },
+  "edinburgh": {
+    "naziv": "Edinburgh",
+    "sirina": 1200,
+    "tlo": 153,
+    "pocetakX": 176,
+    "miniigra": "kilt",
+    "snijeg": true,
+    "vjetar": true,
+    "slojevi": [
+      {
+        "slika": "edinburgh-daleko",
+        "brzina": 0.2
+      },
+      {
+        "slika": "edinburgh-sredina",
+        "brzina": 0.5
+      },
+      {
+        "slika": "edinburgh-tlo",
+        "brzina": 1
+      }
+    ],
+    "oblaci": [
+      {
+        "kadar": 1,
+        "x": 40,
+        "y": 16,
+        "brzina": 7
+      },
+      {
+        "kadar": 0,
+        "x": 170,
+        "y": 28,
+        "brzina": 9
+      },
+      {
+        "kadar": 1,
+        "x": 280,
+        "y": 12,
+        "brzina": 8
+      }
+    ],
+    "predmeti": [
+      {
+        "slika": "kamenica-tamna",
+        "x": 6,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "kamenica-svijetla",
+        "x": 76,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "lampa-dublin",
+        "x": 158,
+        "y": 149,
+        "svjetla": true
+      },
+      {
+        "slika": "kamenica-tamna",
+        "x": 188,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "krojacnica",
+        "x": 266,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "zastava",
+        "x": 384,
+        "y": 149,
+        "animacija": "zastava-vijori"
+      },
+      {
+        "slika": "lampa-dublin",
+        "x": 424,
+        "y": 149,
+        "svjetla": true
+      },
+      {
+        "slika": "kamenica-svijetla",
+        "x": 462,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "keksi",
+        "x": 544,
+        "y": 149
+      },
+      {
+        "slika": "kamenica-tamna",
+        "x": 620,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "jelka",
+        "x": 700,
+        "y": 149,
+        "animacija": "jelka-treperi"
+      },
+      {
+        "slika": "lampa-dublin",
+        "x": 752,
+        "y": 149,
+        "svjetla": true
+      },
+      {
+        "slika": "krava",
+        "x": 788,
+        "y": 151,
+        "animacija": "krava-zvace"
+      },
+      {
+        "slika": "zastava",
+        "x": 880,
+        "y": 149,
+        "animacija": "zastava-vijori"
+      },
+      {
+        "slika": "kiosk-vlak",
+        "x": 924,
+        "y": 149,
+        "svjetla": true
+      },
+      {
+        "slika": "lampa-dublin",
+        "x": 1024,
+        "y": 149,
+        "svjetla": true
+      },
+      {
+        "slika": "bubnjevi",
+        "x": 1072,
+        "y": 151
+      },
+      {
+        "slika": "putokaz-kolodvor",
+        "x": 1134,
+        "y": 150
+      }
+    ],
+    "sat": {
+      "x": 995,
+      "y": 99
+    },
+    "likovi": [
+      {
+        "lik": "murdo",
+        "x": 378
+      },
+      {
+        "lik": "agnes",
+        "x": 1004
+      },
+      {
+        "lik": "angus",
+        "x": 1060
+      }
+    ],
+    "tocke": {
+      "hrana": 576,
+      "posao": 828,
+      "posaoSlika": "krava",
+      "suvenir": 696
+    },
+    "mamaZoveX": 480,
+    "maliAvionX": 640,
+    "sakrijKadRijeseno": [
+      "bubnjevi"
+    ],
+    "jozo": {
+      "x": 960,
+      "y": 85
+    },
+    "dolazak": {
+      "x": 16,
+      "y": 155,
+      "vozilo": "razgled"
+    },
+    "uputa": ""
+  },
+  "manchester": {
+    "naziv": "Manchester",
+    "sirina": 1200,
+    "tlo": 153,
+    "pocetakX": 190,
+    "miniigra": "penali",
+    "kisa": true,
+    "lokve": [
+      [
+        262,
+        74
+      ],
+      [
+        520,
+        84
+      ],
+      [
+        762,
+        62
+      ],
+      [
+        1000,
+        70
+      ]
+    ],
+    "slojevi": [
+      {
+        "slika": "manchester-daleko",
+        "brzina": 0.2
+      },
+      {
+        "slika": "manchester-sredina",
+        "brzina": 0.5
+      },
+      {
+        "slika": "manchester-tlo",
+        "brzina": 1
+      }
+    ],
+    "oblaci": [],
+    "predmeti": [
+      {
+        "slika": "tvornica",
+        "x": 10,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "lampa-dublin",
+        "x": 168,
+        "y": 149,
+        "svjetla": true
+      },
+      {
+        "slika": "niz-kuca",
+        "x": 206,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "lampa-dublin",
+        "x": 334,
+        "y": 149,
+        "svjetla": true
+      },
+      {
+        "slika": "pite",
+        "x": 396,
+        "y": 149
+      },
+      {
+        "slika": "niz-kuca",
+        "x": 482,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "lampa-dublin",
+        "x": 612,
+        "y": 149,
+        "svjetla": true
+      },
+      {
+        "slika": "klub",
+        "x": 686,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "reflektor",
+        "x": 826,
+        "y": 150,
+        "svjetla": true
+      },
+      {
+        "slika": "ograda-igraliste",
+        "x": 868,
+        "y": 150
+      },
+      {
+        "slika": "kolica-crta",
+        "x": 878,
+        "y": 152
+      },
+      {
+        "slika": "dresovi",
+        "x": 984,
+        "y": 150
+      },
+      {
+        "slika": "kombi-kosti",
+        "x": 1072,
+        "y": 154
+      }
+    ],
+    "likovi": [
+      {
+        "lik": "nigel",
+        "x": 838
+      },
+      {
+        "lik": "doris",
+        "x": 956
+      },
+      {
+        "lik": "trevor",
+        "x": 1060
+      }
+    ],
+    "susreti": [
+      {
+        "lik": "navijacica",
+        "x": 372,
+        "odX": 348
+      },
+      {
+        "lik": "cuvar",
+        "x": 672,
+        "odX": 648
+      }
+    ],
+    "tocke": {
+      "hrana": 428,
+      "posao": 892,
+      "posaoSlika": "kolica-crta",
+      "suvenir": 602
+    },
+    "mamaZoveX": 540,
+    "sakrijKadRijeseno": [
+      "dresovi"
+    ],
+    "jozo": {
+      "x": 720,
+      "y": 72
+    },
+    "dolazak": {
+      "x": -64,
+      "y": 153,
+      "vozilo": "vlak"
+    },
+    "uputa": ""
+  },
+  "llanfair": {
+    "naziv": "Llanfair",
+    "sirina": 1200,
+    "tlo": 152,
+    "pocetakX": 172,
+    "miniigra": "ploca",
+    "slojevi": [
+      {
+        "slika": "llanfair-daleko",
+        "brzina": 0.2
+      },
+      {
+        "slika": "llanfair-sredina",
+        "brzina": 0.5
+      },
+      {
+        "slika": "llanfair-tlo",
+        "brzina": 1
+      }
+    ],
+    "oblaci": [
+      {
+        "kadar": 0,
+        "x": 60,
+        "y": 18,
+        "brzina": 3.4
+      },
+      {
+        "kadar": 1,
+        "x": 210,
+        "y": 30,
+        "brzina": 2.8
+      }
+    ],
+    "predmeti": [
+      {
+        "slika": "kucica-wales",
+        "x": 24,
+        "y": 146,
+        "svjetla": true
+      },
+      {
+        "slika": "lampa-dublin",
+        "x": 150,
+        "y": 148,
+        "svjetla": true
+      },
+      {
+        "slika": "kolacici",
+        "x": 196,
+        "y": 148
+      },
+      {
+        "slika": "lampa-dublin",
+        "x": 276,
+        "y": 148,
+        "svjetla": true
+      },
+      {
+        "slika": "ploca-ime",
+        "x": 330,
+        "y": 150
+      },
+      {
+        "slika": "ljestve",
+        "x": 398,
+        "y": 151
+      },
+      {
+        "slika": "lampa-dublin",
+        "x": 618,
+        "y": 148,
+        "svjetla": true
+      },
+      {
+        "slika": "kolodvor-wales",
+        "x": 656,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "razglas",
+        "x": 812,
+        "y": 149,
+        "animacija": "razglas-prica"
+      },
+      {
+        "slika": "klupa",
+        "x": 850,
+        "y": 148
+      },
+      {
+        "slika": "ovca-slovo",
+        "x": 896,
+        "y": 151,
+        "animacija": "ovca-zvace"
+      },
+      {
+        "slika": "ovca-slovo",
+        "x": 944,
+        "y": 149
+      },
+      {
+        "slika": "lampa-dublin",
+        "x": 990,
+        "y": 148,
+        "svjetla": true
+      },
+      {
+        "slika": "kombi-sir",
+        "x": 1062,
+        "y": 153
+      }
+    ],
+    "sat": {
+      "x": 728,
+      "y": 82
+    },
+    "likovi": [
+      {
+        "lik": "emrys",
+        "x": 412,
+        "y": 134
+      },
+      {
+        "lik": "gwen",
+        "x": 802
+      },
+      {
+        "lik": "gareth",
+        "x": 1046
+      }
+    ],
+    "tocke": {
+      "hrana": 228,
+      "posao": 766,
+      "suvenir": 960
+    },
+    "mamaZoveX": 560,
+    "vlakX": 690,
+    "jozo": {
+      "x": 696,
+      "y": 76
+    },
+    "dolazak": {
+      "x": 24,
+      "y": 154,
+      "vozilo": "kosti"
+    },
+    "uputa": ""
+  },
+  "coopers-hill": {
+    "naziv": "Cooper's Hill",
+    "sirina": 1200,
+    "tlo": 153,
+    "pocetakX": 160,
+    "miniigra": "sir",
+    "slojevi": [
+      {
+        "slika": "coopers-daleko",
+        "brzina": 0.2
+      },
+      {
+        "slika": "coopers-sredina",
+        "brzina": 0.5
+      },
+      {
+        "slika": "coopers-tlo",
+        "brzina": 1
+      }
+    ],
+    "oblaci": [
+      {
+        "kadar": 0,
+        "x": 30,
+        "y": 20,
+        "brzina": 2.2
+      },
+      {
+        "kadar": 1,
+        "x": 180,
+        "y": 32,
+        "brzina": 1.6
+      },
+      {
+        "kadar": 0,
+        "x": 270,
+        "y": 14,
+        "brzina": 2
+      }
+    ],
+    "predmeti": [
+      {
+        "slika": "putokaz-coopers",
+        "x": 72,
+        "y": 149
+      },
+      {
+        "slika": "farma",
+        "x": 178,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "sirevi",
+        "x": 318,
+        "y": 150
+      },
+      {
+        "slika": "zastavice",
+        "x": 398,
+        "y": 149
+      },
+      {
+        "slika": "tost",
+        "x": 526,
+        "y": 150
+      },
+      {
+        "slika": "zastavice",
+        "x": 606,
+        "y": 149
+      },
+      {
+        "slika": "klupa-tom",
+        "x": 740,
+        "y": 151
+      },
+      {
+        "slika": "visoka-trava",
+        "x": 822,
+        "y": 151
+      },
+      {
+        "slika": "start",
+        "x": 902,
+        "y": 151
+      },
+      {
+        "slika": "sator-colin",
+        "x": 996,
+        "y": 150
+      },
+      {
+        "slika": "kosara-zavoji",
+        "x": 960,
+        "y": 152
+      },
+      {
+        "slika": "kombi-zavoji",
+        "x": 1088,
+        "y": 154
+      }
+    ],
+    "likovi": [
+      {
+        "lik": "mabel",
+        "x": 306
+      },
+      {
+        "lik": "tom",
+        "x": 762,
+        "y": 149
+      },
+      {
+        "lik": "colin",
+        "x": 1070
+      }
+    ],
+    "tocke": {
+      "hrana": 558,
+      "posao": 974,
+      "posaoSlika": "kosara-zavoji",
+      "suvenir": 354
+    },
+    "mamaZoveX": 470,
+    "maliAvionX": 660,
+    "sakrijKadRijeseno": [
+      "visoka-trava"
+    ],
+    "jozo": {
+      "x": 240,
+      "y": 76
+    },
+    "dolazak": {
+      "x": 20,
+      "y": 155,
+      "vozilo": "sirar"
+    },
+    "uputa": ""
+  },
+  "swindon": {
+    "naziv": "Swindon",
+    "sirina": 1200,
+    "tlo": 153,
+    "pocetakX": 150,
+    "miniigra": "moris",
+    "dolaziUZavojima": true,
+    "slojevi": [
+      {
+        "slika": "swindon-daleko",
+        "brzina": 0.2
+      },
+      {
+        "slika": "swindon-sredina",
+        "brzina": 0.5
+      },
+      {
+        "slika": "swindon-tlo",
+        "brzina": 1
+      }
+    ],
+    "oblaci": [
+      {
+        "kadar": 0,
+        "x": 50,
+        "y": 22,
+        "brzina": 2.4
+      },
+      {
+        "kadar": 1,
+        "x": 190,
+        "y": 14,
+        "brzina": 1.9
+      },
+      {
+        "kadar": 0,
+        "x": 280,
+        "y": 34,
+        "brzina": 2.2
+      }
+    ],
+    "predmeti": [
+      {
+        "slika": "znakovi-lijevo",
+        "x": 172,
+        "y": 149
+      },
+      {
+        "slika": "otok-clive",
+        "x": 226,
+        "y": 150
+      },
+      {
+        "slika": "palica",
+        "x": 386,
+        "y": 151
+      },
+      {
+        "slika": "zivica",
+        "x": 420,
+        "y": 149
+      },
+      {
+        "slika": "sorry-kombi",
+        "x": 500,
+        "y": 153
+      },
+      {
+        "slika": "termosica",
+        "x": 664,
+        "y": 150
+      },
+      {
+        "slika": "znakovi-upitno",
+        "x": 736,
+        "y": 149
+      },
+      {
+        "slika": "zivica",
+        "x": 788,
+        "y": 149
+      },
+      {
+        "slika": "benzinska",
+        "x": 868,
+        "y": 149,
+        "svjetla": true
+      },
+      {
+        "slika": "radionica-penny",
+        "x": 1010,
+        "y": 148,
+        "svjetla": true
+      },
+      {
+        "slika": "moris",
+        "x": 1112,
+        "y": 153
+      }
+    ],
+    "likovi": [
+      {
+        "lik": "clive",
+        "x": 336,
+        "y": 147
+      },
+      {
+        "lik": "sorry",
+        "x": 624
+      },
+      {
+        "lik": "penny",
+        "x": 1096
+      }
+    ],
+    "tocke": {
+      "hrana": 694,
+      "posao": 396,
+      "posaoSlika": "palica",
+      "suvenir": 824
+    },
+    "mamaZoveX": 760,
+    "jozo": {
+      "x": 936,
+      "y": 66
+    },
+    "dolazak": {
+      "x": 18,
+      "y": 155,
+      "vozilo": "zavoji"
+    },
+    "uputa": "",
+    "kamen": {
+      "x": 298,
+      "y": 146
+    }
+  },
+  "london": {
+    "naziv": "London",
+    "sirina": 1200,
+    "tlo": 153,
+    "pocetakX": 178,
+    "miniigra": "kolo",
+    "svijetloTlo": true,
+    "slojevi": [
+      {
+        "slika": "london-daleko",
+        "brzina": 0.2
+      },
+      {
+        "slika": "london-sredina",
+        "brzina": 0.5
+      },
+      {
+        "slika": "london-tlo",
+        "brzina": 1
+      }
+    ],
+    "oblaci": [
+      {
+        "kadar": 0,
+        "x": 60,
+        "y": 20,
+        "brzina": 2.1
+      },
+      {
+        "kadar": 1,
+        "x": 200,
+        "y": 30,
+        "brzina": 1.7
+      }
+    ],
+    "predmeti": [
+      {
+        "slika": "zivica-probijena",
+        "x": 4,
+        "y": 149
+      },
+      {
+        "slika": "grm-kokos",
+        "x": 238,
+        "y": 149
+      },
+      {
+        "slika": "sendvici",
+        "x": 296,
+        "y": 150
+      },
+      {
+        "slika": "palaca-london",
+        "x": 382,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "kraljica-balkon",
+        "x": 533,
+        "y": 73
+      },
+      {
+        "slika": "strazarnica",
+        "x": 470,
+        "y": 148
+      },
+      {
+        "slika": "kokosinjac-dvor",
+        "x": 608,
+        "y": 150
+      },
+      {
+        "slika": "henrietta",
+        "x": 664,
+        "y": 151,
+        "animacija": "henrietta-gleda"
+      },
+      {
+        "slika": "dvorana",
+        "x": 704,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "stol-zlicice",
+        "x": 756,
+        "y": 151
+      },
+      {
+        "slika": "cembalo-dvor",
+        "x": 850,
+        "y": 151
+      },
+      {
+        "slika": "prijestolje",
+        "x": 1130,
+        "y": 151
+      }
+    ],
+    "likovi": [
+      {
+        "lik": "sorry",
+        "x": 214
+      },
+      {
+        "lik": "graham",
+        "x": 518
+      },
+      {
+        "lik": "percival",
+        "x": 996
+      },
+      {
+        "lik": "kraljica",
+        "x": 1118,
+        "tekKadRijeseno": true
+      }
+    ],
+    "tocke": {
+      "hrana": 326,
+      "posao": 790,
+      "posaoSlika": "stol-zlicice",
+      "suvenir": 906
+    },
+    "mamaZoveX": 384,
+    "maliAvionX": 566,
+    "sakrijKadRijeseno": [
+      "kraljica-balkon"
+    ],
+    "jozo": {
+      "x": 646,
+      "y": 151
+    },
+    "dolazak": {
+      "x": 44,
+      "y": 154,
+      "vozilo": "moris",
+      "uleti": true
+    },
+    "uputa": ""
+  },
+  "aerodrom": {
+    "naziv": "Aerodrom",
+    "sirina": 1360,
+    "tlo": 156,
+    "pocetakX": 226,
+    "miniigra": "trake",
+    "svijetloTlo": true,
+    "slojevi": [
+      {
+        "slika": "terminal-daleko",
+        "brzina": 0.2
+      },
+      {
+        "slika": "terminal-sredina",
+        "brzina": 0.45
+      },
+      {
+        "slika": "terminal-tlo",
+        "brzina": 1
+      }
+    ],
+    "oblaci": [
+      {
+        "kadar": 0,
+        "x": 40,
+        "y": 24,
+        "brzina": 1.8
+      },
+      {
+        "kadar": 1,
+        "x": 220,
+        "y": 34,
+        "brzina": 1.4
+      }
+    ],
+    "predmeti": [
+      {
+        "slika": "terminal",
+        "x": 256,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "ploca-letova",
+        "x": 386,
+        "y": 124
+      },
+      {
+        "slika": "jelka-aerodrom",
+        "x": 536,
+        "y": 150,
+        "animacija": "jelka-aerodrom-treperi"
+      },
+      {
+        "slika": "red-ljudi",
+        "x": 616,
+        "y": 154
+      },
+      {
+        "slika": "novine-klupa",
+        "x": 768,
+        "y": 152
+      },
+      {
+        "slika": "sendvic-popust",
+        "x": 838,
+        "y": 152
+      },
+      {
+        "slika": "kolica-winston",
+        "x": 936,
+        "y": 153
+      },
+      {
+        "slika": "kolica-red",
+        "x": 996,
+        "y": 153
+      },
+      {
+        "slika": "izgubljeno",
+        "x": 1070,
+        "y": 151
+      },
+      {
+        "slika": "kontrola",
+        "x": 1196,
+        "y": 153
+      }
+    ],
+    "izlaz": {
+      "x": 491,
+      "y": 87
+    },
+    "likovi": [
+      {
+        "lik": "winston",
+        "x": 926
+      },
+      {
+        "lik": "beverly",
+        "x": 1182
+      }
+    ],
+    "tocke": {
+      "hrana": 870,
+      "posao": 1022,
+      "posaoSlika": "kolica-red",
+      "suvenir": 1112
+    },
+    "najave": [
+      470,
+      956
+    ],
+    "mateZoveX": 728,
+    "kulenOdeKadRijeseno": true,
+    "jozo": {
+      "x": 1156,
+      "y": 155
+    },
+    "dolazak": {
+      "x": 6,
+      "y": 156,
+      "vozilo": "kocija",
+      "natraske": true
+    },
+    "uputa": ""
+  }
+}

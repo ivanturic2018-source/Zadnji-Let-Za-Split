@@ -1,0 +1,158 @@
+{
+  "uvod": [
+    { "tko": "hamish", "tekst": "Edinburgh! Desno vidite dvorac. Lijevo ga ne vidite, jer je desno." },
+    { "tko": "mate", "tekst": "Hvala, Hamish. Ne osjećam uši, ali hvala." },
+    { "tko": "hamish", "tekst": "To je zimska inačica razgleda. Za jug imate samo noćni vlak, kondukterka Agnes je na kraju ulice." },
+    { "tko": "hamish", "tekst": "I čuvajte se vjetra. Ovdje je domaći, a svi ostali su u gostima." }
+  ],
+  "maliAvion": [
+    { "tko": "mate", "tekst": "Opet neki mali avion! Skoro je skinuo zastavu s dvorca." },
+    { "tko": null, "tekst": "(Pilot maše objema rukama. Avion se na to malo naljuti.)" },
+    { "tko": "mate", "tekst": "U Belfastu isto tako mašu. Mora da je to neki britanski običaj." },
+    { "tko": null, "slika": "portret-jozo", "naslov": "Jozo", "tekst": "(Jozo je zatvorio oči. Ne može to više gledati.)" }
+  ],
+  "mama": {
+    "citav": [
+      { "tko": "mate", "tekst": "U Edinburghu, mama. Jesam. Čitav je, i ovdje ga pozdravljaju kapom." },
+      { "tko": null, "zvuk": "grgljanje", "tekst": "(Iza mamina glasa nešto ogromno zagrgolji u vodi.)" },
+      { "tko": "mate", "tekst": "Mama, što je to bilo?" },
+      { "tko": "mama", "tekst": "To je perilica." },
+      { "tko": "mate", "tekst": "Zvuči kao da je pojela nekoga." },
+      { "tko": "mama", "tekst": "Samo sendvič. Pristojna je, zahvalila je. Obuci duge gaće, vjetar je!" }
+    ],
+    "nacet": [
+      { "tko": "mate", "tekst": "U Edinburghu, mama. Jesam. Kulen je... u dobrom društvu." },
+      { "tko": "mama", "tekst": "Znam ja to društvo. To društvo ima nož i dasku." },
+      { "tko": null, "zvuk": "grgljanje", "tekst": "(Iza mamina glasa nešto ogromno zagrgolji u vodi.)" },
+      { "tko": "mate", "tekst": "Mama, što je to bilo?" },
+      { "tko": "mama", "tekst": "To je perilica. Na programu za osjetljivo. Obuci duge gaće, vjetar je!" }
+    ]
+  },
+  "tocke": {
+    "hrana": {
+      "uputa": "Pojedi kekse s maslacem",
+      "prizor": "Keks se topi u ustima.\nMaslac se topi u rukavu.",
+      "poslije": []
+    },
+    "posao": {
+      "uputa": "Počešljaj čupavu kravu",
+      "prizor": "Krava prvi put vidi od 2016.\nGrad joj se sviđa. Prije ga je zamišljala veći.",
+      "poslije": [
+        { "tko": "murdo", "tekst": "Prekrasna razdjeljina! Od ovoga što je ostalo na češlju šijem šal. Evo ti deset funti." },
+        { "tko": "murdo", "tekst": "Bit će točno metar dug. Možda tri. Vidjet ćemo." }
+      ]
+    },
+    "suvenir": {
+      "uputa": "Nešto se sjaji ispod jelke",
+      "poslije": [
+        {
+          "tko": null,
+          "slika": "suvenir-edinburgh",
+          "naslov": "Suvenir: komadić tartana klana MacKulen",
+          "tekst": "Crvena je za papriku, zelena za borove, a žuta za medalju. Klan je star pola sata, ali se već pravi da je oduvijek."
+        }
+      ]
+    }
+  },
+  "polazak": {
+    "zaglavlje": "Krećeš? Do kolodvora se ide samo uzbrdo.",
+    "kreni": "Obuci kilt i kreni uzbrdo",
+    "scena": [
+      { "tko": "angus", "tekst": "U vagon klana ulazi se u kiltu. Takav je red od 1604." },
+      { "tko": "murdo", "tekst": "Odmjerio sam te okom. Struk ti je metar i devedeset, a visina trideset osam." },
+      { "tko": "mate", "tekst": "Mislim da ste to zamijenili." },
+      { "tko": "murdo", "tekst": "Zato kilt i ima kopču. Kad se zastave dignu, stani i drži ga. Vjetar ovdje nema odgoja." },
+      { "tko": "mate", "tekst": "Dobro da mi je mama spakirala duge gaće." },
+      { "tko": null, "slika": "portret-jozo", "naslov": "Jozo", "tekst": "(Gaće su na kockice. Jozo se već sad pravi da ne poznaje Matu.)" }
+    ]
+  },
+  "likovi": {
+    "murdo": {
+      "uputa": "Razgovaraj s krojačem Murdom",
+      "prvi": [
+        { "tko": "murdo", "tekst": "Ne miči se! Mjerim te okom. Ramena: dva i pol metra. Ruke: jedna." },
+        { "tko": "mate", "tekst": "Imam dvije ruke." },
+        { "tko": "murdo", "tekst": "Druga ti je bila iza leđa. Zato metar i ne koristim, on samo zbunjuje." },
+        { "tko": "mate", "tekst": "Je li vam ikad nešto pristajalo iz prve?" },
+        { "tko": "murdo", "tekst": "Jednom. Naručio je čovjek kaput, a šator mu je baš trebao." },
+        { "tko": "murdo", "tekst": "Čekaj, taj kulen s medaljom! Njega bih odjenuo besplatno. Tako čista linija. Za tebe imam čaj, veliku šalicu." }
+      ],
+      "poslije": [
+        { "tko": "murdo", "tekst": "Narastao si otkad sam te zadnji put izmjerio. Ili je to bila lampa." }
+      ]
+    },
+    "agnes": {
+      "uputa": "Razgovaraj s kondukterkom Agnes",
+      "prvi": [
+        { "tko": "mate", "tekst": "Dobra večer. Jednu kartu za vlak prema jugu, molim." },
+        { "tko": "agnes", "tekst": "Vlak je pun. Slobodno je samo u vagonu klana, a tamo sjedi klan. Prezime?" },
+        { "tko": "mate", "tekst": "Moje? Ja nisam..." },
+        { "tko": "agnes", "tekst": "Nemate klan? Gospodine, ovdje i moja mačka ima klan." },
+        { "tko": "agnes", "tekst": "Razgovarajte s poglavicom Angusom. Ako vas on primi, primam vas i ja. Red je red, a red ide do vrata." },
+        { "tko": null, "slika": "portret-jozo", "naslov": "Jozo", "tekst": "(Agnes je pogledala Jozinu putovnicu i salutirala. Njemu karta ne treba.)" }
+      ],
+      "poslije": [
+        { "tko": "agnes", "tekst": "Vlak kreće točno. Prošli je put krenuo toliko točno da nitko nije stigao ući." }
+      ]
+    },
+    "angus": {
+      "uputa": "Razgovaraj s poglavicom Angusom",
+      "prvi": [
+        { "tko": "angus", "tekst": "Stani, putniče! Ja sam Angus, poglavica klana i predsjednik kućnog savjeta. Iz kojeg si ti klana?" },
+        { "tko": "mate", "tekst": "Iz Splita." },
+        { "tko": "angus", "tekst": "Tih ne znam. Jesu li gorštaci?" },
+        { "tko": "mate", "tekst": "Kad nestane parkinga, jesu." },
+        { "tko": "angus", "tekst": "U naš vagon ne može bilo tko. Putujemo na natjecanje u tihom sviranju. Nas je četrdeset i svi imamo gajde." },
+        { "tko": "angus", "tekst": "Ali može se. Osvoji nas nečim, ili nam odnesi bubnjeve na dvorac, ili unajmi kilt kod Murda pa se umiješaj." }
+      ],
+      "podsjetnik": [
+        { "tko": "angus", "tekst": "Još si bez klana? Na ovom vjetru to nije zdravo." }
+      ],
+      "izbor": {
+        "zaglavlje": "U svakom slučaju prođe {osnovno}. Uz to:",
+        "A": {
+          "natpis": "Ponudi klanu kulen",
+          "prizor": "Angus je zagrizao i zašutio.\nZatim je zasvirao. Zatim je osnovao klan.",
+          "poslije": [
+            { "tko": "angus", "tekst": "Ovo je hrana predaka! Ne mojih, ali nečijih sigurno! Proglašavam klan MacKulen!" },
+            { "tko": "agnes", "tekst": "Prezime?" },
+            { "tko": "mate", "tekst": "MacKulen." },
+            { "tko": "agnes", "tekst": "Od onih splitskih? Izvolite, vagon tri." },
+            { "tko": "angus", "tekst": "Javi mi se kad krećemo na kolodvor. Poglavica ide zadnji, zbog dojma." }
+          ]
+        },
+        "B": {
+          "natpis": "Odnesi bubnjeve na dvorac",
+          "prizor": "Dvjesto stuba, tri bubnja i jedan Mate.\nNa vrhu su rekli da vježbaju dolje.",
+          "poslije": [
+            { "tko": "mate", "tekst": "Gore piše da je proba u podnožju." },
+            { "tko": "angus", "tekst": "Je, ali sad znamo da si vrijedan. Tko nosi naše bubnjeve, taj je naš. Od danas si MacKulen!" },
+            { "tko": "agnes", "tekst": "MacKulen? Od onih splitskih? Izvolite, vagon tri." },
+            { "tko": "angus", "tekst": "Javi mi se kad krećemo na kolodvor. I ponesi bubnjeve, kad si već u formi." }
+          ]
+        },
+        "C": {
+          "natpis": "Unajmi kilt kod Murda",
+          "prizor": "Prvi kilt bio je prevelik.\nU drugom su već stajala dva čovjeka.",
+          "poslije": [
+            { "tko": "murdo", "tekst": "Osam funti, i kopča je uključena. Stoji ti kao saliven. U tuđi kalup, ali saliven." },
+            { "tko": "agnes", "tekst": "Prezime?" },
+            { "tko": "mate", "tekst": "MacKulen." },
+            { "tko": "agnes", "tekst": "Od onih splitskih? Izvolite, vagon tri." },
+            { "tko": "angus", "tekst": "Ne znam tko si, ali u tom kiltu si naš. Javi mi se kad krećemo na kolodvor." }
+          ]
+        },
+        "odustani": {
+          "natpis": "Još ću razmisliti",
+          "poslije": [
+            { "tko": "angus", "tekst": "Razmisli. Klan se ne bira svaki dan. Mi biramo utorkom." }
+          ]
+        }
+      },
+      "rijeseno": [
+        { "tko": "angus", "tekst": "MacKulene! Gajde su spremne, a susjedi su otputovali. Idemo na kolodvor?" }
+      ],
+      "obavijest": "Angus čeka na polazak.\nJavi mu se kad želiš na kolodvor."
+    }
+  }
+}

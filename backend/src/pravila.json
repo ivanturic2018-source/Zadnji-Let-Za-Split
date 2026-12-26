@@ -1,0 +1,72 @@
+{
+  "rok": 1880,
+  "bodovi": {
+    "postotakKulena": 10,
+    "minutaRanije": 2,
+    "najviseMinuta": 300,
+    "suvenir": 50,
+    "mamaPoziv": 25,
+    "odlicnaMiniIgra": 50
+  },
+  "nadimak": {
+    "od": 2,
+    "do": 15
+  },
+  "komentar": {
+    "od": 2,
+    "do": 200
+  },
+  "granice": {
+    "minute": {
+      "od": 1510,
+      "do": 10000
+    },
+    "kulen": {
+      "od": 0,
+      "do": 100
+    },
+    "suveniri": {
+      "od": 0,
+      "do": 10
+    },
+    "mamaPozivi": {
+      "od": 0,
+      "do": 9
+    },
+    "odlicneMiniIgre": {
+      "od": 0,
+      "do": 10
+    }
+  },
+  "slanje": {
+    "najvise": 10,
+    "uSekundi": 60
+  },
+  "naLjestvici": 10,
+  "najviseNaPopisu": 100,
+  "mjesta": [
+    "dublin",
+    "belfast",
+    "loch-ness",
+    "edinburgh",
+    "manchester",
+    "llanfair",
+    "coopers-hill",
+    "swindon",
+    "london",
+    "aerodrom"
+  ],
+  "nacini": [
+    "A",
+    "B",
+    "C"
+  ],
+  "ocjene": [
+    "odlicno",
+    "prolaz",
+    "lose"
+  ],
+  "bezMaminaPoziva": [
+    "aerodrom"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "naslov": "Suveniri i završeci",
+  "suveniri": "Suveniri: {broj} od {ukupno}",
+  "zavrseci": "Završeci: {broj} od {ukupno}",
+  "natrag": {
+    "natpis": "Natrag",
+    "naslov": "Natrag u izbornik",
+    "tekst": "Sve što je u vitrini ostaje i nakon nove igre. Mama ništa ne baca."
+  },
+  "praznaPolica": {
+    "naslov": "Prazna polica: {mjesto}",
+    "tekst": "Mama je već stavila milje. Idući put pogledaj svjetluca li što po rubovima mjesta."
+  },
+  "skriveno": {
+    "naslov": "??? Skriveno mjesto",
+    "tekst": "Na ovoj polici stoji prazan milje. Mama tvrdi da ga nije ona stavila, a na poleđini piše: do petka."
+  },
+  "prazanOkvir": {
+    "naslov": "Prazan okvir"
+  },
+  "spirala": {
+    "mjesto": "loch-ness",
+    "tekst": "Na dnu sitno piše: \"Vratiti majstoru.\" Kad ga se odloži pokraj karte Swindona, kamen se malo ugrije."
+  }
+}

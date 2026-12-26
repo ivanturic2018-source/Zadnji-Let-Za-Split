@@ -1,0 +1,1232 @@
+{
+  "zavrseci": [
+    {
+      "id": "legenda",
+      "naziv": "Legenda",
+      "trag": "Tajni završetak. Mama zna kako se do njega dolazi, ali čeka da joj se javiš.",
+      "uvjet": {
+        "naVrijeme": true,
+        "kulen": 80,
+        "suvenira": 10,
+        "mamaPoziva": 9
+      },
+      "pozornica": {
+        "svjetlo": "svecano", "vrata": { "x": 152, "y": 164 },
+        "sat": "24.12. 23:50",
+        "slojevi": [
+          "nebo-noc",
+          "more-daleko",
+          "split-sredina",
+          "split-tlo"
+        ],
+        "predmeti": [
+          {
+            "slika": "palma",
+            "x": 6,
+            "y": 149
+          },
+          {
+            "slika": "palma",
+            "x": 262,
+            "y": 149
+          },
+          {
+            "slika": "stol-riva",
+            "x": 129,
+            "y": 162
+          },
+          {
+            "slika": "zvono-kulen",
+            "x": 137,
+            "y": 145,
+            "kadar": "kulen",
+            "dubina": 163
+          }
+        ],
+        "ispred": [
+          {
+            "slika": "nessie",
+            "x": 6,
+            "y": 186,
+            "kadar": 3,
+            "skriveno": true
+          }
+        ],
+        "mate": {
+          "x": 116,
+          "y": 159
+        },
+        "jozo": {
+          "x": 187,
+          "y": 143,
+          "lijevo": true,
+          "dubina": 164
+        },
+        "bezKulena": true,
+        "svi": true,
+        "glumci": [
+          {
+            "lik": "kraljica",
+            "x": 96,
+            "y": 159
+          },
+          {
+            "lik": "mama",
+            "x": 76,
+            "y": 159
+          },
+          {
+            "lik": "kata",
+            "x": 204,
+            "y": 159,
+            "lijevo": true
+          },
+          {
+            "lik": "ana",
+            "x": 224,
+            "y": 159,
+            "lijevo": true
+          },
+          {
+            "lik": "duje",
+            "x": 243,
+            "y": 159,
+            "lijevo": true
+          }
+        ]
+      },
+      "dijelovi": [
+        {
+          "redci": [
+            {
+              "tko": null,
+              "tekst": "Nasred Rive stoji jedan stol. Oko njega stoji cijeli Split i pola jednog velikog otoka."
+            },
+            {
+              "tko": "kraljica",
+              "tekst": "Stigli smo svi! Do mora kočijom, a dalje nas je prevezao onaj koji stalno maše."
+            },
+            {
+              "tko": "sorry",
+              "tekst": "Sorry! Stojim li kome na pogledu? Stojim. Svima."
+            },
+            {
+              "tko": "kata",
+              "tekst": "Tko kihne na njega, vraćam ga u Vukovar!"
+            },
+            {
+              "tko": "mama",
+              "tekst": "I javio se svih devet puta. DEVET! Neka to netko zapiše!"
+            },
+            {
+              "tko": "percival",
+              "tekst": "Zapisano je, gospođo. Zlatnom tintom."
+            }
+          ]
+        },
+        {
+          "odbrojavanje": true,
+          "redci": [
+            {
+              "tko": null,
+              "tekst": "Badnjak je, pa se posti. Kulen do ponoći nitko ne dira. Cijela Riva gleda na sat."
+            }
+          ]
+        },
+        {
+          "slavlje": true,
+          "redci": [
+            {
+              "tko": "kata",
+              "tekst": "Mate, reži ti. Ti si ga i donio."
+            },
+            {
+              "tko": "mate",
+              "tekst": "Ja? Karta je glasila na njega."
+            },
+            {
+              "tko": null,
+              "zvuk": "navijanje",
+              "tekst": "(Prvi rez. Tišina. A onda cijela Riva u isti glas: \"Mmmm.\")"
+            }
+          ]
+        },
+        {
+          "pokazi": [
+            "nessie"
+          ],
+          "redci": [
+            {
+              "tko": "fiona",
+              "tekst": "Vidim je! U moru, odmah do vas! NESSIE! Napokon gledam na pravu stranu!"
+            },
+            {
+              "tko": null,
+              "slika": "portret-jozo",
+              "naslov": "Jozo",
+              "tekst": "(Jozo stoji na rubu stola. Lady Henrietta mu popravi vizir. Cijela Riva pristojno pogleda u stranu.)"
+            }
+          ]
+        }
+      ],
+      "kartica": "Kriške su bile tanke, a priča je svake godine deblja.\nČak je i mama jela."
+    },
+    {
+      "id": "prvak",
+      "naziv": "Prvak na stolu",
+      "trag": "Stigni na vrijeme i donesi većinu kulena.",
+      "uvjet": {
+        "naVrijeme": true,
+        "kulen": 60
+      },
+      "pozornica": {
+        "sat": "24.12. 23:40",
+        "slojevi": [
+          "blagovaonica"
+        ],
+        "predmeti": [
+          {
+            "slika": "okvir-spage",
+            "x": 56,
+            "y": 112,
+            "kadar": 0
+          }
+        ],
+        "ispred": [
+          {
+            "slika": "stol-badnjak",
+            "x": 26,
+            "y": 180
+          },
+          {
+            "slika": "zvono-kulen",
+            "x": 137,
+            "y": 156,
+            "kadar": "kulen"
+          }
+        ],
+        "mate": {
+          "x": 122,
+          "y": 153
+        },
+        "jozo": {
+          "x": 304,
+          "y": 174,
+          "lijevo": true
+        },
+        "bezKulena": true,
+        "glumci": [
+          {
+            "lik": "toni",
+            "x": 62,
+            "y": 153
+          },
+          {
+            "lik": "mama",
+            "x": 98,
+            "y": 153
+          },
+          {
+            "lik": "kata",
+            "x": 198,
+            "y": 153,
+            "lijevo": true
+          },
+          {
+            "lik": "ana",
+            "x": 222,
+            "y": 153,
+            "lijevo": true
+          },
+          {
+            "lik": "duje",
+            "x": 248,
+            "y": 153,
+            "lijevo": true
+          }
+        ]
+      },
+      "dijelovi": [
+        {
+          "redci": [
+            {
+              "tko": null,
+              "tekst": "Badnjak je. Na stolu je bakalar. Nasred stola, pod staklenim zvonom, stoji prvak svijeta."
+            },
+            {
+              "tko": "kata",
+              "tekst": "Ne plačem ja. To je od luka."
+            },
+            {
+              "tko": "mate",
+              "tekst": "Teta Kata, danas nema luka."
+            },
+            {
+              "tko": "kata",
+              "tekst": "Onda od pomisli na luk."
+            },
+            {
+              "tko": "duje",
+              "tekst": "Smijemo li ga barem pomirisati?"
+            },
+            {
+              "tko": "mama",
+              "tekst": "Do ponoći se posti. Gledati smiješ. Ali ne tako."
+            }
+          ]
+        },
+        {
+          "slavlje": true,
+          "redci": [
+            {
+              "tko": null,
+              "tekst": "(Cijela obitelj jede bakalar i gleda u kulen. Kulen gleda u daljinu.)"
+            },
+            {
+              "tko": "toni",
+              "tekst": "Vidi kako stoji! Ko da je on nas pozva na večeru!"
+            },
+            {
+              "tko": "ana",
+              "tekst": "Donio si ga, Mate. Opet. Idući put bi ga mogao samo poslati."
+            },
+            {
+              "tko": null,
+              "tekst": "(U ponoć je zvono podignuto. Iz tri susjedna stana čulo se: \"Napokon!\")"
+            }
+          ]
+        }
+      ],
+      "kartica": "Bakalar je, kažu, bio odličan.\nNitko se ne sjeća ničega o bakalaru."
+    },
+    {
+      "id": "sin",
+      "naziv": "Dobar sin",
+      "trag": "Stigni na vrijeme. Dio kulena smije ostati putem.",
+      "uvjet": {
+        "naVrijeme": true,
+        "kulen": 20
+      },
+      "pozornica": {
+        "sat": "24.12. 23:40",
+        "slojevi": [
+          "blagovaonica"
+        ],
+        "predmeti": [
+          {
+            "slika": "okvir-spage",
+            "x": 56,
+            "y": 112,
+            "kadar": 0
+          }
+        ],
+        "ispred": [
+          {
+            "slika": "stol-badnjak",
+            "x": 26,
+            "y": 180
+          },
+          {
+            "slika": "zvono-kulen",
+            "x": 137,
+            "y": 156,
+            "kadar": "kulen"
+          }
+        ],
+        "mate": {
+          "x": 122,
+          "y": 153
+        },
+        "jozo": {
+          "x": 304,
+          "y": 174,
+          "lijevo": true
+        },
+        "bezKulena": true,
+        "glumci": [
+          {
+            "lik": "toni",
+            "x": 62,
+            "y": 153
+          },
+          {
+            "lik": "mama",
+            "x": 98,
+            "y": 153
+          },
+          {
+            "lik": "kata",
+            "x": 198,
+            "y": 153,
+            "lijevo": true
+          },
+          {
+            "lik": "ana",
+            "x": 222,
+            "y": 153,
+            "lijevo": true
+          },
+          {
+            "lik": "duje",
+            "x": 248,
+            "y": 153,
+            "lijevo": true
+          }
+        ]
+      },
+      "dijelovi": [
+        {
+          "redci": [
+            {
+              "tko": "kata",
+              "tekst": "Bio je veći."
+            },
+            {
+              "tko": "mate",
+              "tekst": "Putovanja mijenjaju."
+            },
+            {
+              "tko": "kata",
+              "tekst": "I mene su. Išla sam jednom u Osijek."
+            },
+            {
+              "tko": "mama",
+              "tekst": "Nahranio je gladne i stigao na vrijeme. Jednu od te dvije stvari razumijem."
+            },
+            {
+              "tko": "duje",
+              "tekst": "Ako ga narežemo dovoljno tanko, vidjet će se kroz njega. To je sad moderno."
+            }
+          ]
+        },
+        {
+          "slavlje": true,
+          "redci": [
+            {
+              "tko": "ana",
+              "tekst": "Važno je da si ti tu. I da je on tu. U nekom obliku."
+            },
+            {
+              "tko": null,
+              "tekst": "(Teta Kata zagrli Matu. Zatim izvaže kulen. Zatim opet zagrli Matu, malo kraće.)"
+            },
+            {
+              "tko": "mama",
+              "tekst": "Sjedi, bakalar se hladi! Kulen se do ponoći samo gleda."
+            }
+          ]
+        }
+      ],
+      "kartica": "Kulen je vidio svijet.\nSvijet je vidio kulen i uzeo repete."
+    },
+    {
+      "id": "medalja",
+      "naziv": "Čuvar medalje",
+      "trag": "Stigni na vrijeme, ali prije toga nahrani pola otoka.",
+      "uvjet": {
+        "naVrijeme": true,
+        "kulen": 0
+      },
+      "pozornica": {
+        "sat": "24.12. 23:40",
+        "slojevi": [
+          "blagovaonica"
+        ],
+        "predmeti": [
+          {
+            "slika": "okvir-spage",
+            "x": 56,
+            "y": 112,
+            "kadar": 0
+          },
+          {
+            "slika": "okvir-spage",
+            "x": 90,
+            "y": 112,
+            "kadar": 1,
+            "skriveno": true
+          }
+        ],
+        "ispred": [
+          {
+            "slika": "stol-badnjak",
+            "x": 26,
+            "y": 180
+          },
+          {
+            "slika": "zvono-kulen",
+            "x": 137,
+            "y": 156,
+            "kadar": "kulen"
+          }
+        ],
+        "mate": {
+          "x": 122,
+          "y": 153
+        },
+        "jozo": {
+          "x": 304,
+          "y": 174,
+          "lijevo": true
+        },
+        "bezKulena": true,
+        "glumci": [
+          {
+            "lik": "toni",
+            "x": 62,
+            "y": 153
+          },
+          {
+            "lik": "mama",
+            "x": 98,
+            "y": 153
+          },
+          {
+            "lik": "kata",
+            "x": 198,
+            "y": 153,
+            "lijevo": true
+          },
+          {
+            "lik": "ana",
+            "x": 222,
+            "y": 153,
+            "lijevo": true
+          },
+          {
+            "lik": "duje",
+            "x": 248,
+            "y": 153,
+            "lijevo": true
+          }
+        ]
+      },
+      "dijelovi": [
+        {
+          "redci": [
+            {
+              "tko": null,
+              "tekst": "Mate svečano preda medalju. I špagu."
+            },
+            {
+              "tko": "kata",
+              "tekst": "A ono između?"
+            },
+            {
+              "tko": "mate",
+              "tekst": "Između Dublina i Londona, teta Kata. Pravedno raspoređeno."
+            },
+            {
+              "tko": "kata",
+              "tekst": "Teška je ova medalja."
+            },
+            {
+              "tko": "mate",
+              "tekst": "Zlatna je."
+            },
+            {
+              "tko": "kata",
+              "tekst": "Nije to od zlata. To je od savjesti."
+            },
+            {
+              "tko": "duje",
+              "tekst": "Špaga je lijepo očuvana, to joj se mora priznati."
+            }
+          ]
+        },
+        {
+          "pokazi": [
+            "okvir-spage"
+          ],
+          "redci": [
+            {
+              "tko": "mama",
+              "tekst": "Idemo je uokviriti. Eno mjesta, pokraj one sa svadbe."
+            },
+            {
+              "tko": null,
+              "slika": "portret-jozo",
+              "naslov": "Jozo",
+              "tekst": "(Jozo dugo gleda obje špage. Prva je, po njemu, imala više duše.)"
+            },
+            {
+              "tko": "kata",
+              "tekst": "Dobro. Sutra počinjem treći. I ovaj put ga šaljem poštom."
+            }
+          ]
+        }
+      ],
+      "kartica": "Dvije špage u dva okvira.\nTo više nije nesreća, to je zbirka."
+    },
+    {
+      "id": "badnjak",
+      "naziv": "Badnjak na izlazu 99",
+      "trag": "Zakasni na let, ali s kulenom u ruksaku.",
+      "uvjet": {
+        "naVrijeme": false,
+        "kulen": 20
+      },
+      "pozornica": {
+        "glazba": "aerodrom",
+        "vani": "noc",
+        "slojevi": [
+          "nebo-noc",
+          "aerodrom-daleko",
+          "aerodrom-pista",
+          "izlaz-99"
+        ],
+        "predmeti": [],
+        "ispred": [
+          {
+            "slika": "stol-izlaz",
+            "x": 42,
+            "y": 182,
+            "skriveno": true
+          },
+          {
+            "slika": "prvak",
+            "x": 189,
+            "y": 163,
+            "kadar": "kulen",
+            "skriveno": true
+          }
+        ],
+        "mate": {
+          "x": 150,
+          "y": 158
+        },
+        "jozo": {
+          "x": 178,
+          "y": 158,
+          "lijevo": true
+        },
+        "bezKulena": true,
+        "glumci": [
+          {
+            "lik": "winston",
+            "x": 82,
+            "y": 158
+          },
+          {
+            "lik": "beverly",
+            "x": 236,
+            "y": 158,
+            "lijevo": true
+          },
+          {
+            "lik": "gospodin",
+            "x": 258,
+            "y": 158,
+            "lijevo": true
+          },
+          {
+            "lik": "prolaznica",
+            "x": 58,
+            "y": 158
+          },
+          {
+            "lik": "mama",
+            "x": -20,
+            "y": 158
+          }
+        ]
+      },
+      "dijelovi": [
+        {
+          "pokazi": [
+            "stol-izlaz"
+          ],
+          "redci": [
+            {
+              "tko": "mama",
+              "tekst": "Dobro. Ako nećemo mi na Badnjak, Badnjak će k nama."
+            },
+            {
+              "tko": null,
+              "tekst": "(Iz torbe izvadi stolnjak. Zatim bakalar. Zatim još jednu torbu.)"
+            },
+            {
+              "tko": "winston",
+              "tekst": "Donio sam svijeće. Velike su zabranjene, pa sam donio samo male."
+            },
+            {
+              "tko": "beverly",
+              "tekst": "Bakalar je prošao kontrolu. Dvaput. Drugi put samo zbog mirisa."
+            }
+          ]
+        },
+        {
+          "pokazi": [
+            "prvak"
+          ],
+          "redci": [
+            {
+              "tko": "mama",
+              "tekst": "Kulen ide u sredinu, da ga svi vide. Do ponoći ga nitko ne dira. Ni laboratorij!"
+            }
+          ]
+        },
+        {
+          "slavlje": true,
+          "redci": [
+            {
+              "tko": "razglas",
+              "zvuk": "zvono",
+              "tekst": "Izlaz 99. Zadnji poziv za večeru. Ponavljam, zadnji poziv za večeru."
+            },
+            {
+              "tko": "mate",
+              "tekst": "Mama, ovo je najbolja ponoćna večera u povijesti aerodroma."
+            },
+            {
+              "tko": "mama",
+              "tekst": "Samo aerodroma?"
+            }
+          ]
+        }
+      ],
+      "kartica": "Let si propustio, ali večeru nisi.\nRed za repete bio je dugačak i vrlo pristojan."
+    },
+    {
+      "id": "smjena",
+      "naziv": "Noćna smjena",
+      "trag": "Zakasni i stigni praznih ruku. Ruke će trebati.",
+      "uvjet": {
+        "naVrijeme": false,
+        "kulen": 0
+      },
+      "pozornica": {
+        "glazba": "aerodrom",
+        "vani": "noc",
+        "slojevi": [
+          "nebo-noc",
+          "aerodrom-daleko",
+          "aerodrom-pista",
+          "izlaz-99"
+        ],
+        "predmeti": [
+          {
+            "slika": "kolica-winston",
+            "x": 236,
+            "y": 158
+          },
+          {
+            "slika": "znak-mokro",
+            "x": 40,
+            "y": 168
+          }
+        ],
+        "ispred": [
+          {
+            "slika": "krpa",
+            "x": 156,
+            "y": 168
+          },
+          {
+            "slika": "odsjaj",
+            "x": 64,
+            "y": 178
+          }
+        ],
+        "mate": {
+          "x": 150,
+          "y": 158
+        },
+        "jozo": {
+          "x": 190,
+          "y": 172,
+          "lijevo": true
+        },
+        "bezKulena": true,
+        "glumci": [
+          {
+            "lik": "winston",
+            "x": 218,
+            "y": 158,
+            "lijevo": true
+          },
+          {
+            "lik": "mama",
+            "x": -20,
+            "y": 158
+          }
+        ]
+      },
+      "dijelovi": [
+        {
+          "redci": [
+            {
+              "tko": "winston",
+              "tekst": "Rekao sam ti. Uvijek mi treba još jedna krpa."
+            },
+            {
+              "tko": "mate",
+              "tekst": "Koliko ima izlaza?"
+            },
+            {
+              "tko": "winston",
+              "tekst": "Devedeset devet. Počinjemo od stotog, da se zagrijemo."
+            },
+            {
+              "tko": null,
+              "slika": "portret-jozo",
+              "naslov": "Jozo",
+              "tekst": "(Jozo hoda ispred njih i kljunom pokazuje gdje je ostalo mokro. Pokaže svugdje.)"
+            },
+            {
+              "tko": "mama",
+              "tekst": "Ispod klupe nisi! A gdje je kulen?"
+            },
+            {
+              "tko": "mate",
+              "tekst": "Pojeli su ga, mama. Vrlo pristojno. Svaki je put netko rekao hvala."
+            },
+            {
+              "tko": "mama",
+              "tekst": "Daj onda špagu. Da bar nešto stavim na stol."
+            },
+            {
+              "tko": null,
+              "zvuk": "pijetao",
+              "tekst": "(U zoru je pod toliko blistao da su avioni usporavali da se pogledaju.)"
+            }
+          ]
+        }
+      ],
+      "kartica": "Devedeset devet izlaza do zore.\nJozo je potpisao da je čisto. Uz dvije primjedbe."
+    }
+  ],
+  "kasno": {
+    "dijelovi": [
+      {
+        "redci": [
+          {
+            "tko": null,
+            "zvuk": "avion",
+            "tekst": "(Kroz staklo se vidi avion za Split. Sve je manji.)"
+          },
+          {
+            "tko": "mate",
+            "tekst": "Otišao je. Opet. Barem ovaj put nisam trčao za njim po pisti."
+          },
+          {
+            "tko": null,
+            "zvuk": "mobitel",
+            "tekst": "(Mobitel zazvoni. Dvaput: jednom u džepu, a jednom Mati iza leđa.)"
+          }
+        ]
+      },
+      {
+        "ulazi": {
+          "lik": "mama",
+          "x": 112
+        },
+        "redci": [
+          {
+            "tko": "mama",
+            "tekst": "Jesi jeo?"
+          },
+          {
+            "tko": "mate",
+            "tekst": "MAMA?! Otkud ti ovdje?"
+          },
+          {
+            "tko": "mama",
+            "tekst": "Idem za tobom od Dublina. Uvijek jedno mjesto iza. Nisam vjerovala da jedeš."
+          },
+          {
+            "tko": null,
+            "slika": "portret-jozo",
+            "naslov": "Jozo",
+            "tekst": "(Jozo je to znao od Belfasta. Nitko ga nije pitao.)"
+          }
+        ]
+      }
+    ]
+  },
+  "mama": {
+    "propustenihOd": 3,
+    "redak": {
+      "tko": "mama",
+      "tekst": "I još nešto. Od devet poziva propustio si {broj}. Stajala sam iza ugla i gledala te kako gledaš u mobitel."
+    }
+  },
+  "kartica": {
+    "naslov": "Završetak: {naziv}",
+    "gumb": "Dalje"
+  },
+  "obrat": {
+    "uAvionu": {
+      "natpis": "Malo kasnije, iznad svih oblaka...",
+      "pozornica": {
+        "glazba": "aerodrom",
+        "sat": "24.12. 19:20",
+        "slojevi": [
+          "kabina"
+        ],
+        "predmeti": [
+          {
+            "slika": "naslon",
+            "x": 33,
+            "y": 153
+          },
+          {
+            "slika": "naslon",
+            "x": 69,
+            "y": 153
+          },
+          {
+            "slika": "naslon",
+            "x": 105,
+            "y": 153
+          },
+          {
+            "slika": "naslon",
+            "x": 141,
+            "y": 153
+          },
+          {
+            "slika": "naslon",
+            "x": 177,
+            "y": 153
+          },
+          {
+            "slika": "prvak",
+            "x": 67,
+            "y": 156,
+            "kadar": "kulen",
+            "dubina": 164
+          }
+        ],
+        "ispred": [
+          {
+            "slika": "novine",
+            "x": 143,
+            "y": 153
+          },
+          {
+            "slika": "sjediste",
+            "x": 31,
+            "y": 174
+          },
+          {
+            "slika": "sjediste",
+            "x": 67,
+            "y": 174
+          },
+          {
+            "slika": "sjediste",
+            "x": 103,
+            "y": 174
+          },
+          {
+            "slika": "sjediste",
+            "x": 139,
+            "y": 174
+          },
+          {
+            "slika": "sjediste",
+            "x": 175,
+            "y": 174
+          }
+        ],
+        "mate": {
+          "x": 120,
+          "y": 160
+        },
+        "jozo": {
+          "x": 48,
+          "y": 156,
+          "dubina": 164
+        },
+        "bezKulena": true,
+        "glumci": [
+          {
+            "lik": "mama",
+            "x": 156,
+            "y": 160,
+            "lijevo": true
+          },
+          {
+            "lik": "slavko",
+            "x": 192,
+            "y": 160,
+            "lijevo": true
+          }
+        ]
+      },
+      "prije": [
+        {
+          "tko": null,
+          "slika": "portret-razglas",
+          "naslov": "Glas iz kabine",
+          "zvuk": "zvono",
+          "tekst": "Dobra večer, ovdje kapetan. Lijevo je more. Desno je isto to more."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Taj glas ja odnekud poznajem."
+        },
+        {
+          "tko": null,
+          "slika": "portret-razglas",
+          "naslov": "Glas iz kabine",
+          "tekst": "Molim onoga s kulenom da ne gleda tako zabrinuto. Vidim te u retrovizoru."
+        }
+      ],
+      "stipe": [
+        {
+          "tko": "stipe",
+          "tekst": "Di si, mali! Mahao sam ti nad cijelim otokom!"
+        },
+        {
+          "tko": "mate",
+          "tekst": "Stipe?! Vozač busa koji mi je ljetos pobjegao? Onaj mali avion... to ste bili VI?!"
+        },
+        {
+          "tko": "stipe",
+          "tekst": "Četiri puta! A ti gledaš u mene kao u oblak."
+        },
+        {
+          "tko": "stipe",
+          "tekst": "Prekvalificirao sam se. Vozni red je vozni red, samo je sad gore."
+        },
+        {
+          "tko": "mate",
+          "tekst": "A tko sad vozi?"
+        },
+        {
+          "tko": "stipe",
+          "tekst": "Ide ravno, samo od sebe. Na magistrali to nikad nije htjelo. Ajde, idem ja, kod Zadra se skreće."
+        }
+      ],
+      "mama": [
+        {
+          "tko": null,
+          "tekst": "(Gospođa na susjednom sjedalu polako spusti novine. Bile su naopako od Londona.)"
+        },
+        {
+          "tko": "mama",
+          "tekst": "Jesi jeo?"
+        },
+        {
+          "tko": "mate",
+          "tekst": "MAMA?!"
+        },
+        {
+          "tko": "mama",
+          "tekst": "Nisam vjerovala da jedeš. Išla sam za tobom cijelim putem, uvijek jedno mjesto iza."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Znači, usisavač je bio avion. A perilica je bila... Nessie?"
+        },
+        {
+          "tko": "mama",
+          "tekst": "Fina je to ženska. Malo mokra. Dala sam joj sendvič."
+        },
+        {
+          "tko": "mate",
+          "tekst": "A poklopac koji je padao deset minuta?"
+        },
+        {
+          "tko": "mama",
+          "tekst": "Sir. Umalo sam ga stigla. Evo ti ručak, u kutiji je. Bakalar, jer je Badnjak. Kulen nitko ne dira do ponoći!"
+        },
+        {
+          "tko": null,
+          "slika": "portret-jozo",
+          "naslov": "Jozo",
+          "tekst": "(Jozo je to znao od Belfasta. Nitko ga nije pitao.)"
+        }
+      ]
+    },
+    "uZoru": {
+      "natpis": "U zoru, na praznoj pisti...",
+      "pozornica": {
+        "glazba": "aerodrom",
+        "sat": "25.12. 07:10",
+        "slojevi": [
+          "nebo-zora",
+          "aerodrom-daleko",
+          "aerodrom-pista"
+        ],
+        "predmeti": [],
+        "mate": {
+          "x": 236,
+          "y": 166,
+          "lijevo": true
+        },
+        "jozo": {
+          "x": 258,
+          "y": 168,
+          "lijevo": true
+        },
+        "bezKulena": true,
+        "glumci": [
+          {
+            "lik": "mama",
+            "x": 278,
+            "y": 166,
+            "lijevo": true
+          },
+          {
+            "lik": "winston",
+            "x": 302,
+            "y": 164,
+            "lijevo": true
+          }
+        ]
+      },
+      "prije": [
+        {
+          "tko": "mate",
+          "tekst": "Čuješ ti to? Ja taj motor poznajem."
+        }
+      ],
+      "stipe": [
+        {
+          "tko": "stipe",
+          "tekst": "Di si, mali! Mahao sam ti nad cijelim otokom!"
+        },
+        {
+          "tko": "mate",
+          "tekst": "Stipe?! Vozač busa koji mi je ljetos pobjegao? Onaj mali avion... to ste bili VI?!"
+        },
+        {
+          "tko": "stipe",
+          "tekst": "Četiri puta! Prekvalificirao sam se. Vozni red je vozni red, samo je sad gore."
+        },
+        {
+          "tko": "mate",
+          "tekst": "A po kojem voznom redu letite na sam Božić?"
+        },
+        {
+          "tko": "stipe",
+          "tekst": "Po izvanrednom. Nazvala me tvoja mama. S njom se ne raspravlja, ni gore ni dolje."
+        },
+        {
+          "tko": "mama",
+          "tekst": "Ulazi, hladno je! Teta Kata drži ručak na laganoj vatri!"
+        },
+        {
+          "tko": null,
+          "slika": "portret-jozo",
+          "naslov": "Jozo",
+          "tekst": "(Jozo uđe prvi. Vitezovi imaju prednost pri ukrcaju.)"
+        },
+        {
+          "tko": null,
+          "tekst": "Na božićni ručak stigli su točno na juhu. Kapetan je dobio dva tanjura i ostao do Stjepana."
+        }
+      ]
+    }
+  },
+  "spica": {
+    "karta": {
+      "suvenir": "Suvenir: {ima}",
+      "nasao": "pronađen",
+      "nijeNasao": "ostao je tamo",
+      "mama": "Mama: {javio}",
+      "javio": "javio se",
+      "nijeJavio": "propušten poziv",
+      "uzivo": "prvi put zvao je on nju"
+    },
+    "popis": [
+      {
+        "naslov": "Zadnji let za Split",
+        "redci": [
+          "Završetak: {zavrsetak}"
+        ]
+      },
+      {
+        "naslov": "Matin put",
+        "redci": [
+          "Stigao na aerodrom: {stigao}",
+          "Kulena ostalo: {kulen} %",
+          "Suvenira: {suveniri} od {mjesta}",
+          "Javio se mami: {mama} od {poziva}",
+          "Mini igara odlično: {odlicno} od {mjesta}",
+          "Bodova: {bodovi} od {najvise}"
+        ]
+      },
+      {
+        "naslov": "Vozili su",
+        "redci": [
+          "Siobhan, kojoj paketi govore",
+          "Maeve, uz crveno svjetlo",
+          "Hamish, kroz maglu",
+          "Klan, na četrdeset gajdi",
+          "Stare kosti, 611 godina",
+          "Gareth i vezani sir",
+          "Colin, sa zavojima",
+          "Mate, prvi put",
+          "Kraljica, sporom trakom"
+        ]
+      },
+      {
+        "naslov": "Letio je, i cijelo vrijeme mahao",
+        "redci": [
+          "Stipe"
+        ]
+      },
+      {
+        "naslov": "Bez ijedne rečenice",
+        "redci": [
+          "Sir Jozo"
+        ]
+      },
+      {
+        "naslov": "Jedno mjesto iza",
+        "redci": [
+          "Mama Nediljka"
+        ]
+      },
+      {
+        "naslov": "Ispričao se",
+        "redci": [
+          "Gospodin Sorry, 4.112 puta"
+        ]
+      },
+      {
+        "naslov": "Izlaz za Split",
+        "redci": [
+          "14, 63, 27, 8, 99"
+        ]
+      },
+      { "ako": "tajna/gotovo", "naslov": "Na pauzi", "redci": ["Majstor Grom i ekipa, od 2500. prije Krista"] },
+      {
+        "naslov": "Čaj",
+        "redci": [
+          "Svi."
+        ]
+      },
+      {
+        "naslov": "Kulen",
+        "redci": [
+          "Teta Kata",
+          "Treći kulen: teta Kata, od sutra"
+        ]
+      },
+      {
+        "naslov": "Hvala na igranju!",
+        "redci": [
+          "Idući izravni let je u siječnju."
+        ]
+      }
+    ],
+    "pismo": {
+      "naslov": "Dva tjedna kasnije, u sandučiću tete Kate:",
+      "redci": [
+        "\"Vaš je kulen pozvan na prvenstvo u Tokiju. Karta je plaćena.\""
+      ],
+      "dalje": "Mate je pogledao kartu. Pa Sir Jozu. Taj je već imao putovnicu u kljunu."
+    },
+    "kraj": {
+      "naslov": "Kraj",
+      "tekst": "Hvala što si pratio kulen.",
+      "upis": "Upiši se na ljestvicu",
+      "gumb": "Glavni izbornik"
+    }
+  }
+}

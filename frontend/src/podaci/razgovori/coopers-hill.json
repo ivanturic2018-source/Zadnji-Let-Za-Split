@@ -1,0 +1,152 @@
+{
+  "uvod": [
+    { "tko": "gareth", "tekst": "Cooper's Hill! Evo, piše na tabli. Vidiš, tako se imenuje mjesto." },
+    { "tko": "mate", "tekst": "Kakav je ovo brijeg? Izgleda kao zid s travom." },
+    { "tko": "gareth", "tekst": "Tu se trči za sirom. Pustiš sir niz brijeg, pa svi za njim. Tko prvi padne do dna, pobijedio je." },
+    { "tko": "mate", "tekst": "Šalite se." },
+    { "tko": "gareth", "tekst": "Ljudi to stvarno rade, svake godine. Danas je samo zimski trening. Za dalje pitaj bolničara Colina." }
+  ],
+  "maliAvion": [
+    { "tko": "mate", "tekst": "Evo ga opet! Taj avion ima više staza od mene." },
+    { "tko": null, "tekst": "(Pilot navija, trubi i pokazuje palcem na brijeg.)" },
+    { "tko": "mate", "tekst": "Misli da ću ja trčati? Dobro, ovaj je stvarno šaljivdžija." },
+    { "tko": null, "slika": "portret-jozo", "naslov": "Jozo", "tekst": "(Jozo pilotu kratko kimne. Kao kolega kolegi.)" }
+  ],
+  "mama": {
+    "citav": [
+      { "tko": "mate", "tekst": "Kod nekog brijega, mama. Jesam. Čitav je, i ljubomoran na sir." },
+      { "tko": null, "zvuk": "najava", "tekst": "(Iza mamina glasa razglas čita: \"...gwyngyllgogerychwyrndrobwllllan...\")" },
+      { "tko": "mate", "tekst": "Mama, tko to priča?" },
+      { "tko": "mama", "tekst": "Čitam recept." },
+      { "tko": "mate", "tekst": "Kakav je to recept?" },
+      { "tko": "mama", "tekst": "Dugačak. Još nisam došla do jaja. Nemoj trčati nizbrdo, oznojit ćeš se!" }
+    ],
+    "nacet": [
+      { "tko": "mate", "tekst": "Kod nekog brijega, mama. Jesam. Kulen je u formi. U manjoj formi." },
+      { "tko": "mama", "tekst": "Mate, ja sam tebe rodila. Znam kad se kulen reže." },
+      { "tko": null, "zvuk": "najava", "tekst": "(Iza mamina glasa razglas čita: \"...gwyngyllgogerychwyrndrobwllllan...\")" },
+      { "tko": "mate", "tekst": "Mama, tko to priča?" },
+      { "tko": "mama", "tekst": "Čitam recept. Nemoj trčati nizbrdo, oznojit ćeš se!" }
+    ]
+  },
+  "tocke": {
+    "hrana": {
+      "uputa": "Pojedi tost sa sirom",
+      "prizor": "Sir se razvukao od tosta do brade.\nMate ga je slijedio, i to uspješno.",
+      "poslije": []
+    },
+    "posao": {
+      "uputa": "Motaj zavoje za Colina",
+      "prizor": "Zavoji su odmotani u milimetar.\nColin je jedan spremio za uspomenu.",
+      "poslije": [
+        { "tko": "colin", "tekst": "Savršeno! Evo ti deset funti. Ako poslije trebaš zavoj, imaš popust." }
+      ]
+    },
+    "suvenir": {
+      "uputa": "Nešto se sjaji ispod nagrada",
+      "poslije": [
+        {
+          "tko": null,
+          "slika": "suvenir-coopers-hill",
+          "naslov": "Suvenir: drveni kolut sira",
+          "tekst": "Koristi se na treningu, jer se pravi pojede do pola brijega. Ima okus po hrastu. Netko je provjerio, i to dvaput."
+        }
+      ]
+    }
+  },
+  "polazak": {
+    "zaglavlje": "Krećeš? Brijeg ima samo jedan smjer.",
+    "kreni": "Trči za sirom",
+    "scena": [
+      { "tko": "mabel", "tekst": "Pravila su jednostavna: sir ide prvi. Tko prestigne sir, taj nešto krivo radi." },
+      { "tko": "mate", "tekst": "Koja je nagrada?" },
+      { "tko": "mabel", "tekst": "Sir." },
+      { "tko": "mate", "tekst": "A u trgovini?" },
+      { "tko": "mabel", "tekst": "Tamo nema brijega." },
+      { "tko": "tom", "tekst": "Preko krtičnjaka i bala skači, ispod ograde se kotrljaj. Ja sam jednom obrnuo redoslijed." },
+      { "tko": "colin", "tekst": "Ja sam dolje, čitam novine. Samo se ti opusti." }
+    ]
+  },
+  "likovi": {
+    "mabel": {
+      "uputa": "Razgovaraj s farmericom Mabel",
+      "prvi": [
+        { "tko": "mate", "tekst": "Gospođo, tko je smislio ovo s bacanjem sira?" },
+        { "tko": "mabel", "tekst": "Nitko. Mojoj je prabaki ispao, a selo je potrčalo. Tako nastaje tradicija." },
+        { "tko": "mate", "tekst": "I nitko nije rekao da je to opasno?" },
+        { "tko": "mabel", "tekst": "Jest, ali je govorio dok je trčao, pa ga nismo čuli do kraja." },
+        { "tko": "mabel", "tekst": "Je li to prvak iz Dublina? Moj sir ga jako poštuje. Poslao mu je i čestitku." },
+        { "tko": "mabel", "tekst": "Evo ti čaj u kanti za mlijeko. Po brijegu se mjeri i šalica." }
+      ],
+      "poslije": [
+        { "tko": "mabel", "tekst": "Ako čuješ nekoga da viče, to je normalno. Zabrini se kad prestane." }
+      ]
+    },
+    "tom": {
+      "uputa": "Razgovaraj s prvakom Tomom",
+      "prvi": [
+        { "tko": "mate", "tekst": "Što vam se dogodilo?" },
+        { "tko": "tom", "tekst": "Pobijedio sam." },
+        { "tko": "mate", "tekst": "A oni koji su izgubili?" },
+        { "tko": "tom", "tekst": "Oni su dobro. Sjede kod kuće, zdravi, i žale do kraja života." },
+        { "tko": "tom", "tekst": "Ovaj gips mi je iz polufinala, ovaj iz finala, a ovaj iz slavlja." },
+        { "tko": null, "tekst": "(Tom ponosno pokaže medalju. Kulen pokaže svoju. Tom se nakloni.)" }
+      ],
+      "poslije": [
+        { "tko": "tom", "tekst": "Potpiši mi gips! Dolje desno, između hitne i poštara." }
+      ]
+    },
+    "colin": {
+      "uputa": "Razgovaraj s bolničarom Colinom",
+      "prvi": [
+        { "tko": "colin", "tekst": "Dobar dan. Boli li te što? Ne? Vratit ću se na stranicu s vremenom." },
+        { "tko": "mate", "tekst": "Vozite li možda prema Swindonu?" },
+        { "tko": "colin", "tekst": "Čim trening završi. A trening ne može završiti jer nije počeo. Nitko ne želi trčati prvi." },
+        { "tko": "mate", "tekst": "Zašto ne?" },
+        { "tko": "colin", "tekst": "Prvi pronađe rupe. Drugi ih zaobiđe. Treći slavi." },
+        { "tko": "colin", "tekst": "Netko ih mora pokrenuti: mirisom, primjerom ili urednom stazom. Ja sam za kacigu. Kaciga i startnina su osam funti." }
+      ],
+      "podsjetnik": [
+        { "tko": "colin", "tekst": "Još nitko ne trči. Pročitao sam i oglase. Kupio sam bicikl." }
+      ],
+      "izbor": {
+        "zaglavlje": "U svakom slučaju prođe {osnovno}. Uz to:",
+        "A": {
+          "natpis": "Pusti kulen umjesto sira",
+          "prizor": "Kriška kulena krenula je nizbrdo.\nCijelo je selo krenulo prije nje.",
+          "poslije": [
+            { "tko": "mabel", "tekst": "Nikad ih nisam vidjela tako brze! Vikar je preskočio ogradu!" },
+            { "tko": "colin", "tekst": "Sad svi žele trčati, i to još jednom. Trening je počeo! Javi se kad si spreman." }
+          ]
+        },
+        "B": {
+          "natpis": "Pokosi i pograbljaj stazu",
+          "prizor": "U travi su nađena dva suca,\njedna kapa i sir iz 2011.",
+          "poslije": [
+            { "tko": "mabel", "tekst": "Staza kao tepih! Sad se bar vidi kamo se pada." },
+            { "tko": "tom", "tekst": "Taj sir iz 2011. još je uvijek brži od mene." },
+            { "tko": "colin", "tekst": "Nema više izgovora, trening je počeo. Javi se kad si spreman." }
+          ]
+        },
+        "C": {
+          "natpis": "Plati startninu i kacigu",
+          "prizor": "Kaciga je prošla kroz četiri glave.\nSve četiri je pohvale.",
+          "poslije": [
+            { "tko": "colin", "tekst": "Osam funti. Uz kacigu ide i oporuka. Šalim se. Ide naljepnica." },
+            { "tko": "mabel", "tekst": "Vide da si platio, pa im je neugodno stajati. Trening je počeo! Javi se Colinu kad si spreman." }
+          ]
+        },
+        "odustani": {
+          "natpis": "Još ću razmisliti",
+          "poslije": [
+            { "tko": "colin", "tekst": "Pametno. Oni koji razmišljaju, rijetko su mi klijenti." }
+          ]
+        }
+      },
+      "rijeseno": [
+        { "tko": "colin", "tekst": "Zavoji su topli, a novine pri kraju. Jesi li spreman za brijeg?" }
+      ],
+      "obavijest": "Colin čeka kraj treninga.\nJavi mu se kad želiš trčati."
+    }
+  }
+}

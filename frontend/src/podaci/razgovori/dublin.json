@@ -1,0 +1,170 @@
+{
+  "uvod": [
+    { "tko": "mate", "tekst": "Čekajte! Stanite! Zaboravili ste mene!" },
+    { "tko": "aoife", "tekst": "Nismo. Karta glasi na gospodina Kulena. On je mogao ući. Vi niste." },
+    { "tko": "mate", "tekst": "Pa zašto niste njega ukrcali?" },
+    { "tko": "aoife", "tekst": "Zvali smo ga triput preko razglasa. Nije se javio." },
+    { "tko": "aoife", "tekst": "Idući izravni je u siječnju. Ali prebacila sam kartu na zadnji let za Split, iz Londona, sutra u 15:00." },
+    { "tko": "mate", "tekst": "I ja sam na njoj?" },
+    { "tko": "aoife", "tekst": "\"Putnik: Kulen. Pratnja: 1 osoba, 1 pijetao.\" Vi ste ta osoba." },
+    { "tko": null, "slika": "portret-jozo", "naslov": "Jozo", "tekst": "(Jozo pokaže putovnicu. Slika mu je bolja od Matine.)" },
+    { "tko": "mate", "tekst": "A pilot mi je još i mahnuo." },
+    { "tko": "aoife", "tekst": "Taj je nov. Maše svima, i semaforima." }
+  ],
+  "susreti": {
+    "prolaznik": [
+      { "tko": "mate", "tekst": "Excuse me, where is..." },
+      { "tko": "prolaznik", "tekst": "Pošta? Ravno, pa uz rijeku. Odakle si?" },
+      { "tko": "mate", "tekst": "Iz Splita." },
+      { "tko": "prolaznik", "tekst": "Vidi se. Jedini gledaš kamo hodaš. Ja sam iz Bjelovara." }
+    ],
+    "prolaznica": [
+      { "tko": "mate", "tekst": "Sorry, do you know..." },
+      { "tko": "prolaznica", "tekst": "Znam, i ja tražim. Ako nađeš kavu za manje od četiri eura, viči." },
+      { "tko": "mate", "tekst": "I vi ste naši?" },
+      { "tko": "prolaznica", "tekst": "Cijela ulica je naša. Samo je onaj na broju 12 Irac. Uči hrvatski, da ima s kim pričati." }
+    ],
+    "gospodin": [
+      { "tko": "mate", "tekst": "Good morning! Is this..." },
+      { "tko": "gospodin", "tekst": "Mali, ne muči se. Pošta je iza ugla, a Siobhan kreće čim razvrsta pakete." },
+      { "tko": "mate", "tekst": "Kako ste znali što me zanima?" },
+      { "tko": "gospodin", "tekst": "Kasniš, miriše ti ruksak i prati te pijetao. Takvi uvijek traže Siobhan." }
+    ]
+  },
+  "mama": {
+    "citav": [
+      { "tko": "mate", "tekst": "U Dublinu, mama. Jesam. Čitav je, i ima medalju." },
+      { "tko": null, "zvuk": "avion", "tekst": "(Iza mamina glasa nešto zatutnji, pa se polako udalji.)" },
+      { "tko": "mate", "tekst": "Mama, je li to avion?" },
+      { "tko": "mama", "tekst": "To je usisavač." },
+      { "tko": "mate", "tekst": "Zvuči jako." },
+      { "tko": "mama", "tekst": "Nov je. Ajde, ne stoj na vjetru. Zakopčaj jaknu!" }
+    ],
+    "nacet": [
+      { "tko": "mate", "tekst": "U Dublinu, mama. Jesam. Kulen je... i dalje prvak." },
+      { "tko": "mama", "tekst": "Nisam pitala kako igra. Pitala sam je li čitav." },
+      { "tko": null, "zvuk": "avion", "tekst": "(Iza mamina glasa nešto zatutnji, pa se polako udalji.)" },
+      { "tko": "mate", "tekst": "Mama, je li to avion?" },
+      { "tko": "mama", "tekst": "To je usisavač. I ne mijenjaj temu." }
+    ]
+  },
+  "tocke": {
+    "hrana": {
+      "uputa": "Pojedi juhu i kruh",
+      "prizor": "Juha je gusta, kruh je topao.\nKulen u ruksaku se malo uvrijedio.",
+      "poslije": []
+    },
+    "posao": {
+      "uputa": "Udaraj žigove za poštu",
+      "prizor": "Svaki paket ima žig, a jedan ima i Jozo.\nOn kaže da mu je to viza.",
+      "poslije": [
+        { "tko": "siobhan", "tekst": "Točno po sredini! Evo ti deset eura. Prijašnji je žigosao i mene." }
+      ]
+    },
+    "suvenir": {
+      "uputa": "Nešto se sjaji ispod putokaza",
+      "poslije": [
+        {
+          "tko": null,
+          "slika": "suvenir-dublin",
+          "naslov": "Suvenir: mala drvena harfa",
+          "tekst": "Ima šest žica i nijednu pjesmu. Jozo je probao kljunom. Sad ima pet žica."
+        }
+      ]
+    }
+  },
+  "polazak": {
+    "zaglavlje": "Krećeš? Natrag u Dublin više nema.",
+    "kreni": "Kreni u Belfast",
+    "scena": [
+      { "tko": "siobhan", "tekst": "Još samo ovo brdo paketa. Traka je stara, ali brza." },
+      { "tko": "siobhan", "tekst": "Lijevo je Slavonija, dolje je Zagreb, desno je Dalmacija." },
+      { "tko": "mate", "tekst": "Čekajte, sve ide u Hrvatsku?" },
+      { "tko": "siobhan", "tekst": "Prosinac je. Vaši ljudi šalju kući čokoladu, a kući im šalju natrag kobasice." }
+    ]
+  },
+  "likovi": {
+    "aoife": {
+      "uputa": "Razgovaraj s Aoife",
+      "prvi": [
+        { "tko": "mate", "tekst": "Dobro. Kako se odavde najbrže dođe do Londona, a da ostanemo u Engleskoj?" },
+        { "tko": null, "tekst": "(Cijela ulica uzdahne u isti glas.)" },
+        { "tko": "aoife", "tekst": "Gospodine. Ovo je Irska." },
+        { "tko": "mate", "tekst": "Znam, znam! Oprostite. Živci. Pojeo sam samo jedan doručak." },
+        { "tko": "aoife", "tekst": "Sve je rasprodano: avioni, brodovi, čak i jedan bicikl. Pitajte Siobhan na pošti, ona danas vozi u Belfast." },
+        { "tko": "aoife", "tekst": "I još nešto. Mogu li dobiti sliku? Ne s vama. S gospodinom Kulenom." }
+      ],
+      "poslije": [
+        { "tko": "aoife", "tekst": "Provjerila sam opet. Siječanj je i dalje u siječnju." }
+      ]
+    },
+    "slavko": {
+      "uputa": "Razgovaraj sa Slavkom",
+      "prvi": [
+        { "tko": "slavko", "tekst": "Naš si! Slavko, iz Đakova. Ja sam ti ovdje privremeno." },
+        { "tko": "mate", "tekst": "Koliko dugo?" },
+        { "tko": "slavko", "tekst": "Deset godina. Čekaj... Nije to valjda ON?" },
+        { "tko": "mate", "tekst": "Je. Prvak svijeta." },
+        { "tko": "slavko", "tekst": "Gledali smo finale u trideset ljudi! Kad su proglasili tetu Katu, plakao je i konobar, a on je iz Limericka." },
+        { "tko": "slavko", "tekst": "Čuj, Siobhan s pošte je pravi čovjek za tebe. Ali ona ti radi cijelu smjenu na jednoj kavi. Gladan čovjek teško odbije kulen." }
+      ],
+      "poslije": [
+        { "tko": "slavko", "tekst": "Na proljeće se vraćam kući. To govorim svako proljeće." }
+      ]
+    },
+    "siobhan": {
+      "uputa": "Razgovaraj sa Siobhan",
+      "prvi": [
+        { "tko": "siobhan", "tekst": "Pst. Slušam paket. Ovo su čarape. Vunene. Broj 43." },
+        { "tko": "mate", "tekst": "Kako to znate?" },
+        { "tko": "siobhan", "tekst": "Trideset godina na pošti. A što ti nosiš? To ne šušti. To šuti s ponosom." },
+        { "tko": "mate", "tekst": "To je kulen. Moram s njim do Londona, a kažu da vozite u Belfast." },
+        { "tko": "siobhan", "tekst": "Vozim, čim razvrstam ovo brdo. Smjena mi je gladna, vreće su teške, a hitna dostava ide preko reda." },
+        { "tko": "siobhan", "tekst": "Mjesta u kombiju ima. Uz jedan uvjet: ne smiješ biti lomljiv." }
+      ],
+      "podsjetnik": [
+        { "tko": "siobhan", "tekst": "Jesi odlučio? Brdo se samo neće razvrstati. Čekala sam jednom, za svaki slučaj." }
+      ],
+      "izbor": {
+        "zaglavlje": "U svakom slučaju prođe {osnovno}. Uz to:",
+        "A": {
+          "natpis": "Daj kulen cijeloj smjeni",
+          "prizor": "Smjena je stala u red.\nPrvi put da na pošti red nikome ne smeta.",
+          "poslije": [
+            { "tko": "siobhan", "tekst": "Vidi ih! Do maloprije nisu mogli podići omotnicu, a sad se tuku za vreće." },
+            { "tko": "mate", "tekst": "To je od paprike." },
+            { "tko": "siobhan", "tekst": "To je od poštovanja. Javi mi kad si spreman, ostalo je samo sortiranje." }
+          ]
+        },
+        "B": {
+          "natpis": "Utovari najteže vreće",
+          "prizor": "U jednoj je vreći pisalo \"perje\".\nBilo je to perje za sidra.",
+          "poslije": [
+            { "tko": "mate", "tekst": "Što je bilo u onoj zadnjoj?" },
+            { "tko": "siobhan", "tekst": "Knjiga o tome kako čuvati leđa. Dvjesto komada." },
+            { "tko": "siobhan", "tekst": "Dobar si radnik. Javi mi kad si spreman, ostalo je samo sortiranje." }
+          ]
+        },
+        "C": {
+          "natpis": "Pošalji se hitnom poštom",
+          "prizor": "Obrazac ima četiri strane.\nPod \"sadržaj\" piše: Mate, rabljen.",
+          "poslije": [
+            { "tko": "siobhan", "tekst": "Izvrsno, sad si službeno pošiljka. Pošiljke imaju prednost pred ljudima." },
+            { "tko": "mate", "tekst": "A ako me nitko ne preuzme?" },
+            { "tko": "siobhan", "tekst": "Vraćamo te pošiljatelju. Javi mi kad si spreman, ostalo je samo sortiranje." }
+          ]
+        },
+        "odustani": {
+          "natpis": "Još ću razmisliti",
+          "poslije": [
+            { "tko": "siobhan", "tekst": "Samo ti. Ja ću dotad poslušati ovaj. Mislim da je čajnik." }
+          ]
+        }
+      },
+      "rijeseno": [
+        { "tko": "siobhan", "tekst": "Kombi je topao, a traka spremna. Idemo sortirati?" }
+      ],
+      "obavijest": "Siobhan je spremna.\nJavi joj se kad želiš krenuti u Belfast."
+    }
+  }
+}

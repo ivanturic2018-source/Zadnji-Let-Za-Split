@@ -1,0 +1,108 @@
+/* Gumbi za mobitel stoje iznad platna, po mogućnosti u crnom rubu pokraj slike. */
+#gumbi,
+#okreni[hidden] {
+  display: none;
+}
+body.dodir #gumbi {
+  display: block;
+}
+
+#gumbi .skupina {
+  position: fixed;
+  z-index: 1;
+  display: flex;
+  gap: 8px;
+  touch-action: none;
+}
+#gumbi .hod {
+  left: max(10px, env(safe-area-inset-left));
+  bottom: max(10px, env(safe-area-inset-bottom));
+}
+#gumbi .radnje,
+#gumbi .visina {
+  right: max(10px, env(safe-area-inset-right));
+  bottom: max(10px, env(safe-area-inset-bottom));
+}
+#gumbi .visina {
+  flex-direction: column;
+}
+#gumbi.biranje .visina {
+  left: max(10px, env(safe-area-inset-left));
+  right: auto;
+}
+#gumbi.krizni .visina {
+  left: max(10px, env(safe-area-inset-left));
+  right: auto;
+  bottom: calc(max(10px, env(safe-area-inset-bottom)) + 64px);
+}
+/* Kad pokraj slike nema ruba, gumbi stoje na njoj. */
+@media (max-aspect-ratio: 2/1) {
+  #gumbi.biranje button {
+    opacity: 0.55;
+  }
+}
+/* Ispod trake sa stanjem, da ne sakrije koliko je kulena ostalo. */
+#gumbi .vrh {
+  right: max(10px, env(safe-area-inset-right));
+  top: max(var(--ispod-trake, 10px), env(safe-area-inset-top));
+}
+
+#gumbi button {
+  display: block;
+  width: 56px;
+  height: 56px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  opacity: 0.88;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+#gumbi.prozirni .hod button,
+#gumbi.prozirni .visina button {
+  opacity: 0.55;
+}
+#gumbi button[hidden] {
+  display: none;
+}
+#gumbi .vrh button {
+  width: 40px;
+  height: 40px;
+}
+#gumbi canvas {
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+/* Na tabletu ima mjesta za veće gumbe; uvećanje ostaje cijeli broj. */
+@media (min-height: 640px) {
+  #gumbi button {
+    width: 84px;
+    height: 84px;
+  }
+  #gumbi .vrh button {
+    width: 60px;
+    height: 60px;
+  }
+  #gumbi.krizni .visina {
+    bottom: calc(max(10px, env(safe-area-inset-bottom)) + 92px);
+  }
+}
+
+#okreni {
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  background: #2a1a38;
+}
+#okreni canvas {
+  width: 328px;
+  max-width: 94vw;
+}

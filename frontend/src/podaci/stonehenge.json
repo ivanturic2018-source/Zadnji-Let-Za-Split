@@ -1,0 +1,159 @@
+{
+  "kamen": {
+    "uputa": "Pozdravi kamen",
+    "bezSpirale": "Kamen je kamen. Ti kasniš.",
+    "pozdravi": [
+      "Dobar dan, kamene.",
+      "Kamen je topao. U prosincu.",
+      "Kamen je zabrujao. Negdje je netko viknuo: Pauza!"
+    ],
+    "bruji": "Kamen bruji. Iz njega se čuje kako netko nekome obećava: do petka."
+  },
+  "putokaz": {
+    "dolazi": [
+      { "tko": "mate", "tekst": "Ove magle maloprije nije bilo." },
+      { "tko": null, "tekst": "(Iz magle izroni putokaz: STONEHENGE, U IZGRADNJI. Boja je još mokra.)" },
+      { "tko": "mate", "tekst": "U izgradnji? Pa to stoji već tisućama godina." },
+      { "tko": null, "slika": "portret-jozo", "naslov": "Jozo", "tekst": "(Jozo već gleda u tom smjeru. Popravlja perje, kao netko koga ondje čekaju.)" }
+    ],
+    "pitanje": "Putokaz pokazuje ravno u maglu.",
+    "skreni": "Skreni",
+    "odbij": "Nemam ja vremena za ovo",
+    "odbijen": [
+      { "tko": null, "tekst": "(Putokaz polako izblijedi. Iz magle se još čuje: \"Ništa onda! Zovite nakon petka!\")" },
+      { "tko": null, "slika": "portret-jozo", "naslov": "Jozo", "tekst": "(Jozo te gleda. Taj je pogled dug četiri i pol tisuće godina.)" }
+    ],
+    "put": "Moris je skrenuo ondje gdje nema ceste.\nBrojač kilometara krenuo je unatrag.\nMalo zatim krenuo je i kalendar.",
+    "povratak": "Moris se vratio istim putem kojeg još nema.\nU Swindonu je prošlo točno nula minuta.",
+    "sorry": [
+      { "tko": "sorry", "tekst": "Sorry, jeste li vi to upravo nestali? Ne morate reći, ako je osobno." },
+      { "tko": "mate", "tekst": "Bio sam na gradilištu." },
+      { "tko": "sorry", "tekst": "Razumijem. I je li gotovo?" },
+      { "tko": "mate", "tekst": "Do petka." }
+    ]
+  },
+  "sat": "2500. pr. Kr.",
+  "uputa": "Ovdje vrijeme stoji, kao i radovi.\nRazgovori ne koštaju ništa.",
+  "dolazak": [
+    { "tko": "mate", "tekst": "Gdje je nestao asfalt?" },
+    { "tko": null, "tekst": "(Nije nestao. Još ga nitko nije izmislio. Na mobitelu piše: 2500. prije Krista. Signal je odličan, nema nikoga na mreži.)" },
+    { "tko": "mate", "tekst": "A gdje je Jozo?" },
+    { "tko": null, "tekst": "(U daljini netko pjeva. Čini se da su Jozu prepoznali.)" }
+  ],
+  "jozo": {
+    "uputa": "Pogledaj Jozu",
+    "prvi": [
+      { "tko": null, "slika": "portret-jozo-hrast", "naslov": "Jozo", "tekst": "(Jozo sjedi na kamenu, s krunom od hrastova lišća. Troje odraslih ljudi mu se klanja.)" },
+      { "tko": "mate", "tekst": "Zašto mu se klanjate?" },
+      { "tko": null, "tekst": "(Troje ljudi pogleda Matu. Pa Jozu. Pa opet Matu. Nitko ništa ne objasni.)" }
+    ],
+    "poslije": [
+      { "tko": null, "slika": "portret-jozo-hrast", "naslov": "Jozo", "tekst": "(Jozo krilom pokaže da slobodno nastave.)" }
+    ]
+  },
+  "kamenko": {
+    "uputa": "Razgovaraj sa šegrtom Kamenkom",
+    "prvi": [
+      { "tko": "mate", "tekst": "Radiš li ti ovdje sam?" },
+      { "tko": "kamenko", "tekst": "Ne, ima nas dvanaest. Jedanaest ih je na pauzi." },
+      { "tko": "kamenko", "tekst": "Ja vučem, kopam, mjerim i kuham. Majstor nadgleda." },
+      { "tko": "mate", "tekst": "A što je teže?" },
+      { "tko": "kamenko", "tekst": "Majstor kaže da je najteže stajati sa strane i gledati kako netko drugi radi krivo." },
+      { "tko": "kamenko", "tekst": "Ako budeš gurao kamen, prvo pogledaj ima li iza njega mjesta. Natrag ne ide. To sam naučio na palcu." }
+    ],
+    "poslije": [
+      { "tko": "kamenko", "tekst": "Kad odrastem, i ja ću imati šegrta. Majstor kaže: do petka." }
+    ]
+  },
+  "rosa": {
+    "uputa": "Razgovaraj s druidicom Rosom",
+    "prvi": [
+      { "tko": "rosa", "tekst": "Stani, putniče. Ja sam Rosa i vidim budućnost." },
+      { "tko": "mate", "tekst": "Stvarno? Hoću li stići na let?" },
+      { "tko": "rosa", "tekst": "(Zatvori oči. Vatra zadrhti.) Kiša." },
+      { "tko": "mate", "tekst": "A hoće li kulen stići čitav?" },
+      { "tko": "rosa", "tekst": "Mjestimice pljuskovi. Predvečer razvedravanje." },
+      { "tko": "mate", "tekst": "A vidite li išta osim vremena?" },
+      { "tko": "rosa", "tekst": "Ne. Ali uvijek sam u pravu." },
+      { "tko": null, "zvuk": "vjetar", "tekst": "(Počne padati kiša. Rosa nije ni pogledala gore.)" }
+    ],
+    "poslije": [
+      { "tko": "rosa", "tekst": "Kiša. I dalje. A za četiri i pol tisuće godina: kiša, uz red za ulaznice." }
+    ]
+  },
+  "grom": {
+    "uputa": "Razgovaraj s majstorom Gromom",
+    "prvi": [
+      { "tko": "grom", "tekst": "Znam što ćete reći, gospodine. Do petka." },
+      { "tko": "mate", "tekst": "Ja još ništa nisam rekao." },
+      { "tko": "grom", "tekst": "Svejedno. To vam je do petka." },
+      { "tko": "mate", "tekst": "A što gradite?" },
+      { "tko": "grom", "tekst": "Krug. Naručen je kvadrat, ali tko će to mjeriti." },
+      { "tko": "mate", "tekst": "I kad ste počeli?" },
+      { "tko": "grom", "tekst": "Prije sto dvadeset godina. Ali prvih sto nije bilo materijala." },
+      { "tko": "grom", "tekst": "Fale mi još samo tri kamena na mjestu, a ekipa je na pauzi. Ako ih ti doguraš, dobit ćeš nešto za uspomenu." }
+    ],
+    "podsjetnik": [
+      { "tko": "grom", "tekst": "Ona tri kamena i dalje stoje gdje ne treba. A ja sam i dalje na pauzi." }
+    ],
+    "zaglavlje": "Majstoru Gromu fale tri kamena.",
+    "guraj": "Zavrni rukave i guraj",
+    "razgledaj": "Samo razgledam",
+    "odbio": [
+      { "tko": "grom", "tekst": "Razgledajte, gospodine. I ostali tako rade." }
+    ],
+    "krenimo": [
+      { "tko": "grom", "tekst": "Kamen se gura, ne vuče. Ako zapne, vikni \"E!\" i Kamenko ga vrati na početak. To mu je u opisu posla." },
+      { "tko": "kamenko", "tekst": "Nemam ja opis posla." },
+      { "tko": "grom", "tekst": "Eto, i to je do petka." }
+    ]
+  },
+  "mama": {
+    "zaglavlje": "Mobitel zvoni 2500. prije Krista. Zove mama.",
+    "poslije": [
+      { "tko": "mama", "tekst": "Di si?" },
+      { "tko": "mate", "tekst": "Na gradilištu. Prije Krista." },
+      { "tko": "mama", "tekst": "A jesu ti dali jest?" }
+    ]
+  },
+  "poslije": {
+    "cijel": [
+      { "tko": "grom", "tekst": "Stoji. Sve stoji. To mi se u karijeri još nije dogodilo." },
+      { "tko": "kamenko", "tekst": "Majstore! Gotovi smo prije petka!" },
+      { "tko": "grom", "tekst": "Tiho! Da naručitelj ne čuje, uvest će to kao pravilo!" },
+      { "tko": "rosa", "tekst": "Vidim budućnost. Ljudi će dolaziti izdaleka, stajati ovdje i kisnuti." }
+    ],
+    "nasloni": [
+      { "tko": "mate", "tekst": "Uh. Samo da se malo naslonim." }
+    ],
+    "palo": [
+      { "tko": "mate", "tekst": "Ja... ja ću to platiti." },
+      { "tko": "grom", "tekst": "Ma tako je i bolje. Moderno." },
+      { "tko": "kamenko", "tekst": "A što ćemo reći naručitelju?" },
+      { "tko": "grom", "tekst": "Da je tako i zamišljeno. I neka ništa ne dira." }
+    ],
+    "zeton": [
+      { "tko": "grom", "tekst": "Evo ti za trud. Kameni žeton. Gotovinu ćemo tek izmisliti." },
+      { "tko": null, "zvuk": "uspjeh", "slika": "suvenir-stonehenge", "naslov": "Suvenir: kameni žeton", "tekst": "Jednom u igri: kad ti mini igra ne ispadne odlično, možeš je ponoviti. Vrijedi bolji rezultat." }
+    ],
+    "opet": [
+      { "tko": "grom", "tekst": "Doći ćemo mi to dovršiti. Reci samo gdje će te biti. Dolazimo do petka." }
+    ],
+    "opetKamenko": [
+      { "tko": "kamenko", "tekst": "Hvala na pomoći! Danas sam prvi put sjeo. Čudno je." }
+    ],
+    "uputa": "Vrati se u Swindon",
+    "obavijest": "Moris čeka na početku staze."
+  },
+  "zavrsetak": [
+    { "tko": null, "zvuk": "udarac", "tekst": "(Netko triput kucne. Čekićem. To je majstor Grom, a za njim ekipa. Jedanaest ih je još na pauzi.)" },
+    { "tko": "grom", "tekst": "Dobra večer. Došli smo dovršiti. Rekli smo do petka." },
+    { "tko": "mate", "tekst": "Kojeg petka?!" },
+    { "tko": "grom", "tekst": "Eto, i naručitelj je to pitao. Gdje se kod vas ide na pauzu?" }
+  ],
+  "razglednica": {
+    "cijel": "Stonehenge danas. Ko nov.",
+    "palo": "Stonehenge danas. Moderno.",
+    "potpis": "Radove izveo: majstor Grom. Rok: petak."
+  }
+}

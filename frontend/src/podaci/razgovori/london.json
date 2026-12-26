@@ -1,0 +1,176 @@
+{
+  "uvod": [
+    { "tko": "mate", "tekst": "Kočnice ne rade! Kočnice ne raaade!" },
+    { "tko": "sorry", "tekst": "Sorry! Sorry, živico! Sorry, ružo! Sorry, druga ružo!" },
+    { "tko": null, "tekst": "(Tišina. S grma padne jedan list. Dvadeset stražara pogleda u isto mjesto.)" },
+    { "tko": "mate", "tekst": "Gdje smo to mi uletjeli?" },
+    { "tko": "sorry", "tekst": "Bojim se da je ovo kraljičin vrt. Dopustite, ja ću se ispričati." },
+    { "tko": null, "tekst": "(Ispričavao se jedanaest minuta. Stražari su se rasplakali i pozvali vas unutra, na razgovor.)" }
+  ],
+  "maliAvion": [
+    { "tko": "kraljica", "tekst": "O, opet onaj mali avion! Hej-ho!" },
+    { "tko": null, "tekst": "(Kraljica mahne. Pilot mahne. Mate mahne prekasno.)" },
+    { "tko": "mate", "tekst": "Taj čovjek stvarno poznaje sve. Šteta što ja njega ne poznajem." }
+  ],
+  "mama": {
+    "citav": [
+      { "tko": "mate", "tekst": "U Londonu, mama. Kod kraljice. Jesam. Čitav je, dobio je i svoj jastuk." },
+      { "tko": null, "zvuk": "svatovi", "tekst": "(Iza mamina glasa zatrubi dvadesetak automobila. Svaki drukčije.)" },
+      { "tko": "mate", "tekst": "Mama, tko to trubi?" },
+      { "tko": "mama", "tekst": "Neki svatovi." },
+      { "tko": "mate", "tekst": "Danas, na sam Badnjak?" },
+      { "tko": "mama", "tekst": "Kad se voli, ne gleda se kalendar. Vrte se ukrug već sat vremena. Pozdravi kraljicu, i pitaj je je li jela!" }
+    ],
+    "nacet": [
+      { "tko": "mate", "tekst": "U Londonu, mama. Kod kraljice. Kulen je... imao službenih obaveza." },
+      { "tko": "mama", "tekst": "Ako ga je kraljica jela, oprošteno ti je. Ako si ti, nije." },
+      { "tko": null, "zvuk": "svatovi", "tekst": "(Iza mamina glasa zatrubi dvadesetak automobila. Svaki drukčije.)" },
+      { "tko": "mate", "tekst": "Mama, tko to trubi?" },
+      { "tko": "mama", "tekst": "Neki svatovi. Ne mogu naći izlaz. Iz sale! Ajde, uspravi se, na dvoru si!" }
+    ]
+  },
+  "tocke": {
+    "hrana": {
+      "uputa": "Pojedi sendvič s krastavcem",
+      "prizor": "Bez korice i bez smisla.\nMate je pojeo devet. I dalje je bio na početku.",
+      "poslije": []
+    },
+    "posao": {
+      "uputa": "Složi žličice po veličini",
+      "prizor": "Žličice stoje kao orgulje.\nPercival je jednu pomaknuo za dlaku, iz navike.",
+      "poslije": [
+        { "tko": "percival", "tekst": "Zadovoljavajuće. To je najviša ocjena koju dajem. Evo vam deset funti, s njezinim licem." }
+      ]
+    },
+    "suvenir": {
+      "uputa": "Nešto se sjaji ispod čembala",
+      "poslije": [
+        { "tko": null, "slika": "suvenir-london", "naslov": "Suvenir: kraljevska žličica za čaj", "tekst": "Tristo prva. Percival je za nju znao, ali o njoj se ne govori od velike čajanke 1988." }
+      ]
+    }
+  },
+  "polazak": {
+    "zaglavlje": "Krećeš? Dvor čeka da kraljica zapleše.",
+    "kreni": "Nauči kraljicu plesati kolo",
+    "scena": [
+      { "tko": "kraljica", "tekst": "Valcer sam plesala 4.112 puta. Zaspala sam na 3.900. Imaš li ti nešto brže, mladiću?" },
+      { "tko": "mate", "tekst": "Imam kolo, veličanstvo. Svi se uhvate za ruke i nitko ne zna tko vodi." },
+      { "tko": "kraljica", "tekst": "To je kao vlada, samo s glazbom! Percivale, primite me pod ruku!" },
+      { "tko": "percival", "tekst": "Veličanstvo, protokol ne poznaje riječ \"potcupnuti\"." },
+      { "tko": "kraljica", "tekst": "Sad je poznaje. Čembalo! Brže nego što smijete!" }
+    ]
+  },
+  "vitez": [
+    { "tko": "kraljica", "tekst": "Bravo! Nisam se ovako oznojila od poplave u kokošinjcu! Donesite mi mač!" },
+    { "tko": "mate", "tekst": "Veličanstvo, stvarno nije potrebno, ja sam samo..." },
+    { "tko": "kraljica", "tekst": "Ne ti. On. Cijeli je ples držao ritam i ni jednom nije pogledao u noge." },
+    { "tko": null, "slika": "portret-jozo", "naslov": "Jozo", "zvuk": "uspjeh", "tekst": "(Mač dotakne lijevo krilo. Mač dotakne desno krilo. Dvor klekne.)" },
+    { "tko": "kraljica", "tekst": "Ustani, Sir Jozo!" },
+    { "tko": null, "slika": "portret-jozo", "naslov": "Jozo", "zvuk": "pijetao", "tekst": "(Dobio je i mali šljem. Stoji mu kao saliven. Matu nitko ne spominje.)" },
+    { "tko": null, "slika": "portret-henrietta", "naslov": "Lady Henrietta", "tekst": "(Lady Henrietta snese jaje od uzbuđenja. Percival gotovo podigne obje obrve.)" },
+    { "tko": "kraljica", "tekst": "A sad na aerodrom! Vozim ja. Kočiju mi ionako daju samo za mahanje." }
+  ],
+  "likovi": {
+    "sorry": {
+      "uputa": "Razgovaraj s gospodinom Sorryjem",
+      "prvi": [
+        { "tko": "mate", "tekst": "Kako ste, gospodine Sorry?" },
+        { "tko": "sorry", "ako": "tajna/cijel", "tekst": "Jeste li vidjeli Stonehenge? Ko nov! Gotovo da mi je neugodno koliko je čitav." },
+        { "tko": "sorry", "tekst": "Došao sam do dvjestotog lista živice. Svakom se ispričavam zasebno." },
+        { "tko": "mate", "tekst": "Moram na aerodrom. Znate li kako da izađemo?" },
+        { "tko": "sorry", "tekst": "Nitko ne izlazi dok traje božićni ples, a ples ne završava dok kraljica ne zapleše." },
+        { "tko": "sorry", "tekst": "A ona neće, jer su svi plesovi dosadni. Rekao sam da mi je žao, i rekla je da je i njoj." }
+      ],
+      "poslije": [
+        { "tko": "sorry", "tekst": "Dvjesto prvi list. Taj me nije ni pogledao. Potpuno ga razumijem." }
+      ]
+    },
+    "graham": {
+      "uputa": "Razgovaraj s gardistom Grahamom",
+      "prvi": [
+        { "tko": "mate", "tekst": "Dobar dan! Smijem li unutra?" },
+        { "tko": "graham", "tekst": "(Trepne jednom. To znači da.)" },
+        { "tko": "graham", "ako": "tajna/cijel", "tekst": "(Trepne pet puta. Prevedeno: jesi vidio Stonehenge? Ko nov.)" },
+        { "tko": "mate", "tekst": "A smijete li se vi uopće pomaknuti?" },
+        { "tko": "graham", "tekst": "(Trepne dvaput. To znači ne, ali i da ga svrbi nos od ožujka.)" },
+        { "tko": "mate", "tekst": "Hoćete da vam ja počešem nos?" },
+        { "tko": "graham", "tekst": "(Trepne osamnaest puta. Prevedeno: hvala, prijatelju, nikad ti ovo neću zaboraviti.)" },
+        { "tko": null, "slika": "portret-jozo", "naslov": "Jozo", "tekst": "(Jozo i Graham gledaju se dvije minute. Nitko ne trepne. Graham prvi popusti.)" }
+      ],
+      "poslije": [
+        { "tko": "graham", "tekst": "(Trepne polako. Mislim da je to bio osmijeh.)" }
+      ]
+    },
+    "kraljica": {
+      "uputa": "Razgovaraj s kraljicom",
+      "prvi": [
+        { "tko": "kraljica", "tekst": "A, ti si onaj koji mi je kroz živicu napravio prolaz! Kokoši su oduševljene. Trideset godina to tražim." },
+        { "tko": "kraljica", "ako": "tajna/cijel", "tekst": "Jesi vidio Stonehenge? Ko nov! Nitko ne zna kako, a svi tvrde da su oduvijek znali." },
+        { "tko": "kraljica", "ako": "tajna/palo", "tekst": "Znaš li Stonehenge? Moj je prapradjed tvrdio da se netko samo naslonio. Nitko mu nije vjerovao." },
+        { "tko": "mate", "tekst": "Veličanstvo, jako mi je žao." },
+        { "tko": "kraljica", "tekst": "Nemoj i ti. Onaj visoki se ispričao i u tvoje ime, i u ime tvoje djece." },
+        { "tko": "kraljica", "tekst": "Znaš što je najteže kad si kraljica? Svi stoje. Čovjek nikad ne zna je li netko umoran." },
+        { "tko": "kraljica", "tekst": "Zato volim kokoši. Lady Henrietta mi okrene leđa kad god pretjeram. Nitko drugi to ne smije." },
+        { "tko": null, "slika": "portret-henrietta", "naslov": "Lady Henrietta", "tekst": "(Lady Henrietta gleda Jozu. Jozo je prestao gledati bilo što drugo.)" },
+        { "tko": "kraljica", "tekst": "Je li to prvak iz Dublina? Pratila sam prijenos! Čaj? U najvećoj šalici, ona ima i svoju stražu." }
+      ],
+      "poslije": [
+        { "tko": "kraljica", "tekst": "Samo ti polako. Ja ovdje sjedim od krunidbe." }
+      ]
+    },
+    "percival": {
+      "uputa": "Razgovaraj s batlerom Percivalom",
+      "prvi": [
+        { "tko": "percival", "tekst": "Imate li pozivnicu?" },
+        { "tko": "mate", "tekst": "Imam kulen." },
+        { "tko": null, "slika": "portret-percival", "naslov": "Batler Percival", "tekst": "(Percival podigne obrvu. Prvi put od 1974. Dvorska povjesničarka to zapiše.)" },
+        { "tko": "percival", "ako": "tajna/cijel", "tekst": "Usput, jeste li vidjeli Stonehenge? Ko nov. To je i jedino što sam ikad pohvalio." },
+        { "tko": "mate", "tekst": "Moram do kraljice. Ako zapleše, ples će završiti i stići ću na let." },
+        { "tko": "percival", "tekst": "Do kraljice se ne može." },
+        { "tko": "mate", "tekst": "A zašto?" },
+        { "tko": "percival", "tekst": "Razlog je dosad bio dovoljan sam sebi. Nitko nije pitao." },
+        { "tko": "percival", "tekst": "Ipak, postoje iznimke: kušanje darova, laštenje tristo žličica, ili osam funti za živicu. Poredane su abecedno po neugodnosti." }
+      ],
+      "podsjetnik": [
+        { "tko": "percival", "tekst": "Još ste ovdje. Primijetio sam, iako to ne pokazujem." }
+      ],
+      "izbor": {
+        "zaglavlje": "U svakom slučaju prođe {osnovno}. Uz to:",
+        "A": {
+          "natpis": "Kulen na kušanje",
+          "prizor": "Kraljevski kušač zatražio je još jedno mišljenje.\nSvoje.",
+          "poslije": [
+            { "tko": "percival", "tekst": "Kušač je preživio. Zatim je preživio još četiri puta. Dar je prihvaćen." },
+            { "tko": "percival", "tekst": "Kraljica će vas primiti. Izašla je s balkona i sjela na prijestolje. Javite mi se kad ste spremni za ples." }
+          ]
+        },
+        "B": {
+          "natpis": "Ispoliraj 300 žličica",
+          "prizor": "U prvoj žličici Mate se vidi umoran.\nU tristotoj se vidi budućnost.",
+          "poslije": [
+            { "tko": "percival", "tekst": "U ovoj vidim svoj odraz. Izgleda gotovo sretno. Molim vas, nikome ni riječi." },
+            { "tko": "percival", "tekst": "Kraljica će vas primiti. Izašla je s balkona i sjela na prijestolje. Javite mi se kad ste spremni za ples." }
+          ]
+        },
+        "C": {
+          "natpis": "Plati oštećenu živicu",
+          "prizor": "Osam funti za živicu iz 1961.\nVrtlar je novac uokvirio, a rupu ostavio.",
+          "poslije": [
+            { "tko": "percival", "tekst": "Račun je podmiren. Rupa će se ubuduće zvati Istočni prolaz." },
+            { "tko": "percival", "tekst": "Kraljica će vas primiti. Izašla je s balkona i sjela na prijestolje. Javite mi se kad ste spremni za ples." }
+          ]
+        },
+        "odustani": {
+          "natpis": "Još ću razmisliti",
+          "poslije": [
+            { "tko": "percival", "tekst": "Kako želite. Ja o jednoj odluci razmišljam od 1974." }
+          ]
+        }
+      },
+      "rijeseno": [
+        { "tko": "percival", "tekst": "Dvor je postrojen, a čembalo naštimano. Jeste li spremni, gospodine s kulenom?" }
+      ],
+      "obavijest": "Kraljica je na prijestolju.\nJavi se Percivalu kad želiš plesati."
+    }
+  }
+}

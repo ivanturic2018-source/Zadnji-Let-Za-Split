@@ -1,0 +1,120 @@
+{
+  "naslov": [
+    "ZADNJI LET",
+    "ZA SPLIT"
+  ],
+  "stavke": [
+    {
+      "id": "nova",
+      "natpis": "Nova igra",
+      "stanje": "09:40",
+      "opis": "23. prosinca, 9:40. Kulen ima kartu\nza Split. Mate nema."
+    },
+    {
+      "id": "nastavi",
+      "natpis": "Nastavi",
+      "opis": ""
+    },
+    {
+      "id": "tajna",
+      "natpis": "Secret Level",
+      "stanje": "izlaz 0",
+      "opis": "Postoji izlaz kojeg nema na ploči.\nOvdje piše kako do njega."
+    },
+    {
+      "id": "ljestvica",
+      "natpis": "Ljestvica",
+      "stanje": "top 10",
+      "opis": "Tko je doletio na vrijeme,\na tko još čeka kofer."
+    },
+    {
+      "id": "suveniri",
+      "natpis": "Suveniri i završeci",
+      "stanje": "{broj} od {ukupno}",
+      "opis": "Mamina vitrina: što je Mate donio\ni kako je sve završilo."
+    },
+    {
+      "id": "odjeca",
+      "natpis": "Matina odjeća",
+      "stanje": "{broj} od {ukupno}",
+      "opis": "Svaki završetak donese novi komad.\nMama pegla, Mate nosi."
+    },
+    {
+      "id": "postavke",
+      "natpis": "Postavke",
+      "opis": "Glazba, zvukovi, brzina teksta\ni lakše mini igre."
+    }
+  ],
+  "zakljucano": {
+    "stanje": "zaključano",
+    "opis": "Prvo jednom dovedi Matu kući za Božić.\nTek se onda otvara."
+  },
+  "nastavi": {
+    "nema": {
+      "stanje": "prazno",
+      "opis": "Još nema spremljene igre.\nSprema se sama, ti samo putuj."
+    },
+    "ostecena": {
+      "stanje": "oštećeno",
+      "opis": "Spremljena igra ne može se pročitati."
+    },
+    "igra": "Spremljeno: {vrijeme}, {novac} {valuta}, kulen {kulen} %.\n{kamo}",
+    "dolazak": "Nastavljaš od dolaska u mjesto.",
+    "usred": "Nastavljaš tamo gdje je Mate stao.",
+    "voznja": "Mini igra je gotova, slijedi vožnja.",
+    "trk": "Mini igra je gotova, slijedi trk do izlaza 99."
+  },
+  "zamjena": {
+    "naslov": "Već imaš spremljenu igru: {mjesto}.",
+    "tekst": "Nova igra će je zamijeniti.\nSuveniri i završeci u vitrini ostaju.",
+    "da": "Kreni ispočetka",
+    "ne": "Natrag"
+  },
+  "ostecena": {
+    "naslov": "Spremljena igra je oštećena.",
+    "tekst": "Ne može se nastaviti, ali možeš krenuti ispočetka.\nSuveniri i završeci u vitrini ostaju.",
+    "da": "Nova igra",
+    "ne": "Natrag"
+  },
+  "pauza": {
+    "naslov": "Pauza",
+    "stavke": [
+      {
+        "id": "nastavi",
+        "natpis": "Nastavi"
+      },
+      {
+        "id": "postavke",
+        "natpis": "Postavke"
+      },
+      {
+        "id": "izbornik",
+        "natpis": "Glavni izbornik"
+      }
+    ]
+  },
+  "mobitel": {
+    "okreni": [
+      "Okreni mobitel",
+      "Avion za Split leti samo vodoravno."
+    ],
+    "puniZaslon": {
+      "dodir": [
+        "Dodirni za cijeli zaslon."
+      ],
+      "pocetniZaslon": [
+        "Za cijeli zaslon: Podijeli,",
+        "pa Dodaj na početni zaslon."
+      ]
+    },
+    "gumbi": {
+      "lijevo": "Lijevo",
+      "desno": "Desno",
+      "gore": "Gore",
+      "dolje": "Dolje",
+      "radnja": "Razgovor i radnja",
+      "trk": "Trčanje",
+      "pauza": "Pauza"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "naslov": "Secret Level",
+  "koraci": [
+    {
+      "gdje": "Loch Ness",
+      "tekst": "Uzmi suvenir: kamen\ns uklesanom spiralom."
+    },
+    {
+      "gdje": "Swindon, kružni tok",
+      "tekst": "Prije mini igre tri puta\npozdravi kamen na otoku."
+    },
+    {
+      "gdje": "Swindon, cesta",
+      "tekst": "Odigraj mini igru i skreni\nza putokazom u magli."
+    }
+  ],
+  "savjet": {
+    "jos": "Stigneš i u spremljenoj igri.\nU izborniku odaberi \"Nastavi\".",
+    "nova": "Kreni s \"Nova igra\". Sve tri\nstvari moraju biti u istoj igri.",
+    "otkriven": "Gradilište već poznaješ.\nRadovi traju i u novoj igri."
+  },
+  "natrag": "Natrag"
+}

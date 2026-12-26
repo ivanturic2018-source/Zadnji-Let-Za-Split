@@ -1,0 +1,138 @@
+{
+  "uvod": [
+    { "tko": "kraljica", "tekst": "Evo nas! Pedeset minuta, jedan puž i nijedna kazna." },
+    { "tko": "mate", "tekst": "Hvala vam, veličanstvo. A kako ćete natrag?" },
+    { "tko": "kraljica", "tekst": "Natraške. Ovu kočiju nitko nije uspio okrenuti od 1762." },
+    { "tko": null, "slika": "portret-jozo", "naslov": "Jozo", "tekst": "(Jozo maše krilom sve dok Lady Henrietta ne postane točkica. I još malo nakon toga.)" },
+    { "tko": "razglas", "zvuk": "zvono", "tekst": "Let za Split, izlaz 14. Ispravak: izlaz 63. Ispravak: gledajte ploču i nadajte se." }
+  ],
+  "najave": [
+    [
+      { "tko": "razglas", "zvuk": "zvono", "tekst": "Let za Split, izlaz 27. Molimo putnike da ne trče. Izlaz trči umjesto njih." }
+    ],
+    [
+      { "tko": "razglas", "zvuk": "zvono", "tekst": "Zadnja promjena izlaza bila je predzadnja. Let za Split, izlaz 8." },
+      { "tko": "mate", "tekst": "Tko to uopće mijenja?" },
+      { "tko": "razglas", "tekst": "To se pitam i ja, gospodine s pijetlom." }
+    ]
+  ],
+  "zoveMamu": [
+    { "tko": "mate", "tekst": "Čekaj. Mama me ovdje nije zvala. Ni jednom." },
+    { "tko": "mate", "tekst": "Dobro. Onda ću ja nju." },
+    { "tko": null, "zvuk": "mobitel", "tekst": "(Mate prvi put u životu sam nazove mamu. Negdje blizu zazvoni mobitel.)" },
+    { "tko": "mama", "tekst": "Halo? Što se dogodilo?!" },
+    { "tko": "mate", "tekst": "Ništa, mama. Samo zovem." },
+    { "tko": "mama", "tekst": "Ti. Zoveš. Mene. Čekaj da sjednem. Dobro, već sjedim." },
+    { "tko": "mate", "tekst": "Kako te dobro čujem. Kao da si tu." },
+    { "tko": null, "tekst": "(Gospođa na klupi naglo okrene stranicu. Novine su joj naopako.)" },
+    { "tko": "mama", "tekst": "To je dobra veza! Jesi jeo?" },
+    { "tko": "mate", "tekst": "Jesam. Vidimo se večeras, mama." },
+    { "tko": "mama", "tekst": "I prije nego što misliš. Hoću reći, sretan put!" }
+  ],
+  "tocke": {
+    "hrana": {
+      "uputa": "Kupi sendvič na popustu",
+      "prizor": "Jedini popust u povijesti aerodroma: jedan peni.\nMatu su slikali pokraj plakata.",
+      "poslije": []
+    },
+    "posao": {
+      "uputa": "Spoji kolica u vlak",
+      "prizor": "Vlak od kolica dobio je i vagon-restoran.\nU njemu je netko zaboravio bananu.",
+      "poslije": [
+        { "tko": "winston", "tekst": "Jedini vlak danas koji je krenuo na vrijeme. Evo ti deset funti." }
+      ]
+    },
+    "suvenir": {
+      "uputa": "Nešto se sjaji među izgubljenim koferima",
+      "poslije": [
+        { "tko": null, "slika": "suvenir-aerodrom", "naslov": "Suvenir: privjesak za kofer \"HITNO, OTPRILIKE\"", "tekst": "Visio je na koferu koji je ovdje od 1998. Vlasnik i dalje javlja da stiže svaki čas." }
+      ]
+    }
+  },
+  "polazak": {
+    "zaglavlje": "Krećeš? Kulen putuje prema Sydneyu.",
+    "kreni": "Skoči na pokretne trake",
+    "scena": [
+      { "tko": "beverly", "tekst": "Strogo je zabranjeno trčati po trakama." },
+      { "tko": "mate", "tekst": "Znam." },
+      { "tko": "beverly", "tekst": "Zato ću sad jednu minutu gledati u strop. Lijep je to strop." },
+      { "tko": "winston", "tekst": "Mladiću! Kad dolje zazvoni, sve se trake okrenu! Vjeruj prolazu, a ne traci!" },
+      { "tko": null, "slika": "portret-jozo", "naslov": "Jozo", "tekst": "(Jozo je već spustio vizir.)" }
+    ]
+  },
+  "likovi": {
+    "winston": {
+      "uputa": "Razgovaraj sa spremačem Winstonom",
+      "prvi": [
+        { "tko": "mate", "tekst": "Oprostite, kako se najbrže dođe do izlaza za Split?" },
+        { "tko": "winston", "tekst": "Do kojeg? Danas ih je bilo jedanaest. Znam prečac do svakoga." },
+        { "tko": "winston", "tekst": "Kroz ormar s metlama, lijevo kod kišobrana, pa kroz 2009. godinu." },
+        { "tko": "mate", "tekst": "Kroz godinu?" },
+        { "tko": "winston", "tekst": "Tamo još visi stari kalendar. Nitko ga nema srca skinuti." },
+        { "tko": "winston", "tekst": "Trideset godina perem ove podove. Čovjeka upoznaš po tragu. Ti žuriš, a pijetao ne." },
+        { "tko": null, "slika": "portret-jozo", "naslov": "Jozo", "tekst": "(Jozo se okrene i pogleda svoj trag. Ravan je kao crta.)" },
+        { "tko": "winston", "tekst": "Ako ikad zakasniš na let, javi se. Uvijek mi treba još jedna krpa." }
+      ],
+      "poslije": [
+        { "tko": "winston", "tekst": "Pazi, mokro. I ovdje. A ondje će biti za pet minuta." }
+      ]
+    },
+    "beverly": {
+      "uputa": "Razgovaraj sa zaštitarkom Beverly",
+      "prvi": [
+        { "tko": "beverly", "tekst": "Jeste li sami pakirali torbu?" },
+        { "tko": "mate", "tekst": "Mama." },
+        { "tko": "beverly", "tekst": "Onda je sve unutra." },
+        { "tko": "beverly", "tekst": "Skener pokazuje šal, drugi šal, iglice za svaki slučaj i jednog vrlo mirnog putnika." },
+        { "tko": "mate", "tekst": "To je kulen. Karta glasi na njega." },
+        { "tko": "beverly", "tekst": "Je li kulen tekućina?" },
+        { "tko": "mate", "tekst": "Bio bi da je ljeto." },
+        { "tko": "beverly", "tekst": "Za to moram zvati šefa. Šef sam ja, a ja sam na pauzi." },
+        { "tko": "beverly", "tekst": "Može ovako: uzorak za laboratorij, pomoć s ladicama ili brza kontrola za osam funti. Čaj dobijete u svakom slučaju." }
+      ],
+      "podsjetnik": [
+        { "tko": "beverly", "tekst": "Opet vi. Ruke gore, čarape dolje. Šalim se, to radimo utorkom." }
+      ],
+      "izbor": {
+        "zaglavlje": "U svakom slučaju prođe {osnovno}. Uz to:",
+        "A": {
+          "natpis": "Uzorak za laboratorij",
+          "prizor": "Laboratorij je uzorak pomirisao, izmjerio i prožvakao.\nZa pouzdan rezultat traže još jedan.",
+          "poslije": [
+            { "tko": "beverly", "tekst": "Laboratorij potvrđuje: nije tekućina. I pita ima li kruha." },
+            { "tko": null, "zvuk": "skljoc", "tekst": "(Dok ste raspravljali, kulen je otišao krivom trakom. Medalja je tiho zazvonila.)" },
+            { "tko": "beverly", "tekst": "O ne. To je traka za Sydney. Javite mi se kad budete spremni trčati." }
+          ]
+        },
+        "B": {
+          "natpis": "Složi plastične ladice",
+          "prizor": "Četiristo ladica složeno je po veličini.\nSve su iste veličine. Beverly je ipak dvije zamijenila.",
+          "poslije": [
+            { "tko": "beverly", "tekst": "Ovako uredno nije bilo od otvorenja. Zapljeskala bih, ali držim ladicu." },
+            { "tko": null, "zvuk": "skljoc", "tekst": "(U jednoj od njih bio je kulen. Upravo odlazi krivom trakom.)" },
+            { "tko": "beverly", "tekst": "O ne. To je traka za Sydney. Javite mi se kad budete spremni trčati." }
+          ]
+        },
+        "C": {
+          "natpis": "Plati brzu kontrolu",
+          "prizor": "Brza kontrola ista je kao i obična,\nsamo se svi brže smiješe.",
+          "poslije": [
+            { "tko": "beverly", "tekst": "Izvolite račun, smiješak i vrećicu za tekućine koje nemate." },
+            { "tko": null, "zvuk": "skljoc", "tekst": "(Kulen je prošao još brže od Mate. I to krivom trakom.)" },
+            { "tko": "beverly", "tekst": "O ne. To je traka za Sydney. Javite mi se kad budete spremni trčati." }
+          ]
+        },
+        "odustani": {
+          "natpis": "Još ću razmisliti",
+          "poslije": [
+            { "tko": "beverly", "tekst": "Samo polako. Red iza vas čeka od jutra i još nije pitao na što." }
+          ]
+        }
+      },
+      "rijeseno": [
+        { "tko": "beverly", "tekst": "Kulen je na trakama ispod nas. Dolje svaka traka ide kamo hoće." }
+      ],
+      "obavijest": "Kulen je na traci za Sydney!\nJavi se Beverly da te pusti za njim."
+    }
+  }
+}
