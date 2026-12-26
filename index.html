@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="hr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#2a1a38" />
+    <title>Zadnji let za Split</title>
+    <!-- Igra dodana na početni zaslon mobitela otvara se bez trake preglednika. -->
+    <link rel="manifest" href="./igra.webmanifest" />
+    <link rel="icon" type="image/png" href="./ikone/ikona-192.png" />
+    <link rel="apple-touch-icon" href="./ikone/ikona-192.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Zadnji let" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <script>
+      // Vite umjesto oznake upiše način rada. Ako je ostala, stranica je otvorena bez njega
+      // (npr. Live Server ili dvoklik), a preglednik ne zna pokrenuti TypeScript.
+      if ('production'[0] === '%') {
+        const igra = 'http://localhost:5174/';
+        // Pokrenuta igra ima i ljestvicu; inače se otvori gotova verzija iz mape dist.
+        fetch(igra, { mode: 'no-cors', signal: AbortSignal.timeout(1000) }).then(
+          () => location.replace(igra),
+          () => location.replace('dist/index.html'),
+        );
+      }
+    </script>
+    <style>html,body{touch-action:none;background:#2a1a38;height:100%;margin:0;overflow:hidden}#igra{place-items:center;height:100dvh;display:grid}canvas{image-rendering:pixelated;display:block}</style>
+    <script defer src="./assets/index-D6slB1WQ.js"></script>
+  </head>
+  <body>
+    <div id="igra"></div>
+  </body>
+</html>
