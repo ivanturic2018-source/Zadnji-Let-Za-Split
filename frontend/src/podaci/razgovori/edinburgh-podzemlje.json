@@ -106,7 +106,7 @@
       "izbor": {
         "zaglavlje": "U svakom slučaju prođe {osnovno}. Uz to:",
         "A": {
-          "natpis": "Daj Hectoru da pomiriše kulen",
+          "natpis": "Pokaži Hectoru kulen",
           "prizor": "Hector je udahnuo prvi put od 1703.\nZatim je pokazao kroz tri zida, bez greške.",
           "poslije": [
             { "tko": "hector", "tekst": "Paprika! Sjećam se! Lijevo kod pekara, pa ravno! Pekar je doduše zatvoren od 1760." },
@@ -116,7 +116,7 @@
           ]
         },
         "B": {
-          "natpis": "Nosi kutije svijeća i pali lampe",
+          "natpis": "Nosi svijeće i pali lampe",
           "prizor": "Dvanaest kutija, četrdeset lampi.\nPropuh je iza Mate gasio svaku drugu.",
           "poslije": [
             { "tko": "mate", "tekst": "Upalio sam sve. Dvaput." },
@@ -126,7 +126,7 @@
           ]
         },
         "C": {
-          "natpis": "Plati ulaznicu i kartu prolaza",
+          "natpis": "Plati ulaznicu i kartu",
           "prizor": "Karta je iz 1765. i jako detaljna.\nNa njoj fali samo ono što je srušeno.",
           "poslije": [
             { "tko": "morag", "tekst": "Legenda kaže: osam funti, a karta je suvenir i ne prima se natrag." },

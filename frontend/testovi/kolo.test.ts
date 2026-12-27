@@ -89,6 +89,19 @@ describe('kolo na dvoru', () => {
     expect(udio(SPOR).lose).toBeLessThan(udio(SPOR, prije).lose * 0.7);
   });
 
+  it('na mobitelu je još barem 10 % lakše, a ni uz lakše mini igre nije teže', () => {
+    const { lakse, ...prstima } = kolo.prstima;
+    const promasaja = (tko: Plesac, brojke: typeof kolo) => Array.from({ length: 300 }, (_, i) => 100 - plesi(tko, brojke, i + 1)).reduce((a, b) => a + b) / 300;
+    const parovi = [[kolo, { ...kolo, ...prstima }], [{ ...kolo, ...kolo.lakse }, { ...kolo, ...kolo.lakse, ...prstima, ...lakse }]] as const;
+    // Uz lakše mini igre pogrešaka je već toliko malo da se tek ne smiju povećati.
+    for (const [i, [tipke, prsti]] of parovi.entries()) {
+      if (import.meta.env.VITE_TEZINA) console.log('kolo na mobitelu', promasaja(SPRETAN, tipke), promasaja(SPRETAN, prsti), JSON.stringify([udio(SPRETAN, prsti), udio(SPOR, prsti)]));
+      expect(promasaja(SPRETAN, prsti)).toBeLessThan(promasaja(SPRETAN, tipke) * (i ? 1 : 0.9));
+    }
+    // Spor igrač griješi i strelicu, ne samo ritam, pa se kod njega gleda koliko često izgubi.
+    expect(udio(SPOR, parovi[0][1]).lose).toBeLessThan(udio(SPOR, parovi[0][0]).lose * 0.9);
+  });
+
   it('težina: odlično je moguće, ali spretnom igraču nije zajamčeno', () => {
     const rezultati = { robot: udio(ROBOT), spretan: udio(SPRETAN), spor: udio(SPOR), sporLakse: udio(SPOR, { ...kolo, ...kolo.lakse }) };
     if (import.meta.env.VITE_TEZINA) console.log('kolo', JSON.stringify(rezultati), [1, 2, 3].map((i) => [plesi(ROBOT, kolo, i), plesi(SPRETAN, kolo, i), plesi(SPOR, kolo, i)].map(Math.round).join('/')).join(' '));

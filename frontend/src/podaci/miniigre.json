@@ -248,8 +248,8 @@
     },
     "komentari": {
       "odlicno": "Morag: \"Legenda kaže da nitko nije bio brži. Dosad je i bila istina.\"",
-      "prolaz": "Hector: \"Tri stoljeća tražim taj izlaz, a on ga nađe na prvi pokušaj.\"",
-      "lose": "Morag: \"Legenda kaže da ga je van izveo pijetao. Legenda je svježa.\""
+      "prolaz": "Hector: \"Tri stoljeća ga tražim, a on ga nađe iz prve.\"",
+      "lose": "Morag: \"Legenda kaže da ga je van izveo pijetao.\""
     }
   },
   "penali": {
@@ -305,8 +305,8 @@
   },
   "brod": {
     "naziv": "Uski brod",
-    "upute": "Lijevo i desno okreću brod, gore je naprijed, dolje natrag. Klizi i kad\npustiš gas. Kad si uz ustavu, otvori je s E. Pazi na obale i patke.",
-    "uputeDodir": "Lijevo i desno okreću brod, gore je naprijed, dolje natrag. Klizi i kad\npustiš gas. Uz ustavu pritisni E. Pazi na obale i patke.",
+    "upute": "Desno je naprijed, lijevo natrag, a gore i dolje okreću brod.\nKlizi i kad pustiš gas. Uz ustavu pritisni E. Pazi na obale i patke.",
+    "uputeDodir": "Desno je naprijed, lijevo natrag, a gore i dolje okreću brod.\nKlizi i kad pustiš gas. Uz ustavu pritisni E. Pazi na obale i patke.",
     "gumbi": [
       "lijevo",
       "desno",
@@ -600,6 +600,14 @@
       "odlicno": "Kraljica: \"Napokon ples u kojem se smije vikati!\"",
       "prolaz": "Percival: \"Dvije su perike pale. To je u okviru protokola.\"",
       "lose": "Kraljica: \"Zgazio si mi nogu triput. Trebala sam te jučer!\""
+    },
+    "prstima": {
+      "prozor": 0.13,
+      "putuje": 2.3,
+      "lakse": {
+        "prozor": 0.175,
+        "putuje": 2.8
+      }
     }
   },
   "trake": {

@@ -68,7 +68,7 @@ export interface PodaciMjesta {
   dolaziUZavojima?: boolean;
   /** Vozilo kojim je Mate stigao i koje nakon uvoda odlazi. */
   dolazak?: Polozaj & { vozilo: VrstaVozila; /** Odleti, umjesto da se odveze. */ uzlet?: boolean; /** Uleti bez kočnica i ostane gdje je stao. */ uleti?: boolean; /** Boje onoga što pritom razleti; bez toga lišće živice. */ krhotine?: string[]; /** Vrati se natraške, jer se ne zna okrenuti. */ natraske?: boolean };
-  /** Ispod upute ide tamna podloga, jer se na pijesku ne bi vidjela. */
+  /** Ispod upute ide tamna podloga, jer se na pijesku ili preko crta na cesti ne bi vidjela. */
   svijetloTlo?: boolean;
   /** Stoji dok igrač ne krene; na mobitelu, ako postoji, ona za gumbe na ekranu. */
   uputa: string;

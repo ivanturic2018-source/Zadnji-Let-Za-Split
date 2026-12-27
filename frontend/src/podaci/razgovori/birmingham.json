@@ -116,7 +116,7 @@
       "izbor": {
         "zaglavlje": "U svakom slučaju prođe {osnovno}. Uz to:",
         "A": {
-          "natpis": "Daj Barryju kulen na brodskom kruhu",
+          "natpis": "Daj Barryju kulen i kruh",
           "prizor": "Barry je zagrizao, prožvakao i progutao.\nSve isti dan.",
           "poslije": [
             { "tko": "barry", "tekst": "Dobro." },
@@ -125,7 +125,7 @@
           ]
         },
         "B": {
-          "natpis": "Okreći teški vitao na ustavi",
+          "natpis": "Okreći teški vitao",
           "prizor": "Vitao je stariji od grada i jednako tvrdoglav.\nMate je na kraju okretao i u snu.",
           "poslije": [
             { "tko": "mate", "tekst": "Gotovo! Je li to to?" },

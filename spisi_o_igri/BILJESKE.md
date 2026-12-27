@@ -140,13 +140,19 @@ Repozitorij: <https://github.com/ivanturic2018-source/Zadnji-Let-Za-Split>
 - [x] Stara spremljena igra se učita, a level koji je prošla preskoči; mama za njega ništa ne predbacuje
 - [x] Cijela igra s dvanaest mjesta prijeđena automatskim igračem četiri puta, i jednom iz stare spremljene igre
 
+### Druge primjedbe s mobitela
+- [x] Odgovori u podzemlju i Birminghamu više ne ulaze u cijene; test to sada provjerava za sva mjesta, vožnje, upute i komentare
+- [x] "Uski brod": desno je naprijed, lijevo natrag, a gore i dolje skreću, i na tipkovnici i na mobitelu
+- [x] "Kolo na dvoru" je na mobitelu lakše: spretan igrač griješi 15 % manje, a spor gubi 22 % umjesto 44 % puta
+- [x] Upute u Swindonu imaju tamnu podlogu, pa ih crte na cesti ne prekrižuju
+
 ### Usput napravljeno prije reda
 - [x] Irska, škotska, engleska, velška i dvorska melodija te melodije svih deset mini igara (korak 10)
 - [x] Zvukovi: avion, brodska sirena, poštanska traka s razglasom, žig, fotoaparat, gajde, grgljanje, vjetar, zviždaljka, udarac lopte, dugačka najava, navijanje, vlak, truba Morisa, kotrljanje, svatovi (korak 10)
 - [x] Rok, bodovi, granice i popis mjesta u backendu, jer testovi traže da se slažu s igrom (korak 11)
 - [x] Stari razgovori, vožnje, mini igre, poslovi i Varaždin obrisani iz `zadnji-let/` (korak 10)
 
-Provjere: 284 testa za igru i 100 za backend prolaze, provjera tipova je bez grešaka.
+Provjere: 309 testova za igru i 100 za backend prolaze, provjera tipova je bez grešaka.
 
 ---
 

@@ -78,7 +78,8 @@ export class Brod extends MiniIgra<'brod'> {
     if (!this.traje) return;
     const { smjer, smjerOkomito } = this.kontrole;
     if (this.kontrole.radnja()) this.kanal.otvori();
-    for (const dogadaj of this.kanal.osvjezi(dt, smjer, -smjerOkomito)) this.javi(dogadaj);
+    // Kanal ide udesno, pa je desno naprijed, a gore i dolje skreću onamo kamo i pokazuju.
+    for (const dogadaj of this.kanal.osvjezi(dt, smjerOkomito, smjer)) this.javi(dogadaj);
     this.postavi();
     if (!this.kanal.gotovo) return;
     this.brod.setAlpha(1);

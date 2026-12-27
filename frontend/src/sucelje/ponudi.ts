@@ -14,6 +14,7 @@ import { sTitulom } from '../sustavi/vitez';
 import { trajanje } from '../sustavi/vrijeme';
 import { DUBINA } from './dubine';
 import { Popis, type Stavka } from './Popis';
+import { STUPCI } from './stupci';
 
 export interface Mogucnost<T extends string> {
   id: T;
@@ -42,10 +43,10 @@ const predznak = (broj: number) => (broj > 0 ? `+${broj}` : `${broj}`);
 /** Učinak u stupcima, istim redom i s istim sličicama kao na traci sa stanjem. */
 function stupci(u: Ucinak = {}): Stavka['cijene'] {
   return [
-    { x: 138, ikona: IKONA.sat, iznos: u.minute, tekst: `+${trajanje(u.minute ?? 0)}` },
-    { x: 188, ikona: IKONA.energija, iznos: u.energija, tekst: predznak(u.energija ?? 0) },
-    { x: 222, ikona: IKONA.novac, iznos: u.novac, tekst: `${predznak(u.novac ?? 0)} ${igra.valuta}` },
-    { x: 256, ikona: IKONA.kulen, iznos: u.kulen, tekst: `${predznak(u.kulen ?? 0)} %` },
+    { x: STUPCI.minute, ikona: IKONA.sat, iznos: u.minute, tekst: `+${trajanje(u.minute ?? 0)}` },
+    { x: STUPCI.energija, ikona: IKONA.energija, iznos: u.energija, tekst: predznak(u.energija ?? 0) },
+    { x: STUPCI.novac, ikona: IKONA.novac, iznos: u.novac, tekst: `${predznak(u.novac ?? 0)} ${igra.valuta}` },
+    { x: STUPCI.kulen, ikona: IKONA.kulen, iznos: u.kulen, tekst: `${predznak(u.kulen ?? 0)} %` },
   ].filter((stupac) => stupac.iznos);
 }
 
