@@ -9,6 +9,7 @@ import { ponudi } from '../sucelje/ponudi';
 import { RutaNaKarti } from '../sucelje/RutaNaKarti';
 import { cekaj, Zatamnjenje } from '../sucelje/Zatamnjenje';
 import type { ImeMiniIgre } from '../miniigre/MiniIgra';
+import { imena } from '../sustavi/bend';
 import { brojOdlicnih, izracunajBodove, NAJVISE_BODOVA } from '../sustavi/bodovi';
 import { SIRINA, VISINA } from '../sustavi/ekran';
 import { Kontrole } from '../sustavi/kontrole';
@@ -17,6 +18,7 @@ import { opisOdluke, tekstoviMjesta } from '../sustavi/razgovori';
 import { obrisiIgru } from '../sustavi/spremanje';
 import { igra } from '../sustavi/stanje';
 import { ima } from '../sustavi/tajna';
+import { popuni } from '../sustavi/tekst';
 import { danISat } from '../sustavi/vrijeme';
 import { MAMINIH_POZIVA, odaberiZavrsetak } from '../sustavi/zavrsetak';
 import { glazba, sviraj } from '../sustavi/zvuk';
@@ -208,6 +210,7 @@ export class Spica extends Phaser.Scene {
   private sloziPopis(): Phaser.GameObjects.Container {
     const { minute, kulen, suveniri, mamaPozivi } = igra.sada;
     const vrijednosti: Record<string, string | number> = {
+      ...imena,
       zavrsetak: odaberiZavrsetak(igra.sada).naziv,
       stigao: danISat(minute),
       kulen,
@@ -227,10 +230,8 @@ export class Spica extends Phaser.Scene {
     };
     for (const { naslov, redci, ako } of spica.popis as { naslov: string; redci: string[]; ako?: string }[]) {
       if (ako && !igra.sada.obavljeno.includes(ako)) continue;
-      redak(naslov, OSNOVNE.zlatna);
-      for (const tekst of redci) {
-        redak(tekst.replace(/\{(\w+)\}/g, (_, ime: string) => String(vrijednosti[ime])), OSNOVNE.krema);
-      }
+      redak(popuni(naslov, vrijednosti), OSNOVNE.zlatna);
+      for (const tekst of redci) redak(popuni(tekst, vrijednosti), OSNOVNE.krema);
       y += VISINA_REDA;
     }
     this.krajPopisa = -y;

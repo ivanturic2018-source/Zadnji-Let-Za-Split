@@ -8,7 +8,7 @@ import { kasno, kulenKadar, mamaPamti, odaberiZavrsetak, suputnici, zavrseci } f
 
 const mjesta = karta.ruta.map((m) => m.mjesto);
 const sPozivom = mjesta.slice(0, -1);
-const ishod = (minute: number, kulen: number, suvenira = 0, poziva = 11) => ({
+const ishod = (minute: number, kulen: number, suvenira = 0, poziva = 12) => ({
   minute,
   kulen,
   suveniri: mjesta.slice(0, suvenira),
@@ -18,21 +18,21 @@ const ishod = (minute: number, kulen: number, suvenira = 0, poziva = 11) => ({
 
 describe('odabir završetka', () => {
   it.each([
-    ['legenda', 1880, 80, 12, 11],
-    ['legenda', 1510, 100, 12, 11],
+    ['legenda', 1880, 80, 13, 12],
+    ['legenda', 1510, 100, 13, 12],
     // Za Legendu mora biti ispunjeno baš sve
-    ['prvak', 1880, 79, 12, 11],
-    ['prvak', 1880, 100, 11, 11],
-    ['prvak', 1880, 100, 12, 10],
+    ['prvak', 1880, 79, 13, 12],
+    ['prvak', 1880, 100, 12, 12],
+    ['prvak', 1880, 100, 13, 11],
     ['prvak', 1880, 60, 0, 0],
-    ['sin', 1880, 59, 12, 11],
+    ['sin', 1880, 59, 13, 12],
     ['sin', 1880, 20, 0, 0],
-    ['medalja', 1880, 19, 12, 11],
+    ['medalja', 1880, 19, 13, 12],
     ['medalja', 1880, 0, 0, 0],
     // Minutu nakon roka više nije važno koliko je sve ostalo dobro
-    ['badnjak', 1881, 100, 12, 11],
+    ['badnjak', 1881, 100, 13, 12],
     ['badnjak', 1881, 20, 0, 0],
-    ['smjena', 1881, 19, 12, 11],
+    ['smjena', 1881, 19, 13, 12],
     ['smjena', 5000, 0, 0, 0],
   ])('%s: %i minuta, %i %% kulena, %i suvenira, %i javljanja', (id, minute, kulen, suvenira, poziva) => {
     expect(odaberiZavrsetak(ishod(minute, kulen, suvenira, poziva)).id).toBe(id);
@@ -72,7 +72,7 @@ describe('kraj priče', () => {
     for (const m of [uAvionu, kasno]) expect(tekst(m)).toMatch(/Jesi jeo\?[\s\S]*jedno mjesto iza/);
   });
 
-  it('na trku su likovi iz svih jedanaest ranijih mjesta, redom, a gospodin Sorry je na vratima', () => {
+  it('na trku su likovi iz svih dvanaest ranijih mjesta, redom, a gospodin Sorry je na vratima', () => {
     const naTrku = trk.susreti.flatMap((s) => s.likovi);
     for (const mjesto of MJESTA.slice(0, -1)) expect(podaciMjesta(mjesto).likovi.some(({ lik }) => naTrku.includes(lik)), mjesto).toBe(true);
     expect(trk.susreti.at(-1)).toMatchObject({ likovi: ['sorry'], tekstKasno: expect.any(String) });
@@ -92,18 +92,18 @@ describe('kraj priče', () => {
 
 describe('mamina dodatna rečenica', () => {
   it('stiže tek nakon tri propuštena poziva', () => {
-    expect(mamaPamti(ishod(1300, 50, 0, 11))).toEqual([]);
-    expect(mamaPamti(ishod(1300, 50, 0, 9))).toEqual([]);
-    expect(mamaPamti(ishod(1300, 50, 0, 8))).toHaveLength(1);
+    expect(mamaPamti(ishod(1300, 50, 0, 12))).toEqual([]);
+    expect(mamaPamti(ishod(1300, 50, 0, 10))).toEqual([]);
+    expect(mamaPamti(ishod(1300, 50, 0, 9))).toHaveLength(1);
   });
 
   it('spominje koliko ih je bilo', () => {
-    expect(mamaPamti(ishod(1300, 50, 0, 3))[0]).toMatchObject({ tko: 'mama', tekst: expect.stringMatching(/ 11 puta, a 8 puta se nisi javio\./) });
+    expect(mamaPamti(ishod(1300, 50, 0, 3))[0]).toMatchObject({ tko: 'mama', tekst: expect.stringMatching(/ 12 puta, a 9 puta se nisi javio\./) });
   });
 
   it('ne predbacuje pozive iz levela kojih u staroj spremljenoj igri nije ni bilo', () => {
     const { miniIgre, ...stara } = ishod(1300, 50);
-    const { 'edinburgh-podzemlje': _, birmingham: __, ...bezNovih } = miniIgre;
+    const { 'edinburgh-podzemlje': _, birmingham: __, liverpool: ___, ...bezNovih } = miniIgre;
     const mamaPozivi = stara.mamaPozivi.filter((m) => m in bezNovih).slice(0, 7);
     expect(mamaPamti({ mamaPozivi, miniIgre: bezNovih })).toEqual([]);
     expect(mamaPamti({ mamaPozivi: mamaPozivi.slice(0, 6), miniIgre: bezNovih })[0]!.tekst).toMatch(/ 9 puta, a 3 puta se nisi javio\./);

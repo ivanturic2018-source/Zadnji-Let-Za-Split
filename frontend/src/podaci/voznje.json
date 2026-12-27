@@ -750,26 +750,26 @@
     "dolazak": "Mate je zaspao između dva zahoda.\nTrevor je naglo skrenuo. Sjetio se nečega iz 1998."
   },
   "birmingham": {
-    "do": "llanfair",
-    "minute": 100,
+    "do": "liverpool",
+    "minute": 40,
     "vozilo": "curry",
     "brzina": 104,
-    "krajolik": "wales",
-    "vozi": "Priya, dostavni kombi",
+    "krajolik": "engleska",
+    "vozi": "Priya, večera za bend",
     "dijelovi": [
       {
         "redci": [
           {
             "tko": "priya",
-            "tekst": "Curry straga, čokolada u sredini, vi naprijed. Tako se slaže i torta."
+            "tekst": "Curry straga, torta u sredini, vi naprijed. Kumin, korijander, kurkuma, kardamom..."
           },
           {
             "tko": "mate",
-            "tekst": "Zašto miješate mjenjačem?"
+            "tekst": "Zašto nabrajate?"
           },
           {
             "tko": "priya",
-            "tekst": "Ne miješam. Četvrta brzina samo traži lagano kružno. I malo soli."
+            "tekst": "Tako vozim. Kod klinčića se skreće lijevo."
           },
           {
             "tko": null,
@@ -783,11 +783,11 @@
         "redci": [
           {
             "tko": "mate",
-            "tekst": "Koliko još ima do Walesa?"
+            "tekst": "Koliko još ima do Liverpoola?"
           },
           {
             "tko": "priya",
-            "tekst": "Pola žlice."
+            "tekst": "Čili, crni papar, đumbir. Znači, pola žlice."
           },
           {
             "tko": "mate",
@@ -800,35 +800,35 @@
         ]
       },
       {
-        "dogadaj": "bala-inje",
+        "dogadaj": "galeb",
         "redci": [
           {
             "tko": "priya",
-            "tekst": "Vidiš onu maglu? To je luk. Netko u dolini prži luk na prejakoj vatri. Osjetim odavde."
+            "tekst": "Galeb! Blizu smo mora. Zatvori prozor, taj zna što vozim."
           }
         ]
       }
     ],
-    "pitanje": "Iza sjedala nešto divno miriši. Što ćeš?",
+    "pitanje": "Kombi miriše na dvanaest začina. Što ćeš?",
     "odgovori": [
       {
-        "natpis": "Smijem li probati?",
+        "natpis": "Ima li nešto neljuto?",
         "ucinak": {
           "energija": 5
         },
         "poslije": [
           {
             "tko": "priya",
-            "tekst": "Jednu žlicu. Mojom mjerom, ne tvojom."
+            "tekst": "Ima. Voda."
           },
           {
-            "tko": null,
-            "tekst": "(Mjera je bila lopatica za snijeg.)"
+            "tko": "priya",
+            "tekst": "Šalim se, evo ti riža. Jozo je već uzeo svoju polovicu, i pola tvoje."
           }
         ]
       },
       {
-        "natpis": "Koliko je ljuto?",
+        "natpis": "Znate li taj bend?",
         "ucinak": {
           "energija": -5,
           "novac": 5
@@ -836,43 +836,159 @@
         "poslije": [
           {
             "tko": "priya",
-            "tekst": "Probaj onu crvenu. Ako progovoriš u roku od minute, dajem ti pet funti."
+            "tekst": "Kuham im već sedam zadnjih turneja. Ako pogodiš tko od njih jede bez ijedne riječi, dajem ti pet funti."
           },
           {
             "tko": "mate",
-            "tekst": "Mmmh... dob... ro... je."
+            "tekst": "Basist?"
           },
           {
             "tko": "priya",
-            "tekst": "Pedeset osam sekundi! Kapa dolje, evo ti pet funti i mlijeko."
+            "tekst": "Svi pogode. Uvijek je basist. Evo ti pet funti."
           }
         ]
       },
       {
-        "natpis": "Jozo, ne.",
+        "natpis": "Zatvoriš oči.",
         "ucinak": {
-          "kulen": -2,
           "energija": 5
         },
         "poslije": [
           {
             "tko": null,
-            "slika": "portret-jozo",
-            "naslov": "Jozo",
-            "tekst": "(Jozo je pogledao Matu. Pa rižu. Pa opet Matu. Riža je manja za jednu porciju.)"
+            "tekst": "(Mate je zatvorio oči. Začini su se svejedno vidjeli.)"
           },
           {
             "tko": "priya",
-            "tekst": "Pustite ga, ima profinjen ukus. Uz rižu mi samo odrežite malo toga crvenoga. Za ravnotežu."
+            "tekst": "Spavaj, spavaj. Budim te kod muškatnog oraščića."
           }
         ]
       }
     ],
-    "dolazak": "Mate je zaspao između riže i pralinki.\nSanjao je menu od dvanaest slijedova."
+    "dolazak": "Mate je zaspao između kima i kardamoma.\nSanjao je menu od dvanaest slijedova."
+  },
+  "liverpool": {
+    "do": "llanfair",
+    "minute": 50,
+    "vozilo": "turneja",
+    "brzina": 84,
+    "krajolik": "wales",
+    "vozi": "{bend}, turnejski autobus",
+    "dijelovi": [
+      {
+        "redci": [
+          {
+            "tko": "mate",
+            "tekst": "Mislio sam da bendovi poslije koncerta razbijaju hotelske sobe."
+          },
+          {
+            "tko": "rex",
+            "tekst": "Jednom smo. Duke je pao na lampu, u snu. Platili smo je na rate."
+          },
+          {
+            "tko": "mags",
+            "tekst": "Sad slažemo križaljku. Tko prvi zaspi, briše."
+          }
+        ]
+      },
+      {
+        "dogadaj": "zahod",
+        "redci": [
+          {
+            "tko": "rex",
+            "tekst": "Pet okomito: \"Kraj karijere.\""
+          },
+          {
+            "tko": "mags",
+            "tekst": "Ne znam. Pitaj Trish, ona ga zakazuje svake godine."
+          },
+          {
+            "tko": "duke",
+            "tekst": "Hrrr... mirovina... hrrr..."
+          },
+          {
+            "tko": "rex",
+            "tekst": "Osam slova! Stane!"
+          }
+        ]
+      },
+      {
+        "redci": [
+          {
+            "tko": null,
+            "slika": "portret-jozo",
+            "naslov": "Jozo",
+            "tekst": "(Jozo je na krovu, vezan za kofer s gitarom. Vjetar mu je napravio frizuru iz 1973.)"
+          },
+          {
+            "tko": "mags",
+            "tekst": "Vozim ja, ne brini. Gledam cestu, a pletu mi ruke same."
+          }
+        ]
+      }
+    ],
+    "pitanje": "Bend je zapeo na zadnjoj riječi. Što ćeš?",
+    "odgovori": [
+      {
+        "natpis": "Odsvirajte nešto.",
+        "ucinak": {
+          "energija": 5
+        },
+        "poslije": [
+          {
+            "tko": null,
+            "zvuk": "gitara",
+            "tekst": "(Duke, u snu, odsvira uspavanku. Pola autobusa odmah zaspi. Mags srećom ne.)"
+          },
+          {
+            "tko": "mags",
+            "tekst": "Zato mu na cesti ne damo gitaru."
+          }
+        ]
+      },
+      {
+        "natpis": "Imate li deku?",
+        "ucinak": {
+          "energija": 5
+        },
+        "poslije": [
+          {
+            "tko": "mags",
+            "tekst": "Imam jednu od četrnaest metara. To je zapravo šal s devete turneje. Umotaj se dvaput."
+          }
+        ]
+      },
+      {
+        "natpis": "Sedam slova, suha kobasica.",
+        "ucinak": {
+          "energija": -5,
+          "novac": 5
+        },
+        "poslije": [
+          {
+            "tko": "rex",
+            "tekst": "Imamo samo pet: \"kulen\"."
+          },
+          {
+            "tko": "len",
+            "tekst": "Kulenić."
+          },
+          {
+            "tko": null,
+            "tekst": "(U autobusu nastane tišina. Čak se i Duke probudio.)"
+          },
+          {
+            "tko": "rex",
+            "tekst": "Progovorio je! Peta riječ u pedeset godina! Mladiću, pet funti, i autogram od njega!"
+          }
+        ]
+      }
+    ],
+    "dolazak": "Mate je zaspao umotan u devetu turneju.\nRex je svima šapnuo: \"Tišina.\" I bila je."
   },
   "llanfair": {
     "do": "coopers-hill",
-    "minute": 180,
+    "minute": 150,
     "vozilo": "sirar",
     "brzina": 88,
     "krajolik": "wales",

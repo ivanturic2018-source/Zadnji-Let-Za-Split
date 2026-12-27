@@ -5,6 +5,7 @@ import { Gajde } from './miniigre/Gajde';
 import { Hidroavion } from './miniigre/Hidroavion';
 import { Kilt } from './miniigre/Kilt';
 import { KoloNaDvoru } from './miniigre/KoloNaDvoru';
+import { KulenUPublici } from './miniigre/KulenUPublici';
 import { Moris } from './miniigre/Moris';
 import { Nessie } from './miniigre/Nessie';
 import { Paketi } from './miniigre/Paketi';
@@ -16,6 +17,7 @@ import { Garderoba } from './scene/Garderoba';
 import { Izbornik } from './scene/Izbornik';
 import { Karta } from './scene/Karta';
 import { Komentar } from './scene/Komentar';
+import { Koncert } from './scene/Koncert';
 import { Ljestvica } from './scene/Ljestvica';
 import { Mjesto } from './scene/Mjesto';
 import { Obrat } from './scene/Obrat';
@@ -82,6 +84,8 @@ const igra = new Phaser.Game({
     Gajde,
     Penali,
     Brod,
+    KulenUPublici,
+    Koncert,
     Ploca,
     Sir,
     Moris,

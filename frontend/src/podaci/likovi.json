@@ -344,6 +344,86 @@
       "pozadina": "#d9b8e4"
     }
   },
+  "trish": {
+    "ime": "Menadžerica Trish",
+    "izgled": {
+      "koza": "#f0c4a0",
+      "kosa": "#3a2438",
+      "frizura": "duga",
+      "gore": "#2f7fd8",
+      "dolje": "#2b2b3c",
+      "naocale": true,
+      "pozadina": "#b98ad8"
+    }
+  },
+  "kev": {
+    "ime": "Zaštitar Big Kev",
+    "izgled": {
+      "koza": "#8a5a44",
+      "kosa": "#3a2430",
+      "frizura": "celav",
+      "brkovi": true,
+      "gore": "#d8324a",
+      "dolje": "#24202f",
+      "tregeri": "#ffd84a",
+      "pozadina": "#8f7fc0"
+    }
+  },
+  "rex": {
+    "ime": "Rex Gravel",
+    "izgled": {
+      "koza": "#f6cfae",
+      "kosa": "#d9d4e2",
+      "frizura": "celav",
+      "naocale": true,
+      "star": true,
+      "gore": "#a82e6a",
+      "dolje": "#3a3a52",
+      "pregaca": "#ffc247",
+      "pozadina": "#e58aa0"
+    }
+  },
+  "duke": {
+    "ime": "Duke Slate",
+    "izgled": {
+      "koza": "#b9764c",
+      "kosa": "#c9c4d2",
+      "frizura": "duga",
+      "brada": true,
+      "star": true,
+      "gore": "#33508f",
+      "dolje": "#4a4467",
+      "pozadina": "#7f98d8"
+    }
+  },
+  "mags": {
+    "ime": "Mags Flint",
+    "izgled": {
+      "koza": "#f3c09a",
+      "kosa": "#eceaf2",
+      "frizura": "pundja",
+      "star": true,
+      "gore": "#3f9a86",
+      "dolje": "#5a3384",
+      "suknja": true,
+      "pozadina": "#f0a878"
+    }
+  },
+  "len": {
+    "ime": "Len Boulder",
+    "izgled": {
+      "koza": "#eaa878",
+      "kosa": "#a9a3b8",
+      "frizura": "kratka",
+      "brkovi": true,
+      "star": true,
+      "pokrivalo": "beretka",
+      "bojaPokrivala": "#3a3a52",
+      "gore": "#6b5a7a",
+      "dolje": "#33293f",
+      "pozadina": "#a7a3b8"
+    }
+  },
   "gwen": {
     "ime": "Šefica kolodvora Gwen",
     "izgled": {

@@ -78,6 +78,8 @@ describe('spremljena igra', () => {
     expect(voznjaIz('llanfair').do).toBe('coopers-hill');
     expect(izracunajBodove(stara.stanje as Stanje)).toMatchObject({ suveniri: 250, mamaPozivi: 125, miniIgre: 250 });
     expect(preskoceno('birmingham', stara.stanje as Stanje)).toBe(true);
+    expect(preskoceno('liverpool', stara.stanje as Stanje)).toBe(true);
+    expect(voznjaIz('birmingham').do).toBe('liverpool');
     // Tko je stao u Edinburghu ili Manchesteru, novi leveli ga tek čekaju.
     expect(voznjaIz('edinburgh').do).toBe('edinburgh-podzemlje');
     expect(voznjaIz('manchester').do).toBe('birmingham');

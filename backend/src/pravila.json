@@ -27,15 +27,15 @@
     },
     "suveniri": {
       "od": 0,
-      "do": 12
+      "do": 13
     },
     "mamaPozivi": {
       "od": 0,
-      "do": 11
+      "do": 12
     },
     "odlicneMiniIgre": {
       "od": 0,
-      "do": 12
+      "do": 13
     }
   },
   "slanje": {
@@ -52,6 +52,7 @@
     "edinburgh-podzemlje",
     "manchester",
     "birmingham",
+    "liverpool",
     "llanfair",
     "coopers-hill",
     "swindon",

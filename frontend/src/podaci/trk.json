@@ -1,5 +1,5 @@
 {
-  "brzina": 100,
+  "brzina": 107,
   "izlazi": [
     1,
     8,
@@ -12,6 +12,7 @@
     63,
     66,
     68,
+    69,
     70,
     78,
     86,
@@ -19,7 +20,7 @@
     96,
     100
   ],
-  "vrata": 2660,
+  "vrata": 2845,
   "pocetak": { "tko": "razglas", "tekst": "Let za Split, izlaz 99. Ovaj put stvarno." },
   "pocetakKasno": { "tko": "razglas", "tekst": "Let za Split upravo je... Izlaz 99. Trčite svejedno, lijepo vas je vidjeti." },
   "susreti": [
@@ -31,10 +32,11 @@
     { "x": 1270, "likovi": [ "hector", "morag" ], "tekst": "Izlaz! Napokon! A sad pitam ja vas: gdje je ulaz?" },
     { "x": 1470, "likovi": [ "doris", "trevor" ], "tekst": "Branim ti desnu stranu, zlato! Samo trči!" },
     { "x": 1680, "likovi": [ "barry", "cadwell", "priya" ], "tko": "barry", "tekst": "Trči... polako... ali... odmah!" },
-    { "x": 1880, "likovi": [ "gwen", "gareth" ], "tekst": "Izlaz 99! Ne pitaj kako mu glasi puno ime!" },
-    { "x": 2080, "likovi": [ "colin", "tom" ], "tekst": "Polako! Zavoja imam za još samo jednu nogu!" },
-    { "x": 2280, "likovi": [ "clive", "penny" ], "tekst": "Propuštam te! Napokon netko i prođe!" },
-    { "x": 2470, "likovi": [ "kraljica", "percival" ], "tekst": "Trči, mladiću! Reći ću da je to protokol!" },
-    { "x": 2600, "likovi": [ "sorry" ], "tekst": "Sorry! Izvolite! Sorry, vratima! Sorry, svima!", "tekstKasno": "Sorry! Vrata sam zadržao. Avion, nažalost, nisam uspio." }
+    { "x": 1880, "likovi": [ "rex", "duke", "mags", "len" ], "tekst": "TIŠINA! Čovjek trči! Duke, probudi se i navijaj!" },
+    { "x": 2065, "likovi": [ "gwen", "gareth" ], "tekst": "Izlaz 99! Ne pitaj kako mu glasi puno ime!" },
+    { "x": 2265, "likovi": [ "colin", "tom" ], "tekst": "Polako! Zavoja imam za još samo jednu nogu!" },
+    { "x": 2465, "likovi": [ "clive", "penny" ], "tekst": "Propuštam te! Napokon netko i prođe!" },
+    { "x": 2655, "likovi": [ "kraljica", "percival" ], "tekst": "Trči, mladiću! Reći ću da je to protokol!" },
+    { "x": 2785, "likovi": [ "sorry" ], "tekst": "Sorry! Izvolite! Sorry, vratima! Sorry, svima!", "tekstKasno": "Sorry! Vrata sam zadržao. Avion, nažalost, nisam uspio." }
   ]
 }

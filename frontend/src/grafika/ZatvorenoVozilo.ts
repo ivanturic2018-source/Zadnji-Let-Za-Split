@@ -22,8 +22,8 @@ interface Raspored {
   animacija?: string;
   /** U zraku se njiše umjesto da poskakuje. */
   leti?: boolean;
-  /** Suvozač, ako ga ima. */
-  uz?: { lik: ImeLika; x: number };
+  /** Suvozači, ako ih ima. */
+  uz?: { lik: ImeLika; x: number }[];
   /** Mate je za volanom, pa ne smije zaspati. */
   mateVozi?: boolean;
   jozo: { x: number; y: number };
@@ -51,7 +51,7 @@ export const RASPOREDI = {
     vozacX: 133,
     mateX: 80,
     putniciY: -19,
-    uz: { lik: 'agnes', x: 161 },
+    uz: [{ lik: 'agnes', x: 161 }],
     jozo: { x: 108, y: -64 },
     unutra: { x: 64, y: -48, sirina: 112, visina: 26 },
     animacija: 'vlak-svira',
@@ -62,7 +62,7 @@ export const RASPOREDI = {
     vozacX: 102,
     mateX: 65,
     putniciY: -21,
-    uz: { lik: 'doris', x: 86 },
+    uz: [{ lik: 'doris', x: 86 }],
     jozo: { x: 72, y: -53 },
     unutra: { x: 52, y: -49, sirina: 58, visina: 24 },
   },
@@ -74,6 +74,17 @@ export const RASPOREDI = {
     putniciY: -21,
     jozo: { x: 66, y: -48 },
     unutra: { x: 8, y: -44, sirina: 82, visina: 22 },
+  },
+  // Bubnjarica vozi, a ostatak benda slaže križaljku.
+  turneja: {
+    slika: 'bus-turneja-vozi',
+    vozac: 'mags',
+    vozacX: 157,
+    mateX: 50,
+    putniciY: -28,
+    uz: [{ lik: 'len', x: 76 }, { lik: 'duke', x: 102 }, { lik: 'rex', x: 128 }],
+    jozo: { x: 66, y: -63 },
+    unutra: { x: 10, y: -55, sirina: 162, visina: 23 },
   },
   sirar: {
     slika: 'kombi-sir-vozi',
@@ -135,8 +146,8 @@ export class ZatvorenoVozilo extends Phaser.GameObjects.Container implements Voz
     super(scena, x, y);
     scena.add.existing(this);
 
-    const { slika, vozac, vozacX, mateX, putniciY, vozacY = putniciY, uz, jozo, unutra, animacija } = raspored;
-    const likovi = [...(uz ? [uz] : []), { lik: vozac, x: vozacX }].map(({ lik, x: likX }) =>
+    const { slika, vozac, vozacX, mateX, putniciY, vozacY = putniciY, uz = [], jozo, unutra, animacija } = raspored;
+    const likovi = [...uz, { lik: vozac, x: vozacX }].map(({ lik, x: likX }) =>
       scena.add.sprite(likX, lik === vozac ? vozacY : putniciY, `lik-${lik}`).setOrigin(0.5, 1).play(`${lik}-stoji`),
     );
     this.mate = scena.add.sprite(mateX, putniciY, 'mate', 0).setOrigin(0.5, 1);
@@ -153,7 +164,7 @@ export class ZatvorenoVozilo extends Phaser.GameObjects.Container implements Voz
 
   gdje(tko: ImeLika): number | undefined {
     const { vozac, vozacX, mateX, uz } = this.raspored;
-    const mjesto = tko === 'mate' ? mateX : tko === vozac ? vozacX : tko === uz?.lik ? uz.x : undefined;
+    const mjesto = tko === 'mate' ? mateX : tko === vozac ? vozacX : uz?.find(({ lik }) => lik === tko)?.x;
     return mjesto === undefined ? undefined : this.x + mjesto - this.scene.cameras.main.scrollX;
   }
 

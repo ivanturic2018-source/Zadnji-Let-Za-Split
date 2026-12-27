@@ -1,8 +1,8 @@
 {
   "uvod": [
-    { "tko": "priya", "tekst": "Stigli smo! Ovo je Llanfairpwll... Llanfairpwllgwyn... Ovo je Wales. Točno pola žlice." },
-    { "tko": "priya", "tekst": "Ja moram na svadbu, ovce ne vole čekati. Drži, ovo je riža za pijetla. Zaslužio ju je." },
-    { "tko": "mate", "tekst": "Hvala vam! Pozdravite mladence!" },
+    { "tko": "rex", "tekst": "Stigli smo! Ovo je Llanfairpwll... Llanfairpwllgwyn... Ovakvu riječ ni mi nemamo u križaljci." },
+    { "tko": "mags", "tekst": "Mi dalje na oproštajni koncert. Četrnaesti. Drži, ovo su čarape za pijetla. Broj trideset." },
+    { "tko": "mate", "tekst": "Hvala vam! Sretno na zadnjem koncertu!" },
     { "tko": null, "zvuk": "mobitel", "tekst": "(Zapišti mobitel. Poruka s londonskog aerodroma.)" },
     { "tko": "mate", "tekst": "\"Let kasni dva sata. Pala je pahulja.\"" },
     { "tko": null, "slika": "portret-jozo", "naslov": "Jozo", "tekst": "(Jozo pogleda u nebo. Zatim u Loch Ness, onako u mislima. Pahulja. Jedna.)" },
@@ -20,16 +20,16 @@
       { "tko": "mate", "tekst": "Mama, u Llanfair... Čekaj, nazvat ću te kad pročitam." },
       { "tko": "mama", "tekst": "Samo mi reci jesi li na suhom i je li ti kulen čitav." },
       { "tko": "mate", "tekst": "Jesam i je." },
-      { "tko": null, "zvuk": "brodsko-zvono", "tekst": "(Iza mamina glasa zazvoni brodsko zvono, a netko jako sporo kaže: \"Polako...\")" },
-      { "tko": "mate", "tekst": "Mama, je li to brod?" },
-      { "tko": "mama", "tekst": "Netko zvoni na vrata. Već dvadeset minuta, spor je čovjek. Ajde spavat, noć je!" }
+      { "tko": null, "zvuk": "gitara", "tekst": "(Iza mamina glasa zasvira električna gitara, a tisuće ljudi zaurla.)" },
+      { "tko": "mate", "tekst": "Mama, jesi li ti na koncertu?" },
+      { "tko": "mama", "tekst": "To je radio. Malo je glasniji jer je star. Ajde spavat, noć je!" }
     ],
     "nacet": [
       { "tko": "mate", "tekst": "Mama, u Llanfair... Čekaj, nazvat ću te kad pročitam." },
       { "tko": "mama", "tekst": "Ako je ime dulje od kulena, onda me ne zanima ime. Koliko ga je ostalo?" },
-      { "tko": null, "zvuk": "brodsko-zvono", "tekst": "(Iza mamina glasa zazvoni brodsko zvono, a netko jako sporo kaže: \"Polako...\")" },
-      { "tko": "mate", "tekst": "Mama, je li to brod?" },
-      { "tko": "mama", "tekst": "Netko zvoni na vrata. Ne mijenjaj temu. Ajde spavat, noć je!" }
+      { "tko": null, "zvuk": "gitara", "tekst": "(Iza mamina glasa zasvira električna gitara, a tisuće ljudi zaurla.)" },
+      { "tko": "mate", "tekst": "Mama, jesi li ti na koncertu?" },
+      { "tko": "mama", "tekst": "To je radio. Ne mijenjaj temu. Ajde spavat, noć je!" }
     ]
   },
   "tocke": {

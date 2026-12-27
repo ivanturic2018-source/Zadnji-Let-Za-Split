@@ -1,6 +1,7 @@
 import type { VrstaVozila } from '../grafika/Vozilo';
 import karta from '../podaci/karta.json';
-import voznje from '../podaci/voznje.json';
+import voznjeJson from '../podaci/voznje.json';
+import { sBendom } from './bend';
 import type { ImeMjesta } from './mjesto';
 import type { Ucinak } from './pravila';
 import type { Redak } from './razgovori';
@@ -25,6 +26,7 @@ export interface Voznja {
   dolazak: string;
 }
 
+const voznje = sBendom(voznjeJson);
 export type PocetakVoznje = keyof typeof voznje;
 
 export function imaVoznju(mjesto: string): mjesto is PocetakVoznje {

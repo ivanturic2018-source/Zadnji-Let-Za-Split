@@ -7,8 +7,8 @@
       "uvjet": {
         "naVrijeme": true,
         "kulen": 80,
-        "suvenira": 12,
-        "mamaPoziva": 11
+        "suvenira": 13,
+        "mamaPoziva": 12
       },
       "pozornica": {
         "svjetlo": "svecano",
@@ -120,7 +120,7 @@
             },
             {
               "tko": "mama",
-              "tekst": "I javio se svih jedanaest puta. JEDANAEST! Neka to netko zapiše!"
+              "tekst": "I javio se svih dvanaest puta. DVANAEST! Neka to netko zapiše!"
             },
             {
               "tko": "percival",
@@ -1165,6 +1165,7 @@
           "Klan, na četrdeset gajdi",
           "Stare kosti, 611 godina",
           "Priya, dvije žlice brže",
+          "{bend}, opet zadnji put",
           "Gareth i vezani sir",
           "Colin, sa zavojima",
           "Mate, prvi put",
@@ -1205,6 +1206,21 @@
         "naslov": "Plakao od ljepote",
         "redci": [
           "Gospodin Cadwell, uz Margaretu"
+        ]
+      },
+      {
+        "naslov": "\"{pjesma}\" izveli su",
+        "redci": [
+          "Rex Gravel, glasno",
+          "Duke Slate, u snu",
+          "Mags Flint, bubnjevi i pletivo",
+          "Len Boulder"
+        ]
+      },
+      {
+        "naslov": "Plakao od balade",
+        "redci": [
+          "Big Kev"
         ]
       },
       {

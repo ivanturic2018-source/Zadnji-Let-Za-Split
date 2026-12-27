@@ -14,6 +14,7 @@ const KRAJEVI: Record<string, [osnovna: string, svijetla: string]> = {
   skotska: ['#75619f', '#927fbb'],
   podzemlje: ['#75619f', '#927fbb'],
   engleska: ['#a3c266', '#bfd98a'],
+  liverpool: ['#a3c266', '#bfd98a'],
   wales: ['#5b8a7c', '#7ba698'],
   london: ['#d0605a', '#e58a7c'],
   aerodrom: ['#d0605a', '#e58a7c'],

@@ -239,6 +239,41 @@
       "kasno": "Utopljena!"
     }
   },
+  "liverpool": {
+    "upute": "Rex šeće po pozornici. Strelicama lijevo i desno drži ga u svjetlu.\nU svjetlu mora biti barem {cilj} od {ukupno} sekundi.",
+    "uputeDodir": "Rex šeće po pozornici. Gumbima ili prstom drži ga u svjetlu\nreflektora. U svjetlu mora biti {cilj} od {ukupno} sekundi.",
+    "gumbi": [
+      "lijevo",
+      "desno"
+    ],
+    "trajanje": 14,
+    "cilj": 9,
+    "ukupno": 14,
+    "brojac": "U svjetlu: {broj} / {cilj} s",
+    "brzina": {
+      "od": 44,
+      "do": 96
+    },
+    "svjetlo": 20,
+    "reflektor": 128,
+    "lakse": {
+      "svjetlo": 30,
+      "brzina": {
+        "od": 36,
+        "do": 70
+      }
+    },
+    "mrak": "Gdje je?!",
+    "neuspjeh": {
+      "prizor": "Reflektor je uglavnom pratio Lena.\nLen je i dalje šutio, ali osvijetljeno.",
+      "poslije": [
+        {
+          "tko": "trish",
+          "tekst": "Rex je pola pjesme otpjevao u mraku. Kaže da mu je tako i u knjižnici bilo najljepše. Evo ti pet funti."
+        }
+      ]
+    }
+  },
   "llanfair": {
     "upute": "Putnik plati kartu, a ti strelicom lijevo, dolje ili desno\nvrati točan ostatak. Usluži barem {cilj} od {ukupno} putnika.",
     "uputeDodir": "Putnik plati kartu, a ti gumbom ili prstom odaberi posudicu\ns točnim ostatkom. Usluži barem {cilj} od {ukupno} putnika.",

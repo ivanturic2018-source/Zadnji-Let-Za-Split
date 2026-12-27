@@ -19,9 +19,9 @@ import { zdesna, type UlazLjestvice } from './Ljestvica';
 const { putnik: t } = tekstovi;
 const RUB = 8;
 const DESNO = SIRINA - RUB;
-const PRVI_REDAK = 43;
-/** Dvanaest mjesta stane samo ovako zbijeno. */
-const VISINA_RETKA = 10;
+const PRVI_REDAK = 42;
+/** Trinaest mjesta stane samo ovako zbijeno. */
+const VISINA_RETKA = 9.3;
 const VISINA_GUMBA = 13;
 /** Širina polja za prethodnog i idućeg putnika. */
 const SUSJED = 70;
@@ -95,9 +95,9 @@ export class Putnik extends Phaser.Scene {
     this.sredina(X.mama, PRVI_REDAK - 13, mama, OSNOVNE.plocaTekst);
 
     // Prvo svi redovi, a tek onda slova, da idući redak ne odreže repić slovu g.
-    karta.ruta.forEach((_, i) => this.add.rectangle(RUB, PRVI_REDAK + i * VISINA_RETKA, SIRINA - RUB * 2, VISINA_RETKA - 1, boja(OSNOVNE.ploca)).setOrigin(0));
+    karta.ruta.forEach((_, i) => this.add.rectangle(RUB, Math.round(PRVI_REDAK + i * VISINA_RETKA), SIRINA - RUB * 2, 8, boja(OSNOVNE.ploca)).setOrigin(0));
     karta.ruta.forEach(({ mjesto: ime, naziv }, i) => {
-      const y = PRVI_REDAK + i * VISINA_RETKA;
+      const y = Math.round(PRVI_REDAK + i * VISINA_RETKA);
       napisi(this, X.mjesto, y - 1, naziv, OSNOVNE.zlatna);
       const dionica = put[ime];
       if (!dionica) return;

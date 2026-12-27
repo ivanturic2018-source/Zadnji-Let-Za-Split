@@ -7,7 +7,7 @@ import { dobaDana, sat, type DobaDana } from './vrijeme';
 
 /** Sva mjesta na ruti, redom. */
 export const MJESTA = [
-  'dublin', 'belfast', 'loch-ness', 'edinburgh', 'edinburgh-podzemlje', 'manchester', 'birmingham', 'llanfair', 'coopers-hill', 'swindon', 'london', 'aerodrom',
+  'dublin', 'belfast', 'loch-ness', 'edinburgh', 'edinburgh-podzemlje', 'manchester', 'birmingham', 'liverpool', 'llanfair', 'coopers-hill', 'swindon', 'london', 'aerodrom',
 ] as const;
 export type ImeMjesta = (typeof MJESTA)[number];
 

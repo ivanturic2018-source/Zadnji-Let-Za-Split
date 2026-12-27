@@ -13,10 +13,10 @@ function ishod({ minute = 1880, kulen = 0, suvenira = 0, poziva = 0, odlicnih = 
 }
 
 describe('bodovi', () => {
-  it('najviše ih je 3075', () => {
-    const bodovi = izracunajBodove(ishod({ minute: 1510, kulen: 100, suvenira: 12, poziva: 11, odlicnih: 12 }));
-    expect(bodovi).toEqual({ kulen: 1000, vrijeme: 600, suveniri: 600, mamaPozivi: 275, miniIgre: 600, ukupno: 3075 });
-    expect(NAJVISE_BODOVA).toBe(3075);
+  it('najviše ih je 3200', () => {
+    const bodovi = izracunajBodove(ishod({ minute: 1510, kulen: 100, suvenira: 13, poziva: 12, odlicnih: 13 }));
+    expect(bodovi).toEqual({ kulen: 1000, vrijeme: 600, suveniri: 650, mamaPozivi: 300, miniIgre: 650, ukupno: 3200 });
+    expect(NAJVISE_BODOVA).toBe(3200);
   });
 
   it('primjer iz dokumenta: 1670 minuta, 78 %, 7 suvenira, 5 javljanja, 4 odlične igre', () => {

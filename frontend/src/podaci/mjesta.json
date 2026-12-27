@@ -1144,6 +1144,163 @@
     },
     "uputa": ""
   },
+  "liverpool": {
+    "naziv": "Liverpool",
+    "sirina": 1270,
+    "tlo": 151,
+    "pocetakX": 150,
+    "miniigra": "publika",
+    "slojevi": [
+      {
+        "slika": "liverpool-daleko",
+        "brzina": 0.2
+      },
+      {
+        "slika": "liverpool-sredina",
+        "brzina": 0.5
+      },
+      {
+        "slika": "liverpool-tlo",
+        "brzina": 1
+      }
+    ],
+    "oblaci": [
+      {
+        "kadar": 0,
+        "x": 30,
+        "y": 20,
+        "brzina": 3
+      },
+      {
+        "kadar": 1,
+        "x": 170,
+        "y": 32,
+        "brzina": 2.2
+      },
+      {
+        "kadar": 0,
+        "x": 260,
+        "y": 16,
+        "brzina": 2.7
+      }
+    ],
+    "predmeti": [
+      {
+        "slika": "skladiste-dok",
+        "x": 4,
+        "y": 146,
+        "svjetla": true
+      },
+      {
+        "slika": "lampa-dublin",
+        "x": 142,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "stol-pite",
+        "x": 232,
+        "y": 150
+      },
+      {
+        "slika": "bus-turneja",
+        "x": 308,
+        "y": 154
+      },
+      {
+        "slika": "lampa-dublin",
+        "x": 492,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "dizalica-dok",
+        "x": 520,
+        "y": 148
+      },
+      {
+        "slika": "red-fanova",
+        "x": 592,
+        "y": 150
+      },
+      {
+        "slika": "dvorana-koncert",
+        "x": 750,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "bubnjevi-mags",
+        "x": 972,
+        "y": 146
+      },
+      {
+        "slika": "zvucnik",
+        "x": 892,
+        "y": 147
+      },
+      {
+        "slika": "stalak-reflektor",
+        "x": 1120,
+        "y": 151
+      },
+      {
+        "slika": "pojacala",
+        "x": 1052,
+        "y": 149
+      },
+      {
+        "slika": "bar-caj",
+        "x": 1196,
+        "y": 151
+      }
+    ],
+    "likovi": [
+      {
+        "lik": "kev",
+        "x": 770
+      },
+      {
+        "lik": "trish",
+        "x": 850
+      },
+      {
+        "lik": "duke",
+        "x": 954
+      },
+      {
+        "lik": "mags",
+        "x": 1040
+      },
+      {
+        "lik": "len",
+        "x": 1104
+      },
+      {
+        "lik": "rex",
+        "x": 1180
+      }
+    ],
+    "tocke": {
+      "hrana": 264,
+      "posao": 1136,
+      "posaoSlika": "stalak-reflektor",
+      "suvenir": 1000
+    },
+    "mamaZoveX": 520,
+    "maliAvionX": 640,
+    "svijetloTlo": true,
+    "jozo": {
+      "x": 915,
+      "y": 71
+    },
+    "dolazak": {
+      "x": 16,
+      "y": 153,
+      "vozilo": "curry"
+    },
+    "uputa": ""
+  },
   "llanfair": {
     "naziv": "Llanfair",
     "sirina": 1200,
@@ -1291,7 +1448,7 @@
     "dolazak": {
       "x": 24,
       "y": 154,
-      "vozilo": "curry"
+      "vozilo": "turneja"
     },
     "uputa": ""
   },

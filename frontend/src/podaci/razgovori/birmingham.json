@@ -4,7 +4,7 @@
     { "tko": "mate", "tekst": "A gdje su točno?" },
     { "tko": "trevor", "tekst": "Kod kanala." },
     { "tko": "mate", "tekst": "Koliko ovdje ima kanala?" },
-    { "tko": "doris", "tekst": "Više nego u Veneciji, sinko. Pitaj kuharicu Priyu, ona danas vozi u Wales. I ima čime." }
+    { "tko": "doris", "tekst": "Više nego u Veneciji, sinko. Pitaj kuharicu Priyu, ona danas vozi u Liverpool, a odande noću idu autobusi za Wales." }
   ],
   "maliAvion": [
     { "tko": "mate", "tekst": "Opet onaj mali avion! Leti uz kanal kao da mu je to cesta." },
@@ -74,8 +74,8 @@
     "priya": {
       "uputa": "Razgovaraj s kuharicom Priyom",
       "prvi": [
-        { "tko": "mate", "tekst": "Zdravo! Čuo sam da vozite u Wales." },
-        { "tko": "priya", "tekst": "Vozim. Četrdeset porcija curryja i čokoladna torta za jednu ovčju svadbu. Nemoj pitati." },
+        { "tko": "mate", "tekst": "Zdravo! Čuo sam da vozite u Liverpool." },
+        { "tko": "priya", "tekst": "Vozim. Četrdeset porcija curryja i čokoladna torta za {bend}. Torta mora biti meka, pjevač ima sedamdeset devet godina. A njihov autobus poslije ide u Wales." },
         { "tko": "mate", "tekst": "Biste li poveli i mene, pijetla i jedan kulen?" },
         { "tko": "priya", "tekst": "Bih, ali čokolade nema! Tvornica je tu blizu, a cesta je zakrčena još od ručka." },
         { "tko": "mate", "tekst": "Je li daleko?" },

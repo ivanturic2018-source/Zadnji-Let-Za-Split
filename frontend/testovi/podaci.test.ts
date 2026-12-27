@@ -59,10 +59,10 @@ describe('mjesta', () => {
     }
   });
 
-  it('najbrži mogući put ostaje 1510 minuta, pa rok s dvanaest mjesta i dalje ostaje ostvariv', () => {
+  it('najbrži mogući put ostaje 1510 minuta, pa rok s trinaest mjesta i dalje ostaje ostvariv', () => {
     const vozi = Object.values(voznje).reduce((zbroj, { minute }) => zbroj + minute, 0);
     const { osnovno, A } = pravila.radnje;
-    expect(vozi).toBe(1030);
+    expect(vozi).toBe(990);
     expect(vozi + MJESTA.length * (osnovno.minute + A.minute)).toBe(1510);
   });
 
@@ -100,7 +100,7 @@ describe('razgovori', () => {
 
 describe('mini igre', () => {
   it('lakša inačica mijenja samo ono što igra već ima, i nikad pragove za ocjenu', () => {
-    const pragovi = ['udaraca', 'tocnih', 'posto', 'sekundi', 'slika', 'golova'];
+    const pragovi = ['udaraca', 'tocnih', 'posto', 'sekundi', 'slika', 'golova', 'padova'];
     for (const [ime, igra] of Object.entries(igre)) {
       const promjene = Object.keys(igra.lakse);
       expect(promjene.length, ime).toBeGreaterThan(0);

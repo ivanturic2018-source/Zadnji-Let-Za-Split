@@ -10,6 +10,7 @@ import * as dublin from './dublin';
 import * as edinburgh from './edinburgh';
 import * as irska from './irska';
 import { nacrtajKartu } from './karta';
+import * as liverpool from './liverpool';
 import * as llanfair from './llanfair';
 import * as loch from './loch';
 import * as london from './london';
@@ -402,6 +403,31 @@ const SLIKE: Record<string, Slika> = {
   'suvenir-stonehenge': { sirina: 32, visina: 32, crtaj: stonehenge.nacrtajZeton },
   razglednica: { ...stonehenge.RAZGLEDNICA, kadrova: 2, crtaj: stonehenge.nacrtajRazglednicu },
 
+  'liverpool-daleko': { sirina: 520, visina: 180, crtaj: (p) => liverpool.nacrtajDaleko(p, 520) },
+  'liverpool-sredina': { sirina: 806, visina: 180, crtaj: (p) => liverpool.nacrtajSredinu(p, 806) },
+  'liverpool-tlo': { sirina: 1290, visina: 180, crtaj: (p) => liverpool.nacrtajTlo(p, 1290) },
+  ...saSvjetlima('skladiste-dok', 132, 108, liverpool.nacrtajSkladiste, liverpool.nacrtajSvjetlaSkladista),
+  'red-fanova': { sirina: 138, visina: 38, crtaj: liverpool.nacrtajRed },
+  'stol-pite': { sirina: 64, visina: 54, crtaj: liverpool.nacrtajPite },
+  'dizalica-dok': { sirina: 104, visina: 121, crtaj: liverpool.nacrtajDizalicu },
+  'bus-turneja': { ...liverpool.BUS, crtaj: (p) => liverpool.nacrtajBus(p, false) },
+  'bus-turneja-vozi': { ...liverpool.BUS, crtaj: (p) => liverpool.nacrtajBus(p, true) },
+  ...saSvjetlima('dvorana-koncert', 520, 147, liverpool.nacrtajDvoranu, liverpool.nacrtajSvjetlaDvorane),
+  zvucnik: { sirina: 46, visina: 76, crtaj: liverpool.nacrtajZvucnik },
+  'bubnjevi-mags': { sirina: 76, visina: 42, crtaj: liverpool.nacrtajBubnjeve },
+  pojacala: { sirina: 50, visina: 40, crtaj: liverpool.nacrtajPojacala },
+  'bar-caj': { sirina: 66, visina: 50, crtaj: liverpool.nacrtajBar },
+  'stalak-reflektor': { sirina: 30, visina: 47, crtaj: liverpool.nacrtajStalak },
+  'gomila-gore': { ...liverpool.GOMILA, kadrova: 2, crtaj: liverpool.nacrtajGomilu },
+  'pozornica-gore': { sirina: 50, visina: 140, crtaj: liverpool.nacrtajPozornicuOdozgo },
+  'transparent-gore': { sirina: 12, visina: 37, crtaj: liverpool.nacrtajTransparent },
+  'maramica-gore': { sirina: 16, visina: 15, crtaj: liverpool.nacrtajMaramicu },
+  'pozornica-koncert': { sirina: 320, visina: 180, crtaj: liverpool.nacrtajPozornicu },
+  'prvi-red': { sirina: 320, visina: 50, kadrova: 2, crtaj: liverpool.nacrtajPrviRed },
+  gitara: { sirina: 24, visina: 11, kadrova: 2, crtaj: liverpool.nacrtajGitaru },
+  mikrofon: { sirina: 6, visina: 23, crtaj: liverpool.nacrtajMikrofon },
+  'suvenir-liverpool': { sirina: 32, visina: 32, crtaj: liverpool.nacrtajTrzalicu },
+
   'terminal-daleko': { sirina: 640, visina: 180, crtaj: (p) => terminal.nacrtajDaleko(p, 640) },
   'terminal-sredina': { sirina: 896, visina: 180, crtaj: (p) => terminal.nacrtajSredinu(p, 896) },
   'terminal-tlo': { sirina: 1360, visina: 180, crtaj: (p) => terminal.nacrtajTlo(p, 1360) },
@@ -514,6 +540,22 @@ SLIKE['lik-hector']!.crtaj = (p, kadar) => podzemlje.nacrtajHectora(p, hector, k
 SLIKE['portret-hector']!.crtaj = (p, kadar) => {
   nacrtajPortret(p, hector, kadar);
   podzemlje.dodajPeriku(p);
+};
+
+// Duke spava i dok svira, Mags u pundži drži igle, a Big Kev plače.
+const duke = likovi.duke.izgled as Izgled;
+SLIKE['lik-duke']!.crtaj = (p, kadar) => nacrtajOsobu(p, duke, Math.max(1, kadar));
+SLIKE['portret-duke']!.crtaj = (p, kadar) => {
+  nacrtajPortret(p, duke, kadar);
+  liverpool.zatvoriOci(p, duke);
+};
+SLIKE['portret-mags']!.crtaj = (p, kadar) => {
+  nacrtajPortret(p, likovi.mags.izgled as Izgled, kadar);
+  liverpool.dodajIgle(p);
+};
+SLIKE['portret-kev']!.crtaj = (p, kadar) => {
+  nacrtajPortret(p, likovi.kev.izgled as Izgled, kadar);
+  liverpool.dodajSuze(p, kadar);
 };
 
 const graham = likovi.graham.izgled as Izgled;

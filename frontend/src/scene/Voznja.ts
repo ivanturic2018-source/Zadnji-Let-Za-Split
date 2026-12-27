@@ -56,6 +56,7 @@ const MJESTO_VOZILA: Record<VrstaVozila, { x: number; y: number }> = {
   vlak: { x: 40, y: 172 },
   kosti: { x: 92, y: 170 },
   curry: { x: 104, y: 171 },
+  turneja: { x: 70, y: 172 },
   sirar: { x: 100, y: 171 },
   zavoji: { x: 104, y: 171 },
   moris: { x: 116, y: 171 },

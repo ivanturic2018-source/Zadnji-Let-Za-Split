@@ -1,0 +1,192 @@
+{
+  "uvod": [
+    { "tko": "priya", "tekst": "Liverpool! Iza ove dvorane večeras sviraju {bend}. Oproštajna turneja, trinaesta po redu." },
+    { "tko": "mate", "tekst": "Trinaesta oproštajna?" },
+    { "tko": "priya", "tekst": "Teško se opraštaju. Njihov autobus noćas ide u Wales. Pitaj Trish, ona sve drži pod kontrolom, osim njih." },
+    { "tko": "mate", "tekst": "Hvala na vožnji! I na riži, od Joze!" },
+    { "tko": "priya", "tekst": "Pojedite pitu dok je vruća. Od mene je manje ljuta, ali nitko nije savršen." }
+  ],
+  "maliAvion": [
+    { "tko": "mate", "tekst": "Mali avion! Prolazi između dizalica kao da ih je sam postavio." },
+    { "tko": null, "tekst": "(Pilot maše. Cijeli red pred dvoranom digne upaljače i odmaše mu natrag.)" },
+    { "tko": "mate", "tekst": "Sigurno i on ide na koncert." },
+    { "tko": null, "slika": "portret-jozo", "naslov": "Jozo", "tekst": "(Jozo je zagrlio stup dizalice i ostao tako neko vrijeme.)" }
+  ],
+  "mama": {
+    "citav": [
+      { "tko": "mate", "tekst": "U Liverpoolu, mama. Jesam. Čitav je, a oko njega je red dug kao Marmontova." },
+      { "tko": null, "zvuk": "brodsko-zvono", "tekst": "(Iza mamina glasa zazvoni brodsko zvono, a netko jako sporo kaže: \"Polako...\")" },
+      { "tko": "mate", "tekst": "Mama, je li to brod?" },
+      { "tko": "mama", "tekst": "Netko zvoni na vrata. Već dvadeset minuta, spor je čovjek." },
+      { "tko": "mate", "tekst": "Pa otvori mu!" },
+      { "tko": "mama", "tekst": "Otvaram. Ustava... hoću reći, brava, zapinje. Nosiš li kapu?" }
+    ],
+    "nacet": [
+      { "tko": "mate", "tekst": "U Liverpoolu, mama. Kulen je bio na audiciji." },
+      { "tko": "mama", "tekst": "I koliko ga je prošlo u drugi krug?" },
+      { "tko": null, "zvuk": "brodsko-zvono", "tekst": "(Iza mamina glasa zazvoni brodsko zvono, a netko jako sporo kaže: \"Polako...\")" },
+      { "tko": "mate", "tekst": "Mama, je li to brod?" },
+      { "tko": "mama", "tekst": "Netko zvoni na vrata. Ne mijenjaj temu, Mate." }
+    ]
+  },
+  "tocke": {
+    "hrana": {
+      "uputa": "Pojedi pitu od krumpira i mesa",
+      "prizor": "Pita je grijala ruke, pa trbuh, pa dušu.\nTim redom.",
+      "poslije": []
+    },
+    "posao": {
+      "uputa": "Prati pjevača reflektorom",
+      "prizor": "Rex je sjao kao da mu je opet sedamdeset.\nReflektor se ohladio tek u ponoć.",
+      "poslije": [
+        { "tko": "trish", "tekst": "Našao si ga svaki put! Meni to ne uspijeva ni s rasporedom u ruci. Evo ti deset funti." }
+      ]
+    },
+    "suvenir": {
+      "uputa": "Nešto se sjaji ispod pozornice",
+      "poslije": [
+        {
+          "tko": null,
+          "slika": "suvenir-liverpool",
+          "naslov": "Suvenir: Dukeova trzalica",
+          "tekst": "Izlizana je samo s jedne strane, jer se Duke ni u snu ne okreće. Kaže da je izgubljena od 1971. Zaspao je usred rečenice."
+        }
+      ]
+    }
+  },
+  "polazak": {
+    "zaglavlje": "Koncert može početi. Jesi li spreman?",
+    "kreni": "Daj znak za početak koncerta",
+    "scena": [
+      { "tko": "trish", "tekst": "Svjetla! Dim! Rex, molim te, ove godine ništa ne bacaj u publiku!" },
+      { "tko": "rex", "tekst": "Tri tisuće ljudi! I svi su vratili knjige! Mladiću, daj mi taj kulen da im ga pokažem!" },
+      { "tko": "mate", "tekst": "Samo ga držite s obje r..." },
+      { "tko": null, "zvuk": "navijanje", "tekst": "(Rex je od oduševljenja bacio kulen u publiku. Tri tisuće ljudi zna što se radi s onim što doleti: šalje se dalje.)" },
+      { "tko": "mags", "tekst": "Skoči za njim, dijete! Ruke su im dobre, samo koljena nisu!" }
+    ]
+  },
+  "likovi": {
+    "kev": {
+      "uputa": "Razgovaraj sa zaštitarom Big Kevom",
+      "prvi": [
+        { "tko": "kev", "tekst": "Stoj. Bez propusnice nitko ne ulazi. Ni kiša." },
+        { "tko": "mate", "tekst": "Samo tražim prijevoz do Walesa." },
+        { "tko": "kev", "tekst": "Za tobom netko čeka kući?" },
+        { "tko": "mate", "tekst": "Mama. I cijeli Božić." },
+        { "tko": "kev", "tekst": "(vadi maramicu veličine stolnjaka) Zašto mi to radite prije balade? Uđi. Uđi dok te ne vidim od suza." }
+      ],
+      "poslije": [
+        { "tko": "kev", "tekst": "Dobro sam. Samo su probali zvuk. U molu." }
+      ]
+    },
+    "trish": {
+      "uputa": "Razgovaraj s menadžericom Trish",
+      "prvi": [
+        { "tko": "trish", "tekst": "Ovo je zadnja turneja." },
+        { "tko": "mate", "tekst": "A prošla?" },
+        { "tko": "trish", "tekst": "I ona je bila zadnja." },
+        { "tko": "mate", "tekst": "Čuo sam da vaš autobus ide u Wales. Ima li mjesta za mene, pijetla i kulen?" },
+        { "tko": "trish", "tekst": "Mjesta ima. Koncerta nema! Rex je ostao bez glasa, a bez koncerta autobus ne ide nikamo. Vozaču se plaća na pljesak." },
+        { "tko": "mate", "tekst": "Mogu li kako pomoći?" },
+        { "tko": "trish", "tekst": "Nahrani ga nečim što budi mrtve, dovuci pojačala da se čuje i šapat, ili mu plati čaj s medom. Osam funti, bar je iza pozornice i zna da smo slavni." }
+      ],
+      "podsjetnik": [
+        { "tko": "trish", "tekst": "Tri tisuće ljudi, a pjevač šapće. Imam još jedan živac, i on je na turneji." }
+      ],
+      "izbor": {
+        "zaglavlje": "U svakom slučaju prođe {osnovno}. Uz to:",
+        "A": {
+          "natpis": "Daj Rexu kulen s paprikom",
+          "prizor": "Rex je zagrizao, pocrvenio i udahnuo.\nU baru su popucale tri čaše.",
+          "poslije": [
+            { "tko": "rex", "tekst": "TIŠIIINAAA! Čujete li vi ovo? To je cijela oktava više! Tu nisam bio od 1968.!" },
+            { "tko": "trish", "tekst": "Vratio mu se glas! I još jedan, uz njega!" },
+            { "tko": "trish", "tekst": "Javi mi se kad budeš spreman. Ti daješ znak, zaslužio si." }
+          ]
+        },
+        "B": {
+          "natpis": "Nosi pojačala na pozornicu",
+          "prizor": "Četrnaest pojačala i jedne stube.\nZadnje je bilo teže od sjećanja na prvo.",
+          "poslije": [
+            { "tko": "mate", "tekst": "Gotovo. Ne osjećam ruke. Jesu li tu?" },
+            { "tko": "rex", "tekst": "(šapatom, a prozori se zatresu) HVALA." },
+            { "tko": "trish", "tekst": "Sad ga čuju i kad misli! Javi mi se kad budeš spreman za početak." }
+          ]
+        },
+        "C": {
+          "natpis": "Plati čaj s medom",
+          "prizor": "Čaj, tri žlice meda i jedno strogo pravilo:\nu baru se ne pjeva.",
+          "poslije": [
+            { "tko": "rex", "tekst": "(kucne žličicom o šalicu) Mi, mi, miii... Vraća se! Polako, kao i sve moje knjige." },
+            { "tko": "trish", "tekst": "Osam funti za cijeli koncert! Dosad mi je to najjeftiniji. Javi mi se kad budeš spreman." }
+          ]
+        },
+        "odustani": {
+          "natpis": "Još ću razmisliti",
+          "poslije": [
+            { "tko": "trish", "tekst": "Razmisli. Oni razmišljaju o mirovini od 1989." }
+          ]
+        }
+      },
+      "rijeseno": [
+        { "tko": "trish", "tekst": "Rex ima glas, Duke spava u pravom smjeru, Mags je završila rukav. Krećemo?" }
+      ],
+      "obavijest": "Bend čeka tvoj znak.\nJavi se Trish kad želiš početi."
+    },
+    "mags": {
+      "uputa": "Razgovaraj s bubnjaricom Mags",
+      "prvi": [
+        { "tko": "mate", "tekst": "Koliko dugo svirate zajedno?" },
+        { "tko": "mags", "tekst": "Od prije ovih koljena." },
+        { "tko": "mate", "tekst": "A što pletete?" },
+        { "tko": "mags", "tekst": "Između dvije pjesme stane jedan red. Na zadnjoj turneji bio je šal. Na onoj prije isto zadnjoj, pokrivač za bus." },
+        { "tko": "mags", "tekst": "Tvoj pijetao nema čarape. Neću ništa reći. Samo ću mu izmjeriti nogu." }
+      ],
+      "poslije": [
+        { "tko": "mags", "tekst": "Tiho, brojim očice. I taktove. Isti je to posao." }
+      ]
+    },
+    "rex": {
+      "uputa": "Razgovaraj s pjevačem Rexom",
+      "prvi": [
+        { "tko": "rex", "tekst": "(šapatom) Imate li propusnicu?" },
+        { "tko": "mate", "tekst": "Imam kulen." },
+        { "tko": "rex", "tekst": "To je bolje. Propusnicu imaju svi." },
+        { "tko": "mate", "tekst": "Zašto na zidu piše \"Tišina\"?" },
+        { "tko": "rex", "tekst": "(šapatom) Trideset godina radio sam u knjižnici. Svaki koncert počnem s \"Tišina!\", a njih tri tisuće zaurla. Nikad me nitko nije tako razočarao." }
+      ],
+      "poslije": [
+        { "tko": "rex", "tekst": "Knjiga vam kasni. Ne znam koja, ali vidim vam po licu." }
+      ]
+    },
+    "duke": {
+      "uputa": "Razgovaraj s gitaristom Dukeom",
+      "prvi": [
+        { "tko": "mate", "tekst": "Zdravo! Hoće li koncerta biti?" },
+        { "tko": "duke", "tekst": "Hrrr..." },
+        { "tko": null, "zvuk": "gitara", "tekst": "(Duke spava stojeći. Prsti mu odsviraju cijeli uvod, bez ijedne greške.)" },
+        { "tko": "duke", "tekst": "...u ge-duru... hrrr..." },
+        { "tko": "mate", "tekst": "Budi li se on ikad?" },
+        { "tko": "duke", "tekst": "Na pauzi. Tad griješim." }
+      ],
+      "poslije": [
+        { "tko": "duke", "tekst": "Hrrr... trzalica... hrrr... ispod pozornice..." }
+      ]
+    },
+    "len": {
+      "uputa": "Razgovaraj s basistom Lenom",
+      "prvi": [
+        { "tko": "mate", "tekst": "Zdravo! Vi ste Len, zar ne?" },
+        { "tko": "len", "tekst": "..." },
+        { "tko": "mate", "tekst": "Kažu da ste u pedeset godina rekli četiri riječi." },
+        { "tko": "len", "tekst": "..." },
+        { "tko": "mate", "tekst": "Koje?" },
+        { "tko": "len", "tekst": "(pogleda lijevo, pogleda desno, nagne se bliže) ..." },
+        { "tko": "mate", "tekst": "Tako sam i mislio. Hvala na povjerenju." }
+      ],
+      "poslije": [
+        { "tko": "len", "tekst": "(Kimne. Za njega je to govor.)" }
+      ]
+    }
+  }
+}

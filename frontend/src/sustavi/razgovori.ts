@@ -8,11 +8,13 @@ import coopersHill from '../podaci/razgovori/coopers-hill.json';
 import dublin from '../podaci/razgovori/dublin.json';
 import edinburgh from '../podaci/razgovori/edinburgh.json';
 import podzemlje from '../podaci/razgovori/edinburgh-podzemlje.json';
+import liverpool from '../podaci/razgovori/liverpool.json';
 import llanfair from '../podaci/razgovori/llanfair.json';
 import london from '../podaci/razgovori/london.json';
 import lochNess from '../podaci/razgovori/loch-ness.json';
 import manchester from '../podaci/razgovori/manchester.json';
 import swindon from '../podaci/razgovori/swindon.json';
+import { sBendom } from './bend';
 import type { ImeMjesta } from './mjesto';
 import type { Nacin } from './pravila';
 import type { Zvuk } from './sinteza';
@@ -104,7 +106,7 @@ export const opciTekstovi = opcenito as {
   polazak: { ostani: string };
 };
 
-const mjesta = { dublin, belfast, 'loch-ness': lochNess, edinburgh, 'edinburgh-podzemlje': podzemlje, manchester, birmingham, llanfair, 'coopers-hill': coopersHill, swindon, london, aerodrom } as Partial<Record<ImeMjesta, TekstoviMjesta>>;
+const mjesta = sBendom({ dublin, belfast, 'loch-ness': lochNess, edinburgh, 'edinburgh-podzemlje': podzemlje, manchester, birmingham, liverpool, llanfair, 'coopers-hill': coopersHill, swindon, london, aerodrom }) as Partial<Record<ImeMjesta, TekstoviMjesta>>;
 
 /** Glas prati izgled: brkovi su dublji, pundže i marame više, a svatko ima i svoju boju. */
 export function visinaGlasa(tko: ImeLika): number {

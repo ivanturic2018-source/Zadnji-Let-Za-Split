@@ -11,7 +11,7 @@ const podaci = {
   ...krajevi,
   ...zadaci,
 };
-export type Glazbalo = 'gajde' | 'bordun' | 'klarinet' | 'frula' | 'mandolina' | 'cembalo' | 'harfa' | 'zvoncici' | 'bas' | 'pratnja' | Udaraljka;
+export type Glazbalo = 'gajde' | 'bordun' | 'klarinet' | 'frula' | 'mandolina' | 'cembalo' | 'gitara' | 'harfa' | 'zvoncici' | 'bas' | 'pratnja' | Udaraljka;
 export type Udaraljka = 'bubanj' | 'dobos' | 'cinela';
 
 /** Jedna nota na vremenskoj crti, u sekundama od početka melodije. */

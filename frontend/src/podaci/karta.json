@@ -64,6 +64,15 @@
       "valuta": "£"
     },
     {
+      "mjesto": "liverpool",
+      "naziv": "Liverpool",
+      "lon": -2.95,
+      "lat": 53.35,
+      "kraj": "liverpool",
+      "natpis": "gore",
+      "valuta": "£"
+    },
+    {
       "mjesto": "llanfair",
       "naziv": "Llanfair",
       "lon": -4.2,

@@ -1,6 +1,6 @@
 import type { Glazbalo, Nota, Udaraljka } from './melodija';
 
-export type Zvuk = 'korak' | 'razgovor' | 'novac' | 'kulen' | 'mobitel' | 'uspjeh' | 'neuspjeh' | 'pijetao' | 'pogodak' | 'promasaj' | 'zig' | 'avion' | 'razglas' | 'sirena' | 'skljoc' | 'gajde' | 'grgljanje' | 'vjetar' | 'zvizdaljka' | 'udarac' | 'najava' | 'navijanje' | 'vlak' | 'truba' | 'kotrljanje' | 'svatovi' | 'zvono' | 'vatromet' | 'ispuh' | 'kap' | 'brodsko-zvono';
+export type Zvuk = 'korak' | 'razgovor' | 'novac' | 'kulen' | 'mobitel' | 'uspjeh' | 'neuspjeh' | 'pijetao' | 'pogodak' | 'promasaj' | 'zig' | 'avion' | 'razglas' | 'sirena' | 'skljoc' | 'gajde' | 'grgljanje' | 'vjetar' | 'zvizdaljka' | 'udarac' | 'najava' | 'navijanje' | 'vlak' | 'truba' | 'kotrljanje' | 'svatovi' | 'zvono' | 'vatromet' | 'ispuh' | 'kap' | 'brodsko-zvono' | 'gitara';
 
 interface Ton {
   od: number;
@@ -193,6 +193,11 @@ export function odsvirajZvuk(zvuk: BaseAudioContext, cilj: AudioNode, ime: Zvuk,
     case 'brodsko-zvono':
       for (const nakon of [0, 0.32, 1, 1.32]) for (const [od, glasnoca] of [[1046.5, 0.11], [2637, 0.05], [3951, 0.025]] as const) t({ od, trajanje: 0.9, glasnoca, val: 'sine', nakon });
       break;
+    case 'gitara':
+      // Tri akorda na kvinti, a iza njih dvorana koja ih je čekala
+      for (const [i, od] of [110, 130.8, 146.8].entries()) for (const puta of [1, 1.5, 2.01]) t({ od: od * puta, trajanje: i === 2 ? 1.1 : 0.26, glasnoca: 0.075, val: 'sawtooth', prigusi: 1900, napad: 0.01, drzi: true, nakon: i * 0.3 });
+      for (let i = 0; i < 9; i++) sustaj(zvuk, cilj, kada + 0.7 + i * 0.16, 0.4, 760 + Math.sin(i * 0.8) * 240, 0.3);
+      break;
     case 'vatromet':
       for (const i of [0, 1, 2]) {
         t({ od: 300 + i * 90, do: 1100 + i * 120, trajanje: 0.35, glasnoca: 0.05, val: 'sine', nakon: i * 0.45 });
@@ -226,6 +231,7 @@ const GLAZBALA: Record<Exclude<Glazbalo, Udaraljka>, Pick<Ton, 'val' | 'prigusi'
   bordun: { val: 'sawtooth', prigusi: 620, glasnoca: 0.05, napad: 0.12, drzi: true },
   mandolina: { val: 'square', prigusi: 2600, glasnoca: 0.08, zamire: 0.32 },
   cembalo: { val: 'sawtooth', prigusi: 4200, glasnoca: 0.09, zamire: 0.42 },
+  gitara: { val: 'sawtooth', prigusi: 2100, glasnoca: 0.075, napad: 0.008, drzi: true },
   harfa: { val: 'triangle', prigusi: 3600, glasnoca: 0.17, zamire: 1.1 },
   zvoncici: { val: 'sine', glasnoca: 0.13, zamire: 1.4 },
   klarinet: { val: 'square', prigusi: 1500, glasnoca: 0.09, napad: 0.03, drzi: true },

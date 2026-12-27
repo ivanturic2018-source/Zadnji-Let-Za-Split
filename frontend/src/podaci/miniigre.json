@@ -364,6 +364,66 @@
       "lose": "Barry vas je dovukao užetom. \"Polako... se... i... stigne.\""
     }
   },
+  "publika": {
+    "naziv": "Kulen u publici",
+    "upute": "Strelicama surfaj po publici, a s E skoči po kulen ili preko rupe.\nZatim ga donesi natrag na pozornicu. Čuvaj se transparenata.",
+    "uputeDodir": "Strelicama surfaj po publici, a s E skoči po kulen ili preko rupe.\nZatim ga donesi natrag na pozornicu. Čuvaj se transparenata.",
+    "gumbi": [
+      "lijevo",
+      "desno",
+      "gore",
+      "dolje",
+      "radnja",
+      "koso"
+    ],
+    "duljina": 860,
+    "trajanje": 50,
+    "sekundi": {
+      "odlicno": 30,
+      "prolaz": 50
+    },
+    "padova": 1,
+    "surf": 73,
+    "prihvat": 5,
+    "ruke": 29,
+    "bacanje": {
+      "od": 2.2,
+      "do": 3.8
+    },
+    "rupa": 8,
+    "transparenata": 4,
+    "maramica": 4,
+    "ustaje": 1.5,
+    "zastita": 1.8,
+    "lakse": {
+      "ruke": 19,
+      "rupa": 5,
+      "transparenata": 3,
+      "bacanje": {
+        "od": 3.4,
+        "do": 5
+      },
+      "zastita": 2.4
+    },
+    "natpisi": {
+      "padovi": "Padovi: {broj}",
+      "skok": "Hop!",
+      "ulovljen": "Imam ga! Natrag!",
+      "mimo": "Za dlaku!",
+      "baceno": "Dodaj!",
+      "rupa": "Joj! Rupa!",
+      "transparent": "Pazi, transparent!",
+      "maramica": "Fuj, mokro!",
+      "cilj": "Kulen je doma!",
+      "uhvati": "E: skoči"
+    },
+    "komentari": {
+      "odlicno": "Rex: \"Vraćeno prije roka. Zakasnine nema.\"",
+      "prolaz": "Mags: \"Vratio si se s kulenom i s obje cipele. Rijetkost.\"",
+      "lose": "Jozo je kulen donio sam. Publika je tražila da ponovi."
+    },
+    "daleko": 270
+  },
   "ploca": {
     "naziv": "Ploča",
     "upute": "Na ploči svijetli mjesto koje treba popuniti. Hodaj lijevo i desno\ni s E ulovi točno to slovo. Krivo slovo odnese {kazna} sekunde.",
