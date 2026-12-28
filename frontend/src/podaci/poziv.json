@@ -1,0 +1,102 @@
+{
+  "nastavakAdresa": "",
+  "nastavakGumb": "Igraj nastavak",
+  "preskoci": "Esc: preskoči",
+  "preskociDodir": "Preskoči",
+  "kuhinja": {
+    "natpis": "Te iste večeri...",
+    "pozornica": {
+      "bezStanja": true,
+      "bezKulena": true,
+      "slojevi": ["kuhinja-kata"],
+      "predmeti": [
+        { "slika": "prozor-bura", "x": 88, "y": 124, "animacija": "bura-puse" },
+        { "slika": "ormar-kata", "x": 14, "y": 148 }
+      ],
+      "ispred": [
+        { "slika": "zraka-ormar", "x": -4, "y": 176, "dubina": 149, "skriveno": true },
+        { "slika": "stol-kata", "x": 96, "y": 185 }
+      ],
+      "mate": { "x": 182, "y": 147, "lijevo": true },
+      "jozo": { "x": 78, "y": 176 },
+      "glumci": [
+        { "lik": "kata", "x": 138, "y": 147 },
+        { "lik": "mama", "x": 266, "y": 154 }
+      ]
+    },
+    "stol": [
+      { "tko": "mate", "tekst": "Teta, kulen je najsporija stvar na svijetu." },
+      { "tko": "kata", "tekst": "Nisu pitali je li brz. Pitali su hoće li doći." },
+      { "tko": "mate", "tekst": "A koji kulen? Onaj prvak je... na zasluženom odmoru." }
+    ],
+    "ormarX": 72,
+    "ormar": [
+      { "tko": "kata", "tekst": "Ovo je treći. U Japanu neće znati razliku." },
+      { "tko": "mate", "tekst": "To je prevara." },
+      { "tko": "kata", "tekst": "To je obitelj." }
+    ]
+  },
+  "dogovor": {
+    "pozornica": {
+      "bezStanja": true,
+      "bezKulena": true,
+      "slojevi": ["kuhinja-kata"],
+      "predmeti": [
+        { "slika": "prozor-bura", "x": 88, "y": 124, "animacija": "bura-puse" },
+        { "slika": "ormar-kata", "x": 14, "y": 148 },
+        { "slika": "stolica-kata", "x": 66, "y": 176 }
+      ],
+      "ispred": [
+        { "slika": "stol-kata", "x": 96, "y": 185 },
+        { "slika": "kofer-mama", "x": 246, "y": 178 }
+      ],
+      "mate": { "x": 172, "y": 147, "lijevo": true },
+      "jozo": { "x": 79, "y": 159, "dubina": 201 },
+      "glumci": [
+        { "lik": "kata", "x": 124, "y": 147 },
+        { "lik": "mama", "x": 226, "y": 147, "lijevo": true }
+      ]
+    },
+    "plan": [
+      { "tko": "mate", "tekst": "Dobro. Tamo, natjecanje, natrag. Tri dana." },
+      { "tko": "kata", "tekst": "Tri dana. Kad se vratite, kuham juhu, sarmu i fritule." }
+    ],
+    "mama": [
+      { "tko": "mama", "tekst": "Jesi jeo?" },
+      { "tko": "mate", "tekst": "Mama, ti ostaješ doma." },
+      { "tko": "mama", "tekst": "Naravno, sine." }
+    ]
+  },
+  "polazak": {
+    "pozornica": {
+      "bezStanja": true,
+      "svjetlo": "zora",
+      "slojevi": ["nebo-zora", "more-daleko", "split-sredina", "split-tlo"],
+      "predmeti": [
+        { "slika": "palma", "x": 128, "y": 147 },
+        { "slika": "kofer-na-putu", "x": 13, "y": 152 },
+        { "slika": "ugao-kuce", "x": 0, "y": 154 },
+        { "slika": "autobus-aerodrom", "x": 224, "y": 156, "dubina": 152 }
+      ],
+      "ispred": [{ "slika": "camac-stipe", "x": -44, "y": 180 }],
+      "mate": { "x": 58, "y": 156 },
+      "jozo": { "x": 88, "y": 157 },
+      "glumci": []
+    },
+    "hod": { "do": 176, "trajanje": 4200 },
+    "ulaz": { "do": 238, "trajanje": 2000 },
+    "camac": { "do": 330, "trajanje": 11000 },
+    "koferViri": 25,
+    "redci": [
+      { "tko": "mate", "tekst": "Ovaj put je jednostavno. Avionom tamo, avionom natrag." },
+      { "tko": null, "tekst": "Bila je to lijepa misao." }
+    ]
+  },
+  "ploca": {
+    "prije": "ZADNJI LET",
+    "poslije": "ZADNJI BROD",
+    "tekst": "ZADNJI BROD ZA SPLIT.\nNastavit će se...",
+    "y": 66,
+    "yUzKarticu": 104
+  }
+}

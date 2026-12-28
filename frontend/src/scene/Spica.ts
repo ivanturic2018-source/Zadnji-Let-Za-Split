@@ -5,7 +5,6 @@ import karta from '../podaci/karta.json';
 import miniigre from '../podaci/miniigre.json';
 import stonehenge from '../podaci/stonehenge.json';
 import podaci from '../podaci/zavrseci.json';
-import { ponudi } from '../sucelje/ponudi';
 import { RutaNaKarti } from '../sucelje/RutaNaKarti';
 import { cekaj, Zatamnjenje } from '../sucelje/Zatamnjenje';
 import type { ImeMiniIgre } from '../miniigre/MiniIgra';
@@ -15,7 +14,6 @@ import { SIRINA, VISINA } from '../sustavi/ekran';
 import { Kontrole } from '../sustavi/kontrole';
 import { podaciMjesta, type ImeMjesta } from '../sustavi/mjesto';
 import { opisOdluke, tekstoviMjesta } from '../sustavi/razgovori';
-import { obrisiIgru } from '../sustavi/spremanje';
 import { igra } from '../sustavi/stanje';
 import { ima } from '../sustavi/tajna';
 import { popuni } from '../sustavi/tekst';
@@ -32,7 +30,7 @@ const BRZINA_POPISA = 17;
 const UBRZANJE = 6;
 const BRZINA_LETA = 70;
 
-/** Odjavna špica: karta cijelog puta s odlukama igrača, popis zasluga, pa pismo iz Tokija. */
+/** Odjavna špica: karta cijelog puta s odlukama igrača, popis zasluga, pa pismo iz Tokija. Priča se nastavlja u sceni Poziv. */
 export class Spica extends Phaser.Scene {
   private kontrole!: Kontrole;
   private tama!: Zatamnjenje;
@@ -90,20 +88,8 @@ export class Spica extends Phaser.Scene {
       this.children.removeAll(true);
     }
     await this.pokaziPismo();
-    // Put je gotov, pa se više nema što nastaviti.
-    obrisiIgru();
-    const { naslov, tekst, upis, gumb } = spica.kraj;
-    const odabir = await ponudi(this, this.kontrole, {
-      naslov,
-      tekst,
-      bezGumba: true,
-      mogucnosti: [
-        { id: 'upis', natpis: upis },
-        { id: 'izbornik', natpis: gumb },
-      ],
-    });
     await this.tama.zatamni();
-    this.scene.start(odabir === 'upis' ? 'Upis' : 'Izbornik');
+    this.scene.start('Poziv');
   }
 
   /** Prođe zadano vrijeme ili igrač pritisne E. */

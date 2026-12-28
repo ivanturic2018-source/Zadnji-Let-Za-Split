@@ -68,7 +68,7 @@ Rade samo uz `npm.cmd run dev`, a uz njih se ništa trajno ne sprema:
 
 - <http://localhost:5174/?mjesto=dublin> kreće ravno u Dublinu; isto rade `belfast`, `loch-ness`, `edinburgh`, `edinburgh-podzemlje`, `manchester`, `birmingham`, `liverpool`, `llanfair`, `coopers-hill`, `swindon`, `london` i `aerodrom`. Može i `&kulen=30`, `&novac=5`, `&energija=20` ili `&minute=600`.
 - <http://localhost:5174/?mjesto=dublin&uvod> kreće od odlaska aviona.
-- <http://localhost:5174/?zavrsetak=legenda> kreće od završetka; isto rade `prvak`, `sin`, `medalja`, `badnjak` i `smjena`. Uz `&od=trk`, `&od=obrat` ili `&od=spica` kreće od te scene.
+- <http://localhost:5174/?zavrsetak=legenda> kreće od završetka; isto rade `prvak`, `sin`, `medalja`, `badnjak` i `smjena`. Uz `&od=trk`, `&od=obrat`, `&od=spica` ili `&od=poziv` kreće od te scene.
 - <http://localhost:5174/?tajna=putokaz> kreće od putokaza za tajni level; isto rade `gradiliste`, `cijel`, `palo` i `povratak`.
 - <http://localhost:5174/?mjesto=swindon&spirala> kreće u Swindonu s kamenom koji treba za tajni level.
 

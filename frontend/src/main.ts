@@ -23,6 +23,7 @@ import { Mjesto } from './scene/Mjesto';
 import { Obrat } from './scene/Obrat';
 import { Pauza } from './scene/Pauza';
 import { Postavke } from './scene/Postavke';
+import { Poziv } from './scene/Poziv';
 import { Priprema } from './scene/Priprema';
 import { Putnik } from './scene/Putnik';
 import { Putokaz } from './scene/Putokaz';
@@ -100,6 +101,7 @@ const igra = new Phaser.Game({
     Zavrsetak,
     Obrat,
     Spica,
+    Poziv,
     Upis,
     Komentar,
     Pauza,

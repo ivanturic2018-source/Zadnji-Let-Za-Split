@@ -114,6 +114,8 @@ export class Priprema extends Phaser.Scene {
     this.anims.create({ key: 'kocija-ide', frames: kadrovi('kocija-zlatna', 0, 1), frameRate: 5, repeat: -1 });
     this.anims.create({ key: 'krijes-gori', frames: kadrovi('krijes', 0, 2), frameRate: 6, repeat: -1 });
     this.anims.create({ key: 'galeb-ide', frames: kadrovi('galeb', 0, 1), frameRate: 6, repeat: -1 });
+    this.anims.create({ key: 'bura-puse', frames: kadrovi('prozor-bura', 0, 1), frameRate: 5, repeat: -1 });
+    this.anims.create({ key: 'camac-mase', frames: kadrovi('camac-stipe', 0, 1), frameRate: 4, repeat: -1 });
     this.anims.create({ key: 'puz-ide', frames: kadrovi('puz', 0, 1), frameRate: 3, repeat: -1 });
   }
 }

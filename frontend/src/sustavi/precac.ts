@@ -44,7 +44,7 @@ function stanjeZa(id: string): Partial<Stanje> | undefined {
 
 /**
  * Samo u razvoju: "?mjesto=london" kreće od zadanog mjesta, a "?zavrsetak=badnjak" od
- * završetka (uz "&od=trk", "&od=obrat" ili "&od=spica" od te scene), da se kraj igre može isprobati bez cijelog puta. Prava spremljena igra i
+ * završetka (uz "&od=trk", "&od=obrat", "&od=spica" ili "&od=poziv" od te scene), da se kraj igre može isprobati bez cijelog puta. Prava spremljena igra i
  * vitrina pritom ostaju netaknute.
  */
 export function precac(scena: Phaser.Scene): boolean {
@@ -60,7 +60,7 @@ export function precac(scena: Phaser.Scene): boolean {
     pohraniSamoUMemoriju();
     igra.ucitaj(stanje);
     igra.mjesto = 'aerodrom';
-    const scene: Record<string, string> = { trk: 'Trk', obrat: 'Obrat', spica: 'Spica' };
+    const scene: Record<string, string> = { trk: 'Trk', obrat: 'Obrat', spica: 'Spica', poziv: 'Poziv' };
     scena.scene.start(scene[upit.get('od') ?? ''] ?? 'Zavrsetak');
     return true;
   }

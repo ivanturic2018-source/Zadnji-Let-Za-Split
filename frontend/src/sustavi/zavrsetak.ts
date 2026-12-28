@@ -28,11 +28,13 @@ export interface Predmet {
 /** Tko i što se vidi u jednoj sceni bez hodanja. */
 export interface PodaciPozornice {
   /** Doba dana za scene na otvorenom; bez toga svjetlo ostaje neutralno. */
-  svjetlo?: 'svecano';
+  svjetlo?: 'svecano' | 'zora';
   /** Na aerodromu svira njegova melodija, inače splitska. */
   glazba?: 'aerodrom';
   /** Koliko je sati u ovoj sceni, npr. "24.12. 23:40"; let je tada već prošao, pa se rok ne piše. */
   sat?: string;
+  /** Traka na vrhu je prazna: put je gotov, pa se njegove brojke više ne broje. */
+  bezStanja?: boolean;
   /** Kroz staklo se vidi noć, a unutra je svjetlo. */
   vani?: 'noc';
   /** Slike preko cijelog ekrana, od najudaljenije. */

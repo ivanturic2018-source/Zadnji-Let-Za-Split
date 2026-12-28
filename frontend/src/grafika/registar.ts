@@ -30,6 +30,7 @@ import { KADAR_OKRET, PLOCICA, nacrtajPlocicu, nacrtajPlocu } from './ploca';
 import { Platno } from './platno';
 import * as podzemlje from './podzemlje';
 import * as posta from './posta';
+import * as poziv from './poziv';
 import * as putem from './putem';
 import * as split from './split';
 import * as stonehenge from './stonehenge';
@@ -485,6 +486,19 @@ const SLIKE: Record<string, Slika> = {
   'uvod-karta': { ...uvod.UVOD_KARTA, crtaj: uvod.nacrtajKartuZaLet },
   'uvod-pista': { ...uvod.UVOD_SLIKA, crtaj: uvod.nacrtajUvodPistu },
 
+  'kuhinja-kata': { sirina: 320, visina: 180, crtaj: poziv.nacrtajKuhinju },
+  'prozor-bura': { sirina: 58, visina: 50, kadrova: 2, crtaj: poziv.nacrtajBuru },
+  'ormar-kata': { ...poziv.ORMAR, kadrova: 3, crtaj: poziv.nacrtajOrmar },
+  'zraka-ormar': { sirina: 82, visina: 30, crtaj: poziv.nacrtajZraku },
+  'stol-kata': { sirina: 144, visina: 46, crtaj: poziv.nacrtajKatinStol },
+  'stolica-kata': { sirina: 24, visina: 38, crtaj: poziv.nacrtajKatinuStolicu },
+  'kofer-mama': { sirina: 36, visina: 50, kadrova: 4, crtaj: poziv.nacrtajKofer },
+  'kofer-na-putu': { sirina: 23, visina: 28, crtaj: poziv.nacrtajKoferNaPutu },
+  'ugao-kuce': { sirina: 38, visina: 142, crtaj: poziv.nacrtajUgao },
+  'autobus-aerodrom': { ...poziv.AUTOBUS, crtaj: poziv.nacrtajAutobus },
+  'camac-stipe': { sirina: 38, visina: 19, kadrova: 2, crtaj: poziv.nacrtajCamacStipe },
+  'jozo-za-put': { sirina: 22, visina: 16, crtaj: (p) => poziv.nacrtajJozuZaPut(p) },
+
   soba: { sirina: 320, visina: 180, crtaj: vitrina.nacrtajSobu },
   polica: { sirina: vitrina.POLICA.sirina, visina: vitrina.POLICA.visina, crtaj: vitrina.nacrtajPolicu },
   'suvenir-nepoznat': { sirina: 32, visina: 32, crtaj: vitrina.nacrtajPraznuPolicu },
@@ -634,7 +648,8 @@ export function presvuciJozu(scena: Phaser.Scene, vitez: boolean): void {
     nacrtajPortretJoze(p);
     if (vitez) london.dodajSljemPortretu(p);
   };
-  for (const ime of ['jozo', 'portret-jozo']) {
+  SLIKE['jozo-za-put']!.crtaj = (p) => poziv.nacrtajJozuZaPut(p, vitez ? london.dodajSljem : undefined);
+  for (const ime of ['jozo', 'portret-jozo', 'jozo-za-put']) {
     const tekstura = scena.textures.get(ime);
     if ('context' in tekstura) nacrtajKadrove(tekstura as Phaser.Textures.CanvasTexture, SLIKE[ime]!);
   }

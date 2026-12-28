@@ -53,15 +53,20 @@ export abstract class Prica extends Phaser.Scene {
     for (const { lik, x, y, lijevo } of p.glumci) this.dodajGlumca(lik, x, y, lijevo);
     for (const predmet of p.ispred ?? []) this.dodajPredmet(predmet, 200);
 
-    this.jozo = this.add.sprite(p.jozo.x, p.jozo.y, 'jozo', 0).setOrigin(0.5, 1).setDepth(p.jozo.dubina ?? p.jozo.y);
+    this.jozo = this.dodajJozu(p.jozo.x, p.jozo.y).setDepth(p.jozo.dubina ?? p.jozo.y);
     this.jozo.setFlipX(Boolean(p.jozo.lijevo)).setTint(this.svjetlo);
     this.kulen = this.add.image(0, 0, 'kulen-ruksak').setDepth(p.mate.y).setTint(this.svjetlo);
     this.mate = this.add.sprite(p.mate.x, p.mate.y, 'mate').setOrigin(0.5, 1).setDepth(p.mate.y);
     this.mate.setFlipX(Boolean(p.mate.lijevo)).setTint(this.svjetlo).play('mate-stoji');
 
     this.razgovor = new OkvirRazgovora(this, (tko) => this.gdje(tko));
-    new TrakaStanja(this, p.sat);
+    if (p.bezStanja) this.add.image(0, 0, 'traka').setOrigin(0).setDepth(DUBINA.traka);
+    else new TrakaStanja(this, p.sat);
     this.tama = new Zatamnjenje(this, true, natpis);
+  }
+
+  protected dodajJozu(x: number, y: number): Phaser.GameObjects.Sprite {
+    return this.add.sprite(x, y, 'jozo', 0).setOrigin(0.5, 1);
   }
 
   private dodajPredmet({ slika, x, y, kadar = 0, animacija, dubina, skriveno = false }: Predmet, inace: number): void {
@@ -78,6 +83,10 @@ export abstract class Prica extends Phaser.Scene {
   /** Pokaže skriveni predmet, npr. stolnjak kad ga mama izvadi. */
   protected pokazi(slika: string): void {
     for (const p of this.predmeti) if (p.slika === slika && p.skriveno) p.predmet.setVisible(true);
+  }
+
+  protected predmet(slika: string): Phaser.GameObjects.Sprite {
+    return this.predmeti.find((p) => p.slika === slika)!.predmet;
   }
 
   protected makni(slika: string): void {
@@ -209,11 +218,21 @@ export abstract class Prica extends Phaser.Scene {
     }
   }
 
+  /** Vraća true ako je Esc prekinuo scenu. */
+  protected naEsc(): boolean {
+    return this.kontrole.pauziraj();
+  }
+
+  /** Koliko se kulena vidi u ruksaku. */
+  protected postotakKulena(): number {
+    return igra.sada.kulen;
+  }
+
   override update(_vrijeme: number, delta: number): void {
-    if (this.kontrole.pauziraj()) return;
+    if (this.naEsc()) return;
     const dt = Math.min(delta, 50) / 1000;
     if (this.bezKulena) this.kulen.setVisible(false);
-    else uskladiKulen(this.kulen, this.mate, igra.sada.kulen);
+    else uskladiKulen(this.kulen, this.mate, this.postotakKulena());
     this.razgovor.osvjezi(dt * 1000);
     if (this.kontrole.radnja()) this.razgovor.dalje();
   }

@@ -1,6 +1,6 @@
 import type { Glazbalo, Nota, Udaraljka } from './melodija';
 
-export type Zvuk = 'korak' | 'razgovor' | 'novac' | 'kulen' | 'mobitel' | 'uspjeh' | 'neuspjeh' | 'pijetao' | 'pogodak' | 'promasaj' | 'zig' | 'avion' | 'razglas' | 'sirena' | 'skljoc' | 'gajde' | 'grgljanje' | 'vjetar' | 'zvizdaljka' | 'udarac' | 'najava' | 'navijanje' | 'vlak' | 'truba' | 'kotrljanje' | 'svatovi' | 'zvono' | 'vatromet' | 'ispuh' | 'kap' | 'brodsko-zvono' | 'gitara';
+export type Zvuk = 'korak' | 'razgovor' | 'novac' | 'kulen' | 'mobitel' | 'uspjeh' | 'neuspjeh' | 'pijetao' | 'pogodak' | 'promasaj' | 'zig' | 'avion' | 'razglas' | 'sirena' | 'skljoc' | 'gajde' | 'grgljanje' | 'vjetar' | 'zvizdaljka' | 'udarac' | 'najava' | 'navijanje' | 'vlak' | 'truba' | 'kotrljanje' | 'svatovi' | 'zvono' | 'vatromet' | 'ispuh' | 'kap' | 'brodsko-zvono' | 'gitara' | 'brodska-sirena' | 'svecano';
 
 interface Ton {
   od: number;
@@ -197,6 +197,14 @@ export function odsvirajZvuk(zvuk: BaseAudioContext, cilj: AudioNode, ime: Zvuk,
       // Tri akorda na kvinti, a iza njih dvorana koja ih je čekala
       for (const [i, od] of [110, 130.8, 146.8].entries()) for (const puta of [1, 1.5, 2.01]) t({ od: od * puta, trajanje: i === 2 ? 1.1 : 0.26, glasnoca: 0.075, val: 'sawtooth', prigusi: 1900, napad: 0.01, drzi: true, nakon: i * 0.3 });
       for (let i = 0; i < 9; i++) sustaj(zvuk, cilj, kada + 0.7 + i * 0.16, 0.4, 760 + Math.sin(i * 0.8) * 240, 0.3);
+      break;
+    case 'brodska-sirena':
+      // Dva duga, duboka tona; drugi traje dulje jer brod nikamo ne žuri
+      for (const [nakon, trajanje] of [[0, 0.9], [1.15, 2.1]] as const) for (const [od, glasnoca] of [[73.4, 0.26], [110, 0.17], [147.6, 0.09]] as const) t({ od, trajanje, glasnoca, val: 'sawtooth', prigusi: 520, napad: 0.12, drzi: true, nakon });
+      break;
+    case 'svecano':
+      // Četiri akorda kao u crkvi, a zadnji ostane visjeti
+      for (const [i, akord] of [[261.6, 329.6, 392], [349.2, 440, 523.3], [392, 493.9, 587.3], [523.3, 659.3, 784]].entries()) for (const od of [akord[0]! / 2, ...akord]) t({ od, trajanje: i === 3 ? 1.6 : 0.6, glasnoca: 0.075, val: 'triangle', napad: 0.05, drzi: true, nakon: i * 0.55 });
       break;
     case 'vatromet':
       for (const i of [0, 1, 2]) {

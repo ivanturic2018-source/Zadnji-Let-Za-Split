@@ -158,23 +158,30 @@ Repozitorij: <https://github.com/ivanturic2018-source/Zadnji-Let-Za-Split>
 - [x] Karta, trk, špica, vitrina i put na ljestvici s trinaest mjesta; stara spremljena igra Liverpool preskoči
 - [x] Cijela igra prijeđena automatskim igračem dvaput, bez greške: jednom na vrijeme, jednom prekasno. Zaustavljen je prije upisa na ljestvicu.
 
+### Završna scena "Poziv iz Tokija"
+- [x] Nakon pisma iz Tokija, uz svaki završetak: Katina kuhinja, treći kulen, dogovor, polazak s Rive i ploča "ZADNJI BROD", pa kartica "Kraj"
+- [x] Preskače se na Esc ili dodirom na "Preskoči"; upis na ljestvicu ostao je isti
+- [x] Kad nastavak bude objavljen, njegova adresa ide u `nastavakAdresa` u `podaci/poziv.json` i na kartici se pojavi gumb "Igraj nastavak"
+
 ### Usput napravljeno prije reda
 - [x] Irska, škotska, engleska, velška i dvorska melodija te melodije svih deset mini igara (korak 10)
 - [x] Zvukovi: avion, brodska sirena, poštanska traka s razglasom, žig, fotoaparat, gajde, grgljanje, vjetar, zviždaljka, udarac lopte, dugačka najava, navijanje, vlak, truba Morisa, kotrljanje, svatovi (korak 10)
 - [x] Rok, bodovi, granice i popis mjesta u backendu, jer testovi traže da se slažu s igrom (korak 11)
 - [x] Stari razgovori, vožnje, mini igre, poslovi i Varaždin obrisani iz `zadnji-let/` (korak 10)
 
-Provjere: 327 testova za igru i 100 za backend prolaze, provjera tipova je bez grešaka.
+Provjere: 344 testa za igru i 100 za backend prolaze, provjera tipova je bez grešaka.
 
 ---
 
 ## Što treba provjeriti čovjek
 - [ ] Odigrati svih trinaest mjesta, tajni level i kraj i javiti je li težina dobra
 - [ ] Poslušati melodije i zvukove; provjereno je samo da note popune taktove
+- [ ] Poslušati brodsku sirenu i svečanu glazbu u završnoj sceni
 - [ ] Isprobati nove strelice na pravom mobitelu; dosad su provjerene samo u pregledniku na računalu
 - [ ] Upisati se na ljestvicu na internetu; pravi upis isproban je samo na računalu
 
 ## Odluke
+- Spremljena igra briše se tek uz karticu "Kraj", pa tko igru zatvori usred završne scene ne ostane bez upisa na ljestvicu.
 - Legenda je i dalje moguća, ali ne više s načinom B u svakom mjestu. Automatski igrač s trinaest mjesta stigao je u 15:20 sa svim suvenirima i pozivima i cijelim kulenom, uz način C kad ima osam funti i odgovore u vožnji koji donose novac.
 - U Birmingham se najčešće stigne noću, pa nitko ne govori "dobro jutro". Tko stigne po danu, zatekne sivo nebo iz dokumenta.
 - Angusovo otkriće da nema gajdi odigra se na početku vožnje rikšom, jer se ondje i dogodi: na kolodvoru.
