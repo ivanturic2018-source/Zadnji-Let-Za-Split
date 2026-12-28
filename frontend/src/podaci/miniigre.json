@@ -305,8 +305,8 @@
   },
   "brod": {
     "naziv": "Uski brod",
-    "upute": "Desno je naprijed, lijevo natrag, a gore i dolje okreću brod.\nKlizi i kad pustiš gas. Uz ustavu pritisni E. Pazi na obale i patke.",
-    "uputeDodir": "Desno je naprijed, lijevo natrag, a gore i dolje okreću brod.\nKlizi i kad pustiš gas. Uz ustavu pritisni E. Pazi na obale i patke.",
+    "upute": "Gore je naprijed, dolje natrag, a lijevo i desno okreću brod.\nKlizi i kad pustiš gas. Uz ustavu pritisni E. Pazi na obale i patke.",
+    "uputeDodir": "Gore je naprijed, dolje natrag, a lijevo i desno okreću brod.\nKlizi i kad pustiš gas. Uz ustavu pritisni E. Pazi na obale i patke.",
     "gumbi": [
       "lijevo",
       "desno",

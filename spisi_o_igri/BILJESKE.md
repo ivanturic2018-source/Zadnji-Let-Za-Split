@@ -144,6 +144,7 @@ Repozitorij: <https://github.com/ivanturic2018-source/Zadnji-Let-Za-Split>
 ### Druge primjedbe s mobitela
 - [x] Odgovori u podzemlju i Birminghamu više ne ulaze u cijene; test to sada provjerava za sva mjesta, vožnje, upute i komentare
 - [x] "Uski brod": desno je naprijed, lijevo natrag, a gore i dolje skreću, i na tipkovnici i na mobitelu
+- [x] "Uski brod", 28. 12.: na zahtjev vraćene standardne kontrole (gore naprijed, dolje natrag, lijevo i desno skreću)
 - [x] "Kolo na dvoru" je na mobitelu lakše: spretan igrač griješi 15 % manje, a spor gubi 22 % umjesto 44 % puta
 - [x] Upute u Swindonu imaju tamnu podlogu, pa ih crte na cesti ne prekrižuju
 
